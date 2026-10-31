@@ -9,3 +9,14 @@ defaults:
       path: ""
     values:
       layout: default
+
+# Drafts and notes, not pages
+exclude:
+  - objections.md
+  - todo.md
+  - bvg.md
+  - readme.md
+  - package.json
+  - Gemfile
+  - Gemfile.lock
+  - .venv
