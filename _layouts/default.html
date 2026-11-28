@@ -52,7 +52,7 @@
     .search:focus-within { border-color: var(--blue); }
     .search svg { width: 1.5rem; height: 1.5rem; color: var(--blue); flex: none; }
     .search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: inherit; font-size: 1.05rem; color: var(--ink); }
-    .search input::placeholder { color: #8a8a8a; }
+    .search input::placeholder { color: #767676; }
 
     .content h2 { position: sticky; top: 0; z-index: 1; margin: 0; padding: 1.1rem 0 .55rem; background: #fff; border-bottom: 1px solid var(--line); font: 400 2.1rem/1.2 var(--serif); }
     .content h2 a { text-decoration-line: none; }
@@ -82,6 +82,14 @@
 
     .om { position: fixed; right: 1.25rem; bottom: 1rem; font: 1.4rem/1 "Devanagari MT", Mangal, "Noto Serif Devanagari", var(--serif); color: var(--ink); opacity: .25; text-decoration-line: none; transition: opacity .2s; }
     .om:hover { opacity: .8; }
+
+    /* ?fonts: serif picker. --adj holds Times' x-height so a tried face keeps the same apparent size */
+    h1, .content h2, .time, .text, .empty { font-size-adjust: var(--adj, none); }
+    .fonts { position: fixed; right: 3.5rem; bottom: .65rem; z-index: 2; display: flex; align-items: center; padding: .2rem; border: 1px solid var(--line); border-radius: 2rem; background: #fff; }
+    .fonts select, .fonts button { border: 0; background: none; font: inherit; font-size: .95rem; color: var(--ink); cursor: pointer; }
+    .fonts select { padding: 0 .2rem; outline-offset: .2rem; }
+    .fonts button { width: 1.9rem; height: 1.9rem; border-radius: 50%; color: var(--mute); }
+    .fonts button:hover { background: #f1f1f1; color: var(--ink); }
 
     dialog { width: min(90vw, 60rem); max-width: none; padding: 0; border: 0; background: none; }
     dialog::backdrop { background: rgba(0, 0, 0, .85); }
@@ -331,6 +339,27 @@
     // Layout changed under the browser's initial anchor jump; redo it
     document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: 'instant' });
     state.sync();
+
+    // ?fonts: try serif faces on the live page. A tool for choosing one; the normal page never loads it.
+    // Every face below ships Cyrillic on Google Fonts.
+    if (new URLSearchParams(location.search).has('fonts')) {
+      const FONTS = ['Times New Roman', 'Literata', 'Source Serif 4', 'PT Serif', 'Spectral', 'Lora', 'Piazzolla', 'Brygada 1918', 'STIX Two Text', 'Roboto Serif', 'IBM Plex Serif', 'Alegreya', 'Bona Nova', 'EB Garamond', 'Cormorant', 'Playfair', 'Old Standard TT', 'Noto Serif', 'Libertinus Serif'];
+      const root = document.documentElement.style, sel = el('select', '');
+      sel.append(...FONTS.map(f => el('option', '', f)));
+      const use = name => {
+        const web = name !== FONTS[0];
+        if (web && !document.getElementById(name)) document.head.append(Object.assign(el('link', ''), { id: name, rel: 'stylesheet', href: `https://fonts.googleapis.com/css2?family=${name.replaceAll(' ', '+')}:ital,wght@0,400;0,600;1,400&display=swap` }));
+        root.setProperty('--serif', `"${name}", "Times New Roman", Times, serif`);
+        root.setProperty('--adj', web ? .448 : 'none');
+        sel.value = localStorage.serif = name;
+      };
+      const step = (text, d) => Object.assign(el('button', '', text), { onclick: () => use(FONTS.at((FONTS.indexOf(sel.value) + d) % FONTS.length)) });
+      sel.onchange = () => use(sel.value);
+      const box = el('div', 'fonts');
+      box.append(step('‹', -1), sel, step('›', 1));
+      document.body.append(box);
+      use(FONTS.includes(localStorage.serif) ? localStorage.serif : FONTS[0]);
+    }
   </script>
 </body>
 </html>
