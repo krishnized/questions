@@ -26,7 +26,7 @@
     aside { position: fixed; inset: 0 auto 0 0; width: 12rem; border-right: 1px solid var(--line); font-size: .95rem; }
     aside nav { position: relative; height: 100%; overflow-y: auto; scroll-behavior: smooth; scrollbar-width: none; padding: 1.1rem 0 50vh; }
     aside nav::-webkit-scrollbar { display: none; }
-    aside a { position: relative; display: block; padding: .4rem 1rem .4rem 2.5rem; color: var(--mute); text-decoration-line: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    aside a { position: relative; display: block; padding: .4rem 1rem .4rem 2.5rem; color: var(--mute); line-height: 1.3; text-decoration-line: none; text-wrap: balance; }
     aside a:hover { color: var(--ink); }
     aside a.active { color: var(--ink); font-weight: 600; }
     aside a.active::before { content: ""; position: absolute; left: 1.6rem; top: .55rem; bottom: .55rem; width: 3px; background: var(--blue); }
@@ -48,8 +48,14 @@
     .btn { text-decoration-line: none; border: 1.5px solid var(--blue); border-radius: .4rem; padding: .65rem 1.25rem; transition: background .15s, color .15s; }
     .btn:hover { background: var(--blue); color: #fff; }
 
-    .search { display: flex; align-items: center; gap: .9rem; margin: 1.1rem 0 1.5rem; padding: 0 1.1rem; height: 3.25rem; border: 1px solid #c8c8c8; border-radius: .5rem; }
+    .home { display: inline-block; margin-bottom: .4rem; color: var(--mute); font-size: .95rem; text-decoration-line: none; }
+    .home:hover { color: var(--ink); }
+
+    .bar { display: flex; gap: .6rem; margin: 1.1rem 0 1.5rem; }
+    .search { flex: 1; min-width: 0; display: flex; align-items: center; gap: .9rem; padding: 0 1.1rem; height: 3.25rem; border: 1px solid #c8c8c8; border-radius: .5rem; }
     .search:focus-within { border-color: var(--blue); }
+    .found { flex: none; color: var(--mute); font-size: .95rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .jump { display: none; }
     .search svg { width: 1.5rem; height: 1.5rem; color: var(--blue); flex: none; }
     .search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: inherit; font-size: 1.05rem; color: var(--ink); }
     .search input::placeholder { color: #767676; }
@@ -57,9 +63,15 @@
     .content h2 { position: sticky; top: 0; z-index: 1; margin: 0; padding: 1.1rem 0 .55rem; background: #fff; border-bottom: 1px solid var(--line); font: 400 2.1rem/1.2 var(--serif); }
     .content h2 a { text-decoration-line: none; }
     .content h2 a:hover { text-decoration-line: underline; }
+    .content h2 time { margin-left: .5rem; font: .95rem var(--sans); color: var(--mute); white-space: nowrap; }
     .content h3 { margin: 1.5rem 0 .5rem; font-size: 1.15rem; }
     .content ul { list-style: none; margin: 0; padding: 0; }
     .content img { max-width: 100%; height: auto; }
+    /* A passage from the books above a question's answers: the text, then its source */
+    .content blockquote { margin: .9rem 0 0; padding-left: 1.1rem; border-left: 2px solid var(--line); }
+    .content blockquote p { margin: 0; font: 1.2rem/1.45 var(--serif); text-wrap: pretty; }
+    .content blockquote p + p { margin-top: .3rem; font: .95rem/1.4 var(--sans); color: var(--mute); }
+    .content blockquote + ul { margin-top: .5rem; }
 
     .row { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr) 13.25rem; column-gap: 1.1rem; padding: .9rem 0; }
     .row:not([hidden]) ~ .row:not([hidden]) { border-top: 1px solid var(--line); }
@@ -83,13 +95,14 @@
     .om { position: fixed; right: 1.25rem; bottom: 1rem; font: 1.4rem/1 "Devanagari MT", Mangal, "Noto Serif Devanagari", var(--serif); color: var(--ink); opacity: .25; text-decoration-line: none; transition: opacity .2s; }
     .om:hover { opacity: .8; }
 
-    /* ?fonts: serif picker. --adj holds Times' x-height so a tried face keeps the same apparent size */
+    /* ?fonts: typeface picker. --adj holds Times' x-height so a tried face keeps the same apparent size */
     h1, .content h2, .time, .text, .empty { font-size-adjust: var(--adj, none); }
     .fonts { position: fixed; right: 3.5rem; bottom: .65rem; z-index: 2; display: flex; align-items: center; padding: .2rem; border: 1px solid var(--line); border-radius: 2rem; background: #fff; }
     .fonts select, .fonts button { border: 0; background: none; font: inherit; font-size: .95rem; color: var(--ink); cursor: pointer; }
     .fonts select { padding: 0 .2rem; outline-offset: .2rem; }
     .fonts button { width: 1.9rem; height: 1.9rem; border-radius: 50%; color: var(--mute); }
     .fonts button:hover { background: #f1f1f1; color: var(--ink); }
+    .fonts .hint { padding: 0 .7rem 0 .3rem; color: var(--mute); font-size: .9rem; }
 
     dialog { width: min(90vw, 60rem); max-width: none; padding: 0; border: 0; background: none; }
     dialog::backdrop { background: rgba(0, 0, 0, .85); }
@@ -103,7 +116,11 @@
       .avatar { width: 4rem; height: 4rem; }
       h1 { font-size: 1.7rem; }
       .author { font-size: 1.05rem; }
-      .search { height: 2.85rem; margin: .9rem 0 1.2rem; }
+      .bar { margin: .9rem 0 1.2rem; }
+      .search { height: 2.85rem; gap: .6rem; padding: 0 .8rem; }
+      .found { font-size: .85rem; }
+      .found span + span { display: none; }
+      .jump { display: block; flex: none; max-width: 8.5rem; height: 2.85rem; padding: 0 .5rem; border: 1px solid #c8c8c8; border-radius: .5rem; background: #fff; font: inherit; font-size: 1rem; color: var(--ink); text-overflow: ellipsis; }
       .search svg { width: 1.3rem; height: 1.3rem; }
       .search input { font-size: 1rem; }
       .actions { margin-left: 0; width: 100%; gap: 1rem; }
@@ -112,6 +129,8 @@
       .row { display: block; padding: .65rem 0; }
       .time { display: inline-block; margin-bottom: .1rem; font: .9rem/1.3 var(--sans); }
       .text { font-size: 1.05rem; }
+      .content blockquote p { font-size: 1.05rem; }
+      .content blockquote p + p { font-size: .85rem; }
       .who, .tags, .ref { font-size: .85rem; }
       .tags { margin-top: .15rem; }
       .empty { font-size: 1.05rem; }
@@ -124,13 +143,14 @@
 </head>
 <body>
   <aside :onscroll.window.passive="track()" :fx="track(lit)">
-    <nav :fx="center(active, this)"><a :each="s in sections" :href="'#' + s.id" :text="s.title" :hidden="!lit.has(s.el)" :class="{ active: active === s.el }"></a></nav>
+    <nav :fx="center(active, this)"><a :each="s in sections" :href="'#' + s.id" :text="s.title" :title="s.date" :hidden="!lit.has(s.el)" :class="{ active: active === s.el }"></a></nav>
   </aside>
   <a class="top" href="#" :hidden="!away" :onclick.prevent="scrollTo({ top: 0 })">В начало ↑</a>
   <main :onclick="play">
     <header>
       {% if page.avatar %}<img class="avatar" src="{{ page.avatar }}" alt="">{% endif %}
       <div>
+        <a class="home" href="./">← Все авторы</a>
         <h1>{{ page.title }}</h1>
         {% if page.author %}<p class="author">{{ page.author }}</p>{% endif %}
       </div>
@@ -143,10 +163,16 @@
       </nav>
       {% endif %}
     </header>
-    <label class="search">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg>
-      <input type="search" placeholder="Поиск по вопросам и темам" autocomplete="off" :value="q" :change="v => q = v" :onhashchange.window="sync()" :fx="route(q)">
-    </label>
+    <div class="bar">
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg>
+        <input type="search" placeholder="Поиск по вопросам и темам" autocomplete="off" :value="q" :change="v => q = v" :onhashchange.window="sync()" :fx="route(q)">
+        <output class="found" :hidden="!q.trim() || !shown.size"><span :text="shown.size"></span> <span :text="noun"></span></output>
+      </label>
+      <select class="jump" aria-label="Перейти к разделу" :hidden="sections.length < 2" :value="active?.id" :onchange="location.hash = this.value">
+        <option :each="s in open" :value="s.id" :text="s.title"></option>
+      </select>
+    </div>
     <div class="content" :onclick="pick" :fx="highlight(q)">
       {{ content }}
     </div>
@@ -165,9 +191,13 @@
     if (location.hash.startsWith('#s-')) location.replace('#' + location.hash.slice(3));
 
     // Wrap each h2 with what follows it into a section; the section takes over the heading id
+    // "## [Выпуск 212](url) 27 ноября 2026": text after the link is the date. It leaves the section id, so #выпуск-212 keeps working
+    const slug = s => s.toLowerCase().replace(/[^\p{L}\p{N} -]/gu, '').trim().replace(/ +/g, '-');
     const sections = [...content.querySelectorAll('h2[id]')].map(h => {
-      const s = document.createElement('section');
-      s.id = h.id;
+      const s = document.createElement('section'), tail = h.querySelector('a')?.nextSibling;
+      const date = tail?.nodeType === 3 ? tail.data.trim() : '';
+      if (date) tail.replaceWith(el('time', '', date));
+      s.id = date && h.id.endsWith('-' + slug(date)) ? h.id.slice(0, -slug(date).length - 1) : h.id;
       h.removeAttribute('id');
       h.replaceWith(s);
       s.append(h);
@@ -175,7 +205,8 @@
       s.setAttribute(':hidden', '!lit.has(this)');
       return s;
     });
-    const title = s => s.firstChild.textContent.trim();
+    const title = s => (s.firstChild.querySelector('a') ?? s.firstChild).textContent.trim();
+    const date = s => s.firstChild.querySelector('time')?.textContent ?? '';
 
     // Row: [time](url) — _Name_: question (ответ — см. Выпуск N) [#Tag](#Tag) …
     const DASH = /^\s*[—–−-]\s*/;
@@ -233,7 +264,7 @@
     const rows = [...content.querySelectorAll('li')].filter(li => !li.parentElement.closest('li')).map(li => {
       const s = li.closest('section');
       li.setAttribute(':hidden', '!shown.has(this)');
-      return { li, s, hay: norm(li.textContent + ' ' + (s ? title(s) : '')), tags: [...li.querySelectorAll('.tags a')].map(a => norm(a.textContent)) };
+      return { li, s, hay: norm(li.textContent + ' ' + (s ? title(s) + ' ' + date(s) : '')), tags: [...li.querySelectorAll('.tags a')].map(a => norm(a.textContent)) };
     });
     const tagSet = new Set(rows.flatMap(r => r.tags));
     const asTag = q => (q = q.trim(), q.startsWith('#') && tagSet.has(norm(q.slice(1))) ? q : '');
@@ -258,9 +289,11 @@
       away: false,
       video: '',
       player: null,
-      sections: sections.map(s => ({ id: s.id, title: title(s), el: s })),
+      sections: sections.map(s => ({ id: s.id, title: title(s), date: date(s), el: s })),
       get shown() { return new Set(rows.filter(matcher(this.q)).map(r => r.li)); },
       get lit() { return new Set(rows.filter(r => this.shown.has(r.li)).map(r => r.s)); },
+      get open() { return this.sections.filter(s => this.lit.has(s.el)); },
+      get noun() { const n = this.shown.size, d = n % 10, h = n % 100; return d === 1 && h !== 11 ? 'вопрос' : d >= 2 && d <= 4 && (h < 12 || h > 14) ? 'вопроса' : 'вопросов'; },
 
       // The section whose heading is stuck at the top is active. Deferred a tick so a filter's
       // hidden sections are already out of layout when measured
@@ -340,25 +373,63 @@
     document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: 'instant' });
     state.sync();
 
-    // ?fonts: try serif faces on the live page. A tool for choosing one; the normal page never loads it.
-    // Every face below ships Cyrillic on Google Fonts.
+    // ?fonts: try a typeface on the live page. Drop font files (.otf .ttf .woff2) anywhere on it;
+    // they stay in this browser's storage and never reach the site. The normal page loads none of this.
     if (new URLSearchParams(location.search).has('fonts')) {
-      const FONTS = ['Times New Roman', 'Literata', 'Source Serif 4', 'PT Serif', 'Spectral', 'Lora', 'Piazzolla', 'Brygada 1918', 'STIX Two Text', 'Roboto Serif', 'IBM Plex Serif', 'Alegreya', 'Bona Nova', 'EB Garamond', 'Cormorant', 'Playfair', 'Old Standard TT', 'Noto Serif', 'Libertinus Serif'];
-      const root = document.documentElement.style, sel = el('select', '');
-      sel.append(...FONTS.map(f => el('option', '', f)));
+      const TIMES = 'Times New Roman', KEY = 'font:';
+      // Faces their makers serve under an open licence. Licensed ones (Pangram Pangram, Wremena…) come in as dropped trial files
+      const SHELF = {
+        'Geist Serif': 'https://cdn.jsdelivr.net/npm/geist@1.9.2/dist/fonts/geist-serif/GeistSerif-Regular.woff2',
+        'Literata': 'https://api.fontshare.com/v2/css?f[]=literata@400,400i,600&display=swap',
+        'Lora': 'https://api.fontshare.com/v2/css?f[]=lora@400,400i,600&display=swap',
+      };
+      const root = document.documentElement.style, sel = el('select', ''), hint = el('span', 'hint', 'или перетащите сюда файл шрифта');
+      const names = () => [...sel.options].map(o => o.value);
+      // A face without Russian letters falls back silently; two fallbacks of different width expose it
+      const ctx = document.createElement('canvas').getContext('2d');
+      const width = (name, fallback) => (ctx.font = `40px "${name}", ${fallback}`, ctx.measureText('Жщя').width);
+      const add = async (name, src) => {
+        if (src.includes('/css?')) {
+          await new Promise((ok, fail) => document.head.append(Object.assign(el('link', ''), { rel: 'stylesheet', href: src, onload: ok, onerror: fail })));
+          await document.fonts.load(`1em "${name}"`, 'Жщя');
+        } else document.fonts.add(await new FontFace(name, `url(${src})`).load());
+        const cyr = width(name, 'monospace') === width(name, 'serif');
+        if (!names().includes(name)) sel.append(Object.assign(el('option', '', cyr ? name : `${name} · нет кириллицы`), { value: name }));
+      };
       const use = name => {
-        const web = name !== FONTS[0];
-        if (web && !document.getElementById(name)) document.head.append(Object.assign(el('link', ''), { id: name, rel: 'stylesheet', href: `https://fonts.googleapis.com/css2?family=${name.replaceAll(' ', '+')}:ital,wght@0,400;0,600;1,400&display=swap` }));
         root.setProperty('--serif', `"${name}", "Times New Roman", Times, serif`);
-        root.setProperty('--adj', web ? .448 : 'none');
+        root.setProperty('--adj', name === TIMES ? 'none' : .448);
         sel.value = localStorage.serif = name;
       };
-      const step = (text, d) => Object.assign(el('button', '', text), { onclick: () => use(FONTS.at((FONTS.indexOf(sel.value) + d) % FONTS.length)) });
+      const btn = (text, title, onclick) => Object.assign(el('button', '', text), { title, onclick });
+      const step = d => use(names().at((names().indexOf(sel.value) + d) % sel.options.length));
+      const forget = () => {
+        if (sel.value === TIMES || sel.value in SHELF) return;
+        localStorage.removeItem(KEY + sel.value);
+        sel.selectedOptions[0].remove();
+        use(TIMES);
+      };
+      addEventListener('dragover', e => e.preventDefault());
+      addEventListener('drop', e => {
+        e.preventDefault();
+        for (const f of e.dataTransfer.files) {
+          const name = f.name.replace(/\.\w+$/, ''), r = new FileReader();
+          r.onload = async () => {
+            await add(name, r.result);
+            try { localStorage[KEY + name] = r.result; } catch {}
+            use(name);
+          };
+          r.readAsDataURL(f);
+        }
+      });
+      sel.append(el('option', '', TIMES));
       sel.onchange = () => use(sel.value);
       const box = el('div', 'fonts');
-      box.append(step('‹', -1), sel, step('›', 1));
+      box.append(btn('‹', 'Предыдущий', () => step(-1)), sel, btn('›', 'Следующий', () => step(1)), btn('×', 'Убрать шрифт', forget), hint);
       document.body.append(box);
-      use(FONTS.includes(localStorage.serif) ? localStorage.serif : FONTS[0]);
+      for (const name in SHELF) await add(name, SHELF[name]).catch(() => {});
+      for (const k of Object.keys(localStorage).filter(k => k.startsWith(KEY))) await add(k.slice(KEY.length), localStorage[k]).catch(() => localStorage.removeItem(k));
+      use(names().includes(localStorage.serif) ? localStorage.serif : TIMES);
     }
   </script>
 </body>

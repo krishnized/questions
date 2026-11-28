@@ -20,7 +20,7 @@
     h1 { margin: 0; font: 400 3.25rem/1.05 var(--serif); }
     .lede { margin: .6rem 0 2.25rem; color: var(--mute); font-size: 1.05rem; }
 
-    ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+    ul, ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
     li { border-bottom: 1px solid var(--line); }
     li a { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr) auto; align-items: center; column-gap: 1.4rem; padding: 1.25rem 0; color: inherit; text-decoration: none; }
     .avatar { width: 4.5rem; height: 4.5rem; border-radius: 50%; object-fit: cover; display: grid; place-items: center; background: #f1f1f1; color: var(--mute); font: 1.9rem var(--serif); }
@@ -28,6 +28,10 @@
     li a:hover .name { text-decoration-line: underline; }
     .aka { display: block; margin-top: .2rem; color: var(--mute); }
     .count { color: var(--mute); white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+    h2 { margin: 3.25rem 0 .9rem; font: 400 2.1rem/1.2 var(--serif); }
+    li a.q { grid-template-columns: minmax(0, 1fr) auto; padding: .85rem 0; }
+    .q .name { font-size: 1.35rem; }
 
     .om { position: fixed; right: 1.25rem; bottom: 1rem; font: 1.4rem/1 "Devanagari MT", Mangal, "Noto Serif Devanagari", var(--serif); color: var(--ink); opacity: .25; text-decoration-line: none; transition: opacity .2s; }
     .om:hover { opacity: .8; }
@@ -40,6 +44,10 @@
       .avatar { width: 3.5rem; height: 3.5rem; font-size: 1.5rem; grid-row: span 2; }
       .name { font-size: 1.3rem; }
       .count { grid-column: 2; margin-top: .25rem; font-size: .9rem; }
+      h2 { margin-top: 2.25rem; font-size: 1.6rem; }
+      li a.q { grid-template-columns: minmax(0, 1fr); }
+      .q .name { font-size: 1.15rem; }
+      .q .count { grid-column: 1; }
     }
   </style>
 </head>
@@ -78,6 +86,16 @@
       </a></li>
     {%- endfor %}
     </ul>
+    {%- comment -%} The page that lists `questions` in its front matter is the list of frequent questions. {%- endcomment -%}
+    {%- assign top = site.pages | where_exp: "p", "p.questions" | first -%}
+    {%- if top %}
+    <h2>{{ top.title }}</h2>
+    <ol>
+    {%- for q in top.questions %}
+      <li><a class="q" href="{{ top.url | remove_first: '/' | remove: '.html' }}#{{ q.id }}"><span class="name">{{ q.q }}</span><span class="count">{{ q.n }}</span></a></li>
+    {%- endfor %}
+    </ol>
+    {%- endif %}
   </main>
   <a class="om" href="https://krishnized.com/license/">ॐ</a>
 </body>
