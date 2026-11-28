@@ -86,6 +86,18 @@ Needs the owner's decision before starting: Russian or English, and which body o
 - Row times in old episodes can be off by minutes. Match a row to the captions by its words first, by its time second.
 - The index uses non-breaking spaces after short prepositions. Fold whitespace before matching text.
 
+## Running in the cloud
+
+Checked on 2026-11-28 with a one-off cloud task, `probe: YouTube from cloud`:
+
+- The sandbox is Ubuntu 24.04 with 4 CPUs, 15 GB RAM, about 60 GB of free disk and no GPU. `ffmpeg`, `uv` and `python3` are present; `python3 -m pip install -U yt-dlp` works.
+- The repository is cloned from GitHub, so only pushed work exists there.
+- Network is the blocker. In the Default environment only the package registries answered. `youtube.com`, `googlevideo.com`, `huggingface.co` and `vedabase.io` all returned `403 Forbidden (agent proxy: no rule or network setting allows this host)`. Before any run the owner opens them in the environment's network settings at claude.ai/code: allow those domains with their subdomains, or switch the environment to Full.
+- Still unknown: whether YouTube serves captions to the cloud's address at all. Datacentre addresses are often met with the same bot check. Test first with one channel listing and one caption file. If YouTube refuses, stop and report; no cookies, no proxies.
+- `mlx-whisper` runs on Apple hardware only. In the cloud use `faster-whisper` on CPU (`uv pip install faster-whisper`, model `small` or `medium`) for the doubtful clips only, or skip the audio check and list those rows as unverified.
+- Hand the work back as a branch (`cccp-pilot`), never on `main`. The owner reviews and merges.
+- A cloud session pauses when idle and does not bring subagents back afterwards. Keep progress in files under `.work/cccp/` so a rerun picks up where the last one stopped.
+
 ## Open decisions for the owner
 
 1. `cccp.md` today carries summaries of his answers ("Употребление мяса: не абсолютно плохо…"). Keep them, or reduce those rows to questions like the rest?
