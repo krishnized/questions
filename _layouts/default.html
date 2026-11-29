@@ -95,15 +95,6 @@
     .om { position: fixed; right: 1.25rem; bottom: 1rem; font: 1.4rem/1 "Devanagari MT", Mangal, "Noto Serif Devanagari", var(--serif); color: var(--ink); opacity: .25; text-decoration-line: none; transition: opacity .2s; }
     .om:hover { opacity: .8; }
 
-    /* ?fonts: typeface picker. --adj holds Times' x-height so a tried face keeps the same apparent size */
-    h1, .content h2, .time, .text, .empty { font-size-adjust: var(--adj, none); }
-    .fonts { position: fixed; right: 3.5rem; bottom: .65rem; z-index: 2; display: flex; align-items: center; padding: .2rem; border: 1px solid var(--line); border-radius: 2rem; background: #fff; }
-    .fonts select, .fonts button { border: 0; background: none; font: inherit; font-size: .95rem; color: var(--ink); cursor: pointer; }
-    .fonts select { padding: 0 .2rem; outline-offset: .2rem; }
-    .fonts button { width: 1.9rem; height: 1.9rem; border-radius: 50%; color: var(--mute); }
-    .fonts button:hover { background: #f1f1f1; color: var(--ink); }
-    .fonts .hint { padding: 0 .7rem 0 .3rem; color: var(--mute); font-size: .9rem; }
-
     dialog { width: min(90vw, 60rem); max-width: none; padding: 0; border: 0; background: none; }
     dialog::backdrop { background: rgba(0, 0, 0, .85); }
     dialog iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: .5rem; }
@@ -372,65 +363,6 @@
     // Layout changed under the browser's initial anchor jump; redo it
     document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: 'instant' });
     state.sync();
-
-    // ?fonts: try a typeface on the live page. Drop font files (.otf .ttf .woff2) anywhere on it;
-    // they stay in this browser's storage and never reach the site. The normal page loads none of this.
-    if (new URLSearchParams(location.search).has('fonts')) {
-      const TIMES = 'Times New Roman', KEY = 'font:';
-      // Faces their makers serve under an open licence. Licensed ones (Pangram Pangram, Wremena…) come in as dropped trial files
-      const SHELF = {
-        'Geist Serif': 'https://cdn.jsdelivr.net/npm/geist@1.9.2/dist/fonts/geist-serif/GeistSerif-Regular.woff2',
-        'Literata': 'https://api.fontshare.com/v2/css?f[]=literata@400,400i,600&display=swap',
-        'Lora': 'https://api.fontshare.com/v2/css?f[]=lora@400,400i,600&display=swap',
-      };
-      const root = document.documentElement.style, sel = el('select', ''), hint = el('span', 'hint', 'или перетащите сюда файл шрифта');
-      const names = () => [...sel.options].map(o => o.value);
-      // A face without Russian letters falls back silently; two fallbacks of different width expose it
-      const ctx = document.createElement('canvas').getContext('2d');
-      const width = (name, fallback) => (ctx.font = `40px "${name}", ${fallback}`, ctx.measureText('Жщя').width);
-      const add = async (name, src) => {
-        if (src.includes('/css?')) {
-          await new Promise((ok, fail) => document.head.append(Object.assign(el('link', ''), { rel: 'stylesheet', href: src, onload: ok, onerror: fail })));
-          await document.fonts.load(`1em "${name}"`, 'Жщя');
-        } else document.fonts.add(await new FontFace(name, `url(${src})`).load());
-        const cyr = width(name, 'monospace') === width(name, 'serif');
-        if (!names().includes(name)) sel.append(Object.assign(el('option', '', cyr ? name : `${name} · нет кириллицы`), { value: name }));
-      };
-      const use = name => {
-        root.setProperty('--serif', `"${name}", "Times New Roman", Times, serif`);
-        root.setProperty('--adj', name === TIMES ? 'none' : .448);
-        sel.value = localStorage.serif = name;
-      };
-      const btn = (text, title, onclick) => Object.assign(el('button', '', text), { title, onclick });
-      const step = d => use(names().at((names().indexOf(sel.value) + d) % sel.options.length));
-      const forget = () => {
-        if (sel.value === TIMES || sel.value in SHELF) return;
-        localStorage.removeItem(KEY + sel.value);
-        sel.selectedOptions[0].remove();
-        use(TIMES);
-      };
-      addEventListener('dragover', e => e.preventDefault());
-      addEventListener('drop', e => {
-        e.preventDefault();
-        for (const f of e.dataTransfer.files) {
-          const name = f.name.replace(/\.\w+$/, ''), r = new FileReader();
-          r.onload = async () => {
-            await add(name, r.result);
-            try { localStorage[KEY + name] = r.result; } catch {}
-            use(name);
-          };
-          r.readAsDataURL(f);
-        }
-      });
-      sel.append(el('option', '', TIMES));
-      sel.onchange = () => use(sel.value);
-      const box = el('div', 'fonts');
-      box.append(btn('‹', 'Предыдущий', () => step(-1)), sel, btn('›', 'Следующий', () => step(1)), btn('×', 'Убрать шрифт', forget), hint);
-      document.body.append(box);
-      for (const name in SHELF) await add(name, SHELF[name]).catch(() => {});
-      for (const k of Object.keys(localStorage).filter(k => k.startsWith(KEY))) await add(k.slice(KEY.length), localStorage[k]).catch(() => localStorage.removeItem(k));
-      use(names().includes(localStorage.serif) ? localStorage.serif : TIMES);
-    }
   </script>
 </body>
 </html>
