@@ -31,7 +31,34 @@
 
     h2 { margin: 3.25rem 0 .9rem; font: 400 2.1rem/1.2 var(--serif); }
     li a.q { grid-template-columns: minmax(0, 1fr) auto; padding: .85rem 0; }
+    .all { display: inline-block; margin-top: 1rem; color: var(--blue); font-size: 1.05rem; text-decoration: none; }
+    .all:hover { text-decoration: underline; text-underline-offset: .22em; text-decoration-thickness: 1px; }
     .q .name { font-size: 1.35rem; }
+
+    /* Search across every lecturer's page: the pages themselves are the index, fetched when the first letter is typed */
+    .search { display: flex; align-items: center; gap: .9rem; margin: 0 0 2rem; padding: 0 1.1rem; height: 3.25rem; border: 1px solid #c8c8c8; border-radius: .5rem; }
+    .search:focus-within { border-color: var(--blue); }
+    .search svg { width: 1.5rem; height: 1.5rem; color: var(--blue); flex: none; }
+    .search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: inherit; font-size: 1.05rem; color: var(--ink); }
+    .search input::placeholder { color: #767676; }
+    .search output { flex: none; color: var(--mute); font-size: .95rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    [hidden] { display: none !important; }
+    .searching > ul, .searching > ol, .searching > h2 { display: none; }
+    .hits h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 2rem 0 0; padding-bottom: .5rem; border-bottom: 1px solid var(--line); font: 400 1.75rem/1.2 var(--serif); }
+    .hits h3 a { color: var(--blue); text-decoration: none; }
+    .hits h3 a:hover { text-decoration: underline; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+    .hits h3 span { font: .95rem var(--sans); color: var(--mute); white-space: nowrap; }
+    .hits ol { border-top: 0; }
+    .hits li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); column-gap: 1.1rem; padding: .9rem 0; }
+    .hits .time { display: block; padding: 0; font: 1.375rem/1.4 var(--serif); color: var(--blue); }
+    .hits p { margin: 0; }
+    .hits .text { font: 1.3rem/1.4 var(--serif); text-wrap: pretty; overflow-wrap: break-word; }
+    .hits .who { margin-top: .3rem; color: var(--mute); }
+    .hits .ans { margin-top: .4rem; font: italic 1.1rem/1.45 var(--serif); color: #4a4a4a; text-wrap: pretty; }
+    .hits mark { background: #fff1a8; color: inherit; }
+    .hits .more { display: block; padding: .9rem 0 0; color: var(--blue); text-decoration: none; }
+    .hits .more:hover { text-decoration: underline; }
+    .note { margin: 1.5rem 0 0; color: var(--mute); font-size: 1.05rem; }
 
     .om { position: fixed; right: 1.25rem; bottom: 1rem; font: 1.4rem/1 "Devanagari MT", Mangal, "Noto Serif Devanagari", var(--serif); color: var(--ink); opacity: .25; text-decoration-line: none; transition: opacity .2s; }
     .om:hover { opacity: .8; }
@@ -48,6 +75,15 @@
       li a.q { grid-template-columns: minmax(0, 1fr); }
       .q .name { font-size: 1.15rem; }
       .q .count { grid-column: 1; }
+      .search { height: 2.85rem; gap: .6rem; margin-bottom: 1.5rem; padding: 0 .8rem; }
+      .search svg { width: 1.3rem; height: 1.3rem; }
+      .search input { font-size: 1rem; }
+      .hits h3 { font-size: 1.3rem; }
+      .hits li { display: block; padding: .65rem 0; }
+      .hits .time { margin-bottom: .1rem; font: .9rem/1.3 var(--sans); }
+      .hits .text { font-size: 1.05rem; }
+      .hits .who { font-size: .85rem; }
+      .hits .ans { font-size: .95rem; }
     }
   </style>
 </head>
@@ -55,6 +91,12 @@
   <main>
     <h1>{{ page.title }}</h1>
     <p class="lede">Ответы наставников на вопросы слушателей: таймкоды, темы, поиск.</p>
+    <label class="search" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg>
+      <input type="search" placeholder="Поиск по всем авторам" autocomplete="off">
+      <output></output>
+    </label>
+    <div class="hits" hidden></div>
     <ul>
     {%- capture nl %}
 {% endcapture -%}
@@ -82,7 +124,7 @@
       <li><a href="{{ p.url | remove_first: '/' | remove: '.html' }}">
         {% if p.avatar %}<img class="avatar" src="{{ p.avatar }}" alt="">{% else %}<span class="avatar" aria-hidden="true">{{ p.author | slice: 0 }}</span>{% endif %}
         <span><span class="name">{{ p.author }}</span>{% if p.aka %}<span class="aka">{{ p.aka }}</span>{% endif %}</span>
-        <span class="count">{{ videos }} видео · {{ n }} {{ word }}</span>
+        <span class="count">{{ videos }} {{ p.units | default: "видео" }} · {{ n }} {{ word }}</span>
       </a></li>
     {%- endfor %}
     </ul>
@@ -91,12 +133,94 @@
     {%- if top %}
     <h2>{{ top.title }}</h2>
     <ol>
-    {%- for q in top.questions %}
+    {%- for q in top.questions limit: 12 %}
       <li><a class="q" href="{{ top.url | remove_first: '/' | remove: '.html' }}#{{ q.id }}"><span class="name">{{ q.q }}</span><span class="count">{{ q.n }}</span></a></li>
     {%- endfor %}
     </ol>
+    {%- if top.questions.size > 12 %}
+    <a class="all" href="{{ top.url | remove_first: '/' | remove: '.html' }}">Все вопросы: {{ top.questions.size }} →</a>
+    {%- endif %}
     {%- endif %}
   </main>
-  <a class="om" href="https://krishnized.com/license/">ॐ</a>
+  <a class="om" href="https://krishnized.com/">ॐ</a>
+  <script type="module">
+    const main = document.querySelector('main'), box = document.querySelector('.search'), input = box.querySelector('input'), out = box.querySelector('output'), hits = document.querySelector('.hits');
+    const norm = s => s.toLowerCase().replace(/ё/g, 'е').replace(/\s+/g, ' ');
+    const el = (tag, cls, text = '') => Object.assign(document.createElement(tag), { className: cls, textContent: text });
+    const plural = n => { const d = n % 10, h = n % 100; return d === 1 && h !== 11 ? 'вопрос' : d >= 2 && d <= 4 && (h < 12 || h > 14) ? 'вопроса' : 'вопросов'; };
+    const PER = 5;        // rows shown per lecturer; the rest are one click away on his own page
+    const authors = [...main.querySelectorAll(':scope > ul a')].map(a => ({ href: a.getAttribute('href'), name: a.querySelector('.name').textContent, rows: null }));
+    box.hidden = false;
+
+    // One row of a lecturer's page as text: time link, question, asker, answer in brief, tags (the same reading as the page's own script)
+    const row = (li, sec) => {
+      const c = li.cloneNode(true), time = c.firstElementChild;
+      if (time?.tagName !== 'A' || time.getAttribute('href').startsWith('#')) return null;       // a recording's second, or a passage of a book
+      time.remove();
+      const tags = [...c.querySelectorAll('a[href^="#"]')].filter(a => a.textContent.startsWith('#')).map(a => (a.remove(), a.textContent.slice(1)));
+      c.querySelectorAll('ol, ul').forEach(l => l.before(' ', ...l.querySelectorAll('li')));
+      let last = c.lastChild;
+      while (last?.nodeType === 3 && !last.data.trim()) last = last.previousSibling;
+      const ans = last?.tagName === 'EM' && last.previousSibling?.nodeType === 3 && /\n\s*$/.test(last.previousSibling.data) ? (last.remove(), last.textContent.trim()) : '';
+      if (c.firstChild?.nodeType === 3) c.firstChild.data = c.firstChild.data.replace(/^\s*[—–−-]\s*/, '');
+      const first = [...c.childNodes].find(n => n.nodeType !== 3 || n.data.trim());
+      const who = first?.tagName === 'EM' ? (first.remove(), first.textContent.trim()) : '';
+      const q = c.textContent.replace(/^\s*:\s*/, '').replace(/\s+/g, ' ').trim();
+      return { label: time.textContent.trim(), href: time.getAttribute('href'), q, who, ans, tags, sec, hay: norm([q, who, ans, sec, ...tags].join(' ')), tagHay: tags.map(norm) };
+    };
+    const load = async a => {
+      const doc = new DOMParser().parseFromString(await (await fetch(a.href + '.html')).text(), 'text/html');
+      a.rows = []; let sec = '';
+      for (const n of doc.querySelector('.content')?.children ?? []) {
+        if (n.tagName === 'H2') sec = [...n.childNodes].map(x => x.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean).join(' · ');
+        else if (n.tagName === 'UL' || n.tagName === 'OL') for (const li of n.children) { const r = row(li, sec); if (r) a.rows.push(r); }
+      }
+    };
+    let loading;
+    const ready = () => loading ??= Promise.all(authors.map(a => load(a).then(() => show(), () => { a.rows = []; a.failed = true; show(); })));
+
+    // "#Тег" filters by tag (exact, else by prefix); anything else is plain text
+    const matcher = q => q.startsWith('#') ? (t => r => r.tagHay.some(x => x === t) || r.tagHay.some(x => x.startsWith(t)))(q.slice(1)) : r => r.hay.includes(q);
+    const marked = (text, q) => {
+      const p = el('span', ''), t = norm(text);
+      if (q.startsWith('#') || t.length !== text.length) return p.textContent = text, p;
+      let i = 0;
+      for (let j = t.indexOf(q); j >= 0; j = t.indexOf(q, i)) { p.append(text.slice(i, j), el('mark', '', text.slice(j, j + q.length))); i = j + q.length; }
+      p.append(text.slice(i));
+      return p;
+    };
+    const show = () => {
+      const q = norm(input.value.trim());
+      main.classList.toggle('searching', q.length > 1);
+      hits.hidden = q.length < 2; out.textContent = '';
+      if (q.length < 2) return;
+      const hit = matcher(q); let total = 0;
+      hits.replaceChildren();
+      for (const a of authors) {
+        if (!a.rows) continue;
+        const found = a.rows.filter(hit); total += found.length;
+        if (!found.length) continue;
+        const h = el('h3', ''), link = el('a', '', a.name); link.href = a.href + '?q=' + encodeURIComponent(input.value.trim());
+        h.append(link, el('span', '', found.length + ' ' + plural(found.length)));
+        const ol = el('ol', '');
+        for (const r of found.slice(0, PER)) {
+          const li = el('li', ''), t = el('a', 'time', r.label), d = el('div', ''); t.href = r.href;
+          d.appendChild(el('p', 'text')).append(marked(r.q, q));
+          d.append(el('p', 'who', [r.who && '— ' + r.who, r.sec].filter(Boolean).join(' · ')));
+          if (r.ans) d.appendChild(el('p', 'ans')).append(marked(r.ans, q));
+          li.append(t, d); ol.append(li);
+        }
+        hits.append(h, ol);
+        if (found.length > PER) { const m = el('a', 'more', `Все ${found.length} у автора →`); m.href = link.href; hits.append(m); }
+      }
+      const pending = authors.filter(a => !a.rows).length;
+      out.textContent = total ? total + ' ' + plural(total) : '';
+      if (pending) hits.append(el('p', 'note', 'Загружаю страницы авторов…'));
+      else if (!total) hits.append(el('p', 'note', 'Ничего не найдено'));
+    };
+    let timer;
+    input.addEventListener('input', () => { ready(); clearTimeout(timer); timer = setTimeout(show, 150); });
+    input.addEventListener('focus', ready, { once: true });
+  </script>
 </body>
 </html>
