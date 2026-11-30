@@ -17,6 +17,7 @@ One page per lecturer, one `##` section per recording, one row per question, the
 | `sagara.md` | Бхакти Расаяна Сагара Свами | @sagara_swami, @sagara_maharaj | `lec.py md sagara` |
 | `madana.md` | Мадана-мохан дас | @madanamohan | `lec.py md madana` |
 | `dayavan.md` | Даяван Свами | @Dayavan_Swami | `lec.py md dayavan` |
+| `prabhupada.md` | Шрила Прабхупада | books, not recordings | `.work/prabhupada/md.py`; `check.py` proves every answer is his words verbatim |
 
 The main page's search across lecturers reads the pages themselves when the visitor types, so there is no index to rebuild; a new page joins it, and the list of lecturers, by having `author:` in its front matter.
 
@@ -60,6 +61,19 @@ A campaign over a channel runs for days and is handed from lead to lead. Its sta
 - `.work/<slug>/unsure.txt`: every dropped row and judgement call, by batch.
 - `.work/lectures/runbook.md`: one section per lecturer, written by the leads; its last «Next» or «Hand-over» line says where to go on, and the section lists the recordings to leave out and what is particular to the channel.
 - The caption queue is in the scratch folder and does not survive it: `update.py caps <slug>` queues again whatever has no captions on disk.
+
+## Campaigns under way (2026-11-30, 11:40)
+
+What the owner has decided, and where each channel stands. Update this list when a campaign ends or a decision changes.
+
+- **Бхакти Расаяна Сагара Свами**: the whole channel (about 2,500 lectures; three in four end with questions; about 49K scout tokens each). 112 recordings on the page.
+- **Даяван Свами, Мадана-мохан дас**: at least 100 recordings each, then the rest of the channel. 78 and 50 on the page.
+- **Бхакти Вигьяна Госвами**: the whole channel, newest first; done back to mid-2020 (149 recordings). About one lecture in three ends with questions.
+- **Чайтанья Чандра Чаран прабху's lectures**: the whole channel; done back to early 2025 (350 lectures). Five lectures lost their first question to a late start (listed in the runbook's cccpl section).
+- **Шрила Прабхупада**: one book done. Next in the same form on ahakimov.com, awaiting the owner's choice: «Наука самоосознания», «Жизнь происходит из жизни», «Путешествие вглубь себя», «В поисках просветления».
+- **FAQ**: built for precision; about 10,000 candidate pairs are unread, so counts are lower bounds (`python3 .work/top.py new` lists candidates).
+- Captions for all five channels are queued in the scratch folder, about 6,000 recordings, days of fetching. If the folder is gone: `update.py list`, the worker, `update.py caps <slug>`.
+- Open with the owner: darkening the grey secondary text (`--mute: #7a7a7a`, 4.3:1) to pass contrast.
 
 ## The YouTube worker
 

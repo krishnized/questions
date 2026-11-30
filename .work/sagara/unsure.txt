@@ -337,3 +337,19 @@ note: b7: hand-set starts from hand.json for HO5PqDtkWtM, -KJzD80YwHY, 3JKdKw8M8
 cpmWRJvScyk 47:47 lead: he deferred it and answered after two other questions (3798-4042); a null here would say he did not answer :: Мы читаем «Нектар преданности», глава 18: Рупа Госвами в молитве Кришне пишет, что у него нет ни вкуса, ни памяти, ни желания. Мы сами такие, как неофиты. Почему он так пишет?
 cpmWRJvScyk 1:07:37 lead: the asker's turn is garbled; it names senior disciples who left and asks for a story about one of them :: Как теперь относиться к старшим ученикам Прабхупады, которые много вложили в движение, а затем упали или отошли от него?
 note: b8: aLnsN-TlQoI (a co-presenter adds a story at 4185): rows kept on «Харе Кришна, Махарадж» (3705, 4227). cpmWRJvScyk 5327: «Индрадьюмны Свами» kept, the caption carries «Индрадмна с вами»; «меньше трети» and «надеется, что вернутся» cut, not in the captions.
+## batch 9
+4v1XFUiWKxc 51:52 scout: first line of the excerpt, 'what is our separation from Krishna?'; most likely his own rhetorical question closing the lecture (he answers it in the next line), speaker cannot be told
+Z0jUKcS_QoY 1:38:09 scout: short side question 'which AI did you talk to, give a link?' from the hall, answered in half a line (Google); speaker not marked, kept out as a minor clarification
+jsIdsnw6g6E 21:55 scout: self-introduction round: 'what signs show I am doing the right thing' stated as a personal expectation, not answered by him
+jsIdsnw6g6E 25:01 scout: self-introduction round: how to pass the taste of spiritual principles to a team and link growth with the path, stated as an expectation, no answer
+jsIdsnw6g6E 35:08 scout: self-introduction round: how to combine material and spiritual and overcome material desires, stated as a 'запрос', no answer
+jsIdsnw6g6E 39:34 scout: self-introduction round: wants to understand if his business direction fits his nature, stated as an expectation, no answer
+jsIdsnw6g6E 43:58 scout: self-introduction round: how to tell God speaking through others from one's own ego, stated as a 'запрос', no answer
+jsIdsnw6g6E 52:43 scout: self-introduction round: wants to learn building a team and leadership, stated as a 'запрос', no answer
+SwKVgnSDd6o 1:06:17 lead: a request to confirm what the asker read (Radharani's cooking never repeats), answered «Да… Не повторяется»: a check answered yes, no point of his :: Правда ли, что Радхарани каждый день готовит Кришне и еда никогда не повторяется? Так я читал в «Бхагаватам» и слышал от старших преданных.
+note: b9 (second lead): read the 3 flagged rows and two rows per written recording (16) beside the asker's turn and the whole answer stretch, and every row with a scout note.
+note: EYYushMML2w 5176: ctx «Раньше занималась медитациями» not her words (she says «в своё время занималась медитациями»): null. The scout linked the 19 signs on Krishna's feet to «not falling»; he names them only as one of his «108 методов» for japa: rewritten.
+note: x-gQ9147fJE 3065: «сама жизнь убивает бесчисленных существ» not in the captions; his words «грехи на каждом шагу… каждое дыхание греховное».
+note: kJMj7vIys88 3303: «предложил, значит и решай» not his; he cites a principle «предлагаешь – делай… бери ответственность» and says Прабхупада used it. 4886: order and wording set to his.
+note: EYYushMML2w 4018: q cut to what the asker asks; «низкой самооценки» was the scout's reading.
+note: New 'none' in batch 9's plan (7): mU9pZNJjGrg, Fz36obcWn-o, 4rcUxkGurmM are misses, set in hand.json (queued for batch 10); xnAudu-Vy1E, eZgDNBnL0YA (parts 1 of 2), kFWDUA-b7qw (Артха-ретрит 4, ends in thanks), gX5ladSegTs (festival opening) have no questions.
