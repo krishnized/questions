@@ -1,0 +1,155 @@
+# Judgement calls, «Совершенные вопросы, совершенные ответы», 2026-11-30
+
+Rule kept throughout: a row is a turn that asks him something (a question, an explicit request, or a personal difficulty put to him for guidance). Objections and opinions that ask nothing are not rows (ch2 ¶20, ¶22-24; ch5 ¶13, ¶17; ch9 ¶49), though he answers them.
+Answers avoid the site's typos where his answer can be cut around them, the cut marked «…» (ch1 rows 9, 25, 27; ch4 row 9; ch6 row 3; ch9 row 15). A typo left inside a quote is the source's.
+
+## Lead review (chapter 2 written by the lead; chapters 4 and 9 read row by row beside the text; the rest: every row a scout flagged and samples)
+ch1 row 5: answer moved to ¶22 («Потому что Он всегда дразнил гопи.»): the checker had refused his paragraphs labelled «Бхактиведанта Свами (смеясь)»; fixed in check.py.
+ch1 row 9: answer cut around the typo «станет Молиться» and extended to ¶42.
+ch3 row 1: «Истинная цель жизни: познать Бога?» reworded «…в том, чтобы познать Бога?».
+ch4 row 10: «Да.» restored at the head of the answer.
+ch5 row 1: Bob says «Я спрашиваю об этом…»: put as his question «Как убедить их…?».
+ch6 dropped ¶152 (Bob asks about the deal in a story of his Guru Maharaja; he declines): a detail of a story, no teaching, no answer.
+ch7 dropped ¶105 (Шйамасундара: «Они и едят их?» about the tribes in his example; «Да.»): a detail of a story, no teaching.
+ch9 row 5 merged into row 4: the scout had added «разве это не материальное тело?», which Barbara did not say; her words are kept as said.
+ch9 row 16: answer extended by his next sentence.
+Kept, though stated rather than asked (each a personal difficulty he answers as a question): ch4 ¶40 (marriage plans), ch6 ¶127 (prasad he dislikes), ch7 ¶113 (Гирираджа on chanting attentively), ch6 ¶109 (cut off: «Ваши страдания это не та же боль, что…»).
+Site markup: ch1 ¶17 label with its colon outside the bold name (fixed in text.py); ch7 ¶74 «Ирма Прабхупада» is him; ch7 ¶26 prints a line of Bob's inside his paragraph (row 6 carries it).
+
+## Scout notes, chapter 1 (Sonnet)
+p7 skip: «Всепривлекающий?» only echoes his word.
+p23 skip: Шйамасундара «Дразнил?» only echoes.
+p51 skip: «Как вы сказали?» request to repeat.
+p62, p64 skip: Боб's remarks (he came as a teacher; one can teach without perfect knowledge), no question. The question is p74.
+p70 skip: remark about Indian magicians, asks nothing.
+p76, p78 skip: Боб's and Шйамасундара's restatements of his point, no question.
+p82, p84 skip: objections («вся наука ненаучна», «наука строится на предположениях»).
+p98 skip: «Какое количество?» clarification inside his own rhetorical question.
+p116 skip: objection about solar energy in food.
+p125 skip: «Кришнаиты?» echo.
+p129 skip: «Это отделенные энергии?» echoes his words; the answer gives only the milk-and-cow example. The real question on the topic is p133 (row 21).
+p131 skip: Шйамасундара «Это как бы побочный продукт?», answered by «Да.» alone.
+p157 skip: Шйамасундара's remark.
+p17-18 skip: the book's markup glues Шйамасундара's remarks to Prabhupada's label; no question.
+Merged: p31-33 (Боб's example of a man who wants power and knows it is wrong) into row 7 (p29), answer taken from p30 and p34. p37 («Именно таким путем, молясь Кришне?») into row 8 (p35). p147 (Божество is Кришна only if you know how to worship) into row 25 (p145), answer from p146 and p148.
+Row 5 (p21 «Как это?»): kept as its own row with context «Кришна был величайшим плутом»; the answer comes from p24 only because the checker does not accept p22 (his label there is «Бхактиведанта Свами (смеясь)»); the best line, «Потому что Он всегда дразнил гопи.», is in p22.
+Row 9 (p39): answer is p40 only; his label at p42 carries «(посмеиваясь)», which the checker rejects. p40 keeps the book's typo «станет Молиться».
+Unsure: row 12 (p66). Боб recaps the morning's talk and asks to be corrected («поправьте меня», «правильно ли я понял»): a confirmation request, not an open question. Kept as a row, answer is his confirmation in p69.
+Unsure: row 17 (p106). His answer (p107) is mostly rhetorical questions pointing back to the previous answer; the substance is in row 16.
+Row 16 (p92): the answer is p105 only (his conclusion after the dialogue in p95-104); the water/ocean argument itself is in p95-103 and is not quoted.
+Row 19 (p123): «То же самое» in the question refers to his p121 (the body is made of its owner's energy); the condensed question drops it.
+Row 20 (p127 «Как это понять?»): context added from his p126; the asker said only «Как это понять?».
+Row 25 and 27: his typos «Не становится Это и есть Кришна.» and «отдельно от Кришны Кришна говорит» are kept as printed.
+
+## Scout notes, chapter 3 (Sonnet)
+p2, p42, p48, p88 skip: echoes of his last words ("Истинной цели?..", "Метода йоги?", "Пение мантры", "Кришна?").
+p12 skip: his own question ("Что говорит ваша наука..."); p13 and p15 are Bob's reply and remark.
+p34 skip: "Можно я задам еще вопрос об этом?" asks permission only. p115 skip: same, "Могу ли я задать еще вопрос?".
+p52 skip: "Нужно суметь удовлетворить Господа, чтобы Он открыл Себя? Правильно?" restates his p51 for confirmation, he answers "Да." (could be argued a row).
+p56, p58 skip: Преданный's remarks ("Или представителя Бога", "Это проще"). p80, p82, p92 skip: "Я понял", "И еще...", "Я понимаю, но...". p113 skip: praise.
+Merged: p18 with p20 ("Она остается неизменной при переходе из одной жизни в следующую?"); q carries the context in a few words, answer from p19 and p21.
+Merged: p26 with p28, p30, p32 (same question on equality of souls repeated, then "расскажите об этом подробнее"); answer from p31 and p33 only, not p27 or p29 ("Да.").
+Merged: p36 with p38 (same question put twice; his p37 only finishes Bob's phrase).
+Merged: p70 with p72 (same question, then narrowed); answer from p73 and p75.
+Merged: p101 with p103 ("Без посредников?"); answer from p104 only.
+Merged: p107 with p109 ("Чье дело?"); answer from p108 and p110.
+Unsure p70/p72: his p73 says the guru is Krishna's representative with signs; it only indirectly answers "how does he differ", kept as his answer (p71 "Да." answers the first half).
+Unsure p96: "А сейчас вы это знаете по милости Кришны?" is vague ("это"); kept, his p97 and p100 answer it indirectly (knowledge passed without change).
+Unsure p111: "А что это означает?" refers to the verse in his p110; q adds the verse words as context.
+Unsure p86: q has "Кришна" for Bob's "Он"; dash dropped from the quoted «Я духовный учитель» (checker bars em-dash in q).
+Unsure p24, p26: p26 asks the same of devotees "in Krishna consciousness"; kept separate from p24 because his answers differ (qualitatively same vs individual).
+Unsure p4: q "Истинная цель жизни: познать Бога?" (colon for the dash).
+
+## Scout notes, chapter 4 (Sonnet)
+p13, p15, p17 skip: Bob's one-word reply ("Разум.") and two inferences ("Значит, помогать другому человеку?", "Значит, давать человеку знание...") that restate his p14/p16; p15 merged into row p11, answer from p16; p17 he answers "Да, это благость." (could be argued a row).
+p23 merged into row p21 ("Благотворительность — невежество?" echoes his p22, nothing new); q keeps both, dash in q written as en-dash; answer stitched from p22 (first sentence) and p24 (three kinds of charity), same merged question.
+p36 skip: "Я бы хотел больше узнать о Боге..." a wish, asks nothing. p38 skip: thanks.
+Unsure p40: "У меня все же... мои связи с домом, близкими. Женитьба... Я помолвлен..." is an unfinished remark, not a question; kept because his p41 answers it as one (marriage is no obstacle) and q is Bob's own words with no added question.
+Unsure p21: "Если у нищего нет ни гроша, а вы подаете ему милостыню..." trails off; the question is made explicit only by p23, hence the merge.
+Unsure p9, p19: answers are short ("Это благость.", "Это тоже благость."), kept as his direct answers; their q carry context in a few words ("какая это гуна", "а не даёшь знание").
+Unsure p34: q adds "выше гун" as context for "Этого уровня" (his p33).
+Unsure p7: tags Гуны, Грех for cheating.
+
+## Scout notes, chapter 5 (Sonnet)
+p1, p3, p5, p9, p13, p15, p17, p25, p27 skip: thanks, Bob's story, remarks. p5 "Если вы позволите, я хотел бы передать вам наш разговор" asks permission to tell, not a question.
+p13 and p17 skip: Bob's objection ("devotees say no happiness without Krishna consciousness, but I am sometimes happy") and its clarification; no question sentence, though he answers both (p14-p18).
+p19, p21, p23 skip: "Как вы сказали? Кришна..." request to repeat, and echoes "Мой?".
+p35 merged into row 3 (p33): same question, "Иногда я прихожу в храм..." is its continuation; his p36 answers it, quoted with p34.
+p39, p115 skip: cut-off turns, no question.
+p45 skip: "Я не могу себе представить, что смогу жить, как они" is an objection with no question; used as context in row 4 (p47).
+p57, p59, p61, p63 skip: Bob's statements and request to be allowed to speak; no question. His p64 answers nothing asked.
+p65 skip: echo "Положить железный прут в огонь?". p73, p75, p77, p79, p81, p83: Bob's half-sentences and replies to his questions about the principles, no question put to him.
+p89, p91 skip: Bob's marijuana-friends story, no question sentence (he answers in p92).
+p97 skip: "Вы говорите, что мой путь... я должен стать преданным." a statement of understanding; he asks back.
+p101, p103, p105, p107 skip: Bob's replies to his questions.
+p109 skip: "дело в том, что я этого не ощутил" a statement, no question (he answers in p110).
+p111 skip: "Значит, духовное наслаждение в том, чтобы доставлять удовольствие Богу?" echoes p110 with nothing new; p113 echo.
+p93 skip: Шйамасундара's offer, nothing asked.
+Unsure row 1 (p7): no question sentence, only "И я не знаю, как убедить их, что это стоит попробовать", but Bob says "Я спрашиваю об этом еще и потому", and he answers it (p8). q built from p7 only. Start is the paragraph opening; the question is at its end.
+Unsure row 4 (p47): his answer p54 comes after a detour (p48-p53: where does Bob return, teaching); p52 "лучше не учить" not quoted. q takes "Я не могу представить, что смогу жить, как ваши преданные" from p45 as context.
+Unsure row 5 (p55): a_p [56, 58] skips Bob's p57 ("Я старался следовать"); p58 is his reply to p57 but states the point of the answer.
+Unsure row 7 (p95): his answer is one short line; then he asks back (p98, p100).
+Unsure row 9 (p119): "Необходим метод" (p120) and the last sentence of p122, which also replies to Bob's p121 remark (ecstasy of devotees), a continuation of the same topic. q gives "не регулярно" as "нерегулярно".
+Row 2 (p29) start is the guest's address «Бхактиведанта Свами, у меня вопрос».
+
+## Scout notes, chapter 6 (Sonnet)
+p1,3,5,7,9,12,17 skip: Шйамасундара's remarks that prompt him, nothing asked.
+p19-23,27 skip: Bob's thanks and farewell, no question. p25 is a row (asks whether to stay).
+p29 skip: "Что вы назвали последним?" asks him to repeat his last word. p31 skip: echo "Игры."
+p49 skip: request to repeat. p86 skip: "Простите?" p88 skip.
+p63, p65, p67, p69 skip: Bob's remarks ("вы, вероятно, лучший из преданных", "Значит, вы лучший преданный"), nothing asked. His p70 answers no question.
+p111 skip: "Вы сейчас выглядите хорошо." remark.
+p143 skip: "Мне хотелось бы задать еще один вопрос о прасаде." announces a question, asks none; he answers with a verse.
+p148 skip: "Я все еще не очень хорошо понимаю, что такое прасад. Но если хотите, я еще подумаю и завтра снова спрошу" defers the question; p149 is a remark in reply.
+p150 skip: "Некоторые блюда слишком остры, и у меня болит желудок." a complaint, no question (he answers in p151, so it could be argued a row).
+p156, p100, p102 skip: "О...", "Понятно.", agreement.
+p5 (Шйамасудара misprint) not a question.
+Merged: p55 with p57 and p59 into one row (one illness question, then "is it your karma"); answer "Да." taken from p60. p58 also says "Да." to the first half.
+Merged: p71 with p72-73 (Bob's continued turn "Лучший преданный не проповедует. А что же он делает?"); first p kept.
+Merged: p96 with p98 ("Страдал ли Христос?" repeats the question after his "Мм-м?").
+Merged: p119 with p121 and p123 (same question, narrowed to taste); answer from p124 only.
+Merged: p133 with p135 ("В Индии... кто-то..." repeats p133); his p136 also answers it, not quoted.
+Unsure p45: "Совершенная душа, преданный, чистый преданный..." is a cut-off phrase, no question word; kept because he answers it as "what is a perfect soul". q adds "кто это".
+Unsure p109: "Ваши страдания это не та же боль, что..." cut-off declarative; q left cut off (anything added would be my words). Kept because p110 corrects his own earlier "Да." in p60 (illness as result of past karma): he says it is not karma but suffering for his disciples' sins.
+Unsure p127: "А вот, скажем, прасад... некоторые мне нравятся, а некоторые нет." a problem stated, no question sentence; kept because he answers it directly and p129 and p131 follow on it.
+Unsure p152: kept with a null: he does not tell about the deal ("Я рассказываю о своем Гуру Махарадже.").
+Unsure p104: q "Такое иногда происходит" given its context from p103 (guru sick from disciples' sins).
+Row 1 (p25): personal advice to Bob, not doctrine; kept because it is a question put to him.
+Row 11 (p89): his reply starts "Да, Кришна говорит:" and a Sanskrit verse; quoted from p92 which carries the substance. The quote begins with "Но" as in the source.
+
+## Scout notes, chapter 7 (Sonnet)
+p13 skip: Bob's reply to his question about liberation.
+p15, p17, p38, p40, p49, p73, p75, p77, p79, p83, p85, p87, p103: replies, agreements or noises, no question.
+p21 merged with the embedded Bob line inside p26 («А что такое на самом деле «честность»?», printed in his paragraph 26): one row at p21, answer from p27 (his p22 asks back, p24 and p26 illustrate).
+p30 and p32 skip: Bob's objection (honest without knowing God) asks nothing; the question comes at p34 and p36, which are rows 8 and 9.
+p33 skip: his rhetorical question.
+p53 skip: request to repeat («Простите?»).
+p55 not a row of its own: context for p57; row 11 sits at p57 (the cut-off «Будут ли они...» is kept as in the source); his p58 is the nearest answer.
+p61 skip: repeat of p59.
+p63, p65, p67 skip: Bob explains who he means, asks nothing.
+p69 merged with p71 (same question made specific); his p70 is a rhetorical question and p68 answers p67, so the answer is taken from p72 only.
+p93 skip: asks permission to ask; p95 states a fact; p97 «я просто хотел спросить...» is cut off with no question content.
+p99 skip: cut off.
+p101, p107 skip: Шйамасундара and the devotee tell something, ask nothing.
+Unsure: row 4 (p7 «еще раз объяснить»): he had not defined «разумный» before, so I kept it as a request to explain, not a repeat.
+Unsure: row 12 answer is «Совсем непорядочны.» plus his cut-off sentence ending in «...» (as printed).
+Unsure: row 16 (p105 «Они и едят их?») is a trivial aside; context added from his p104.
+Unsure: row 18 (p113) is stated as a difficulty, not a question; kept because his p114 takes it as one and p116 is a full answer. Drop it if statements are not rows.
+
+## Scout notes, chapter 9 (Sonnet)
+p9 merged into row 2 (p7): the disciple restates Barbara's question for him; the row keeps her own words. Answer is p8 + p10 (p10 answers the restated question, same question, not a different one).
+p13 merged into row 3 (p11): "Вы Его видали?" only echoes p11; answer takes p12 "Да." and p14.
+p17 row 5 is unsure: "Но в храме есть изображения Кришны..." is an objection with no question mark; the q "разве это не материальное тело?" is my reading of it (it follows her p15 "не в материальном теле"), he answers it directly in p18.
+p21 "Сразу же?" kept as its own row 7 with context (adds timing, not an echo).
+p25 row 9: he sends her to the devotees ("Вы можете спросить этих молодых людей"), no answer, a null.
+p31 + p33 merged (p32 "Как вы сказали?" is a request to repeat; p33 is Bob's restatement of the same question).
+p35 kept as its own row 13 with context ("его" = the time of death).
+p40 skip: Боб "Да, это так." answers his rhetorical question about the dog.
+p45 skip: Боб "Нет." answers his rhetorical question.
+p49 skip: Боб's objection that Jesus ate meat asks nothing; he answers it at p50 but no question or request is put.
+p51 skip: Боб "Нет." answers his rhetorical question.
+p56 skip: Шйамасундара announces the car, asks nothing.
+Row 15 (p43): his p46 continues the same answer but p45 is Bob's reply to his rhetorical question between; quote taken from p44 only.
+Row 16 (p47): p48 ends with his rhetorical question, left out of the quote.
+Row 17 (p54): "А почему?" refers to the end of p53 (worship of what is closely connected with Krishna is better than worship of Vishnu); context added in q.
+

@@ -1,0 +1,26 @@
+{
+ "book": "Совершенные вопросы, совершенные ответы (Perfect Questions, Perfect Answers), перевод Бхактиведанта Бук Траст",
+ "short": "Совершенные вопросы, совершенные ответы",
+ "source": "ahakimov.com, one page per chapter; the English original is https://vedabase.io/en/library/pqpa/",
+ "front": [
+  "title: Ответы на вопросы",
+  "author: Шрила Прабхупада",
+  "aka: А.Ч. Бхактиведанта Свами Прабхупада",
+  "avatar: prabhupada.jpg",
+  "photo: Christian Jansen, CC BY 3.0",
+  "photo_url: https://commons.wikimedia.org/wiki/File:Prabhupada_on_a_morning_walk_in_Germany_1974.jpg",
+  "site: https://vedabase.io/ru/",
+  "units: бесед"
+ ],
+ "chapters": [
+  {"n": 1, "title": "Кришна — всепривлекающий", "date": "27 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/krishna-vseprivlekayuschiy.html"},
+  {"n": 2, "title": "Ведическая культура: варнашрама-дхарма", "date": "28 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vedicheskaya-kulitura-varnashrama-dharma.html"},
+  {"n": 3, "title": "Истинная цель жизни", "date": "28 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/istinnaya-celi-jizni.html"},
+  {"n": 4, "title": "Три гуны природы", "date": "28 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/tri-guny-prirody.html"},
+  {"n": 5, "title": "Путь очищения", "date": "29 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/puti-ochischeniya.html"},
+  {"n": 6, "title": "Совершенный преданный", "date": "29 февраля 1972", "note": "the heading prints «29 февраля, вечер»; the year is that of chapters 5 and 7, the same day", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/sovershennyy-predannyy.html"},
+  {"n": 7, "title": "Деятельность в сознании Кришны", "date": "29 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/deyatelinosti-v-soznanii-krishny.html"},
+  {"n": 8, "title": "Совершенствование в сознании Кришны", "date": "16 июня 1972", "note": "two letters (Bob 12 June, his reply 16 June 1972); Bob's letter asks him nothing, so the chapter has no rows and no section", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/sovershenstvovanie-v-soznanii-krishny.html"},
+  {"n": 9, "title": "Выбор будущего", "date": "4 июля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vybor-buduschego.html"}
+ ]
+}
