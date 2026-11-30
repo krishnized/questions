@@ -76,7 +76,6 @@ What the owner has decided, and where each channel stands. Update this list when
 - **Шрила Прабхупада**: one book done; the owner asked for the other four on ahakimov.com («Наука самоосознания», «Жизнь происходит из жизни», «Путешествие вглубь себя», «В поисках просветления»), a lead started 2026-11-30 12:20.
 - **FAQ**: built for precision; about 10,000 candidate pairs are unread, so counts are lower bounds (`python3 .work/top.py new` lists candidates).
 - Captions for all five channels are queued in the scratch folder, about 6,000 recordings, days of fetching. If the folder is gone: `update.py list`, the worker, `update.py caps <slug>`.
-- Open with the owner: darkening the grey secondary text (`--mute: #7a7a7a`, 4.3:1) to pass contrast.
 
 ## The YouTube worker
 

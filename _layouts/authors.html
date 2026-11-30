@@ -9,7 +9,7 @@
     :root {
       --blue: #2557d6;
       --ink: #1a1a1a;
-      --mute: #7a7a7a;
+      --mute: #767676;
       --line: #e4e4e4;
       --serif: "Times New Roman", Times, serif;
       --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -151,7 +151,7 @@
       <li><a href="{{ p.url | remove_first: '/' | remove: '.html' }}">
         {% if p.avatar %}<img class="avatar" src="{{ p.avatar }}" alt="">{% else %}<span class="avatar" aria-hidden="true">{{ p.author | slice: 0 }}</span>{% endif %}
         <span><span class="name">{{ p.author }}</span>{% if p.aka %}<span class="aka">{{ p.aka }}</span>{% endif %}</span>
-        <span class="count">{{ videos }} {{ p.units | default: "видео" }} · {{ n }} {{ word }}</span>
+        <span class="count">{{ videos }} {{ p.units | default: "видео" }}, {{ n }} {{ word }}</span>
       </a></li>
     {%- endfor %}
     </ul>
@@ -200,7 +200,7 @@
       const doc = new DOMParser().parseFromString(await (await fetch(a.href + '.html')).text(), 'text/html');
       a.rows = []; let sec = '';
       for (const n of doc.querySelector('.content')?.children ?? []) {
-        if (n.tagName === 'H2') sec = [...n.childNodes].map(x => x.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean).join(' · ');
+        if (n.tagName === 'H2') sec = [...n.childNodes].map(x => x.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean).join(', ');
         else if (n.tagName === 'UL' || n.tagName === 'OL') for (const li of n.children) { const r = row(li, sec); if (r) a.rows.push(r); }
       }
     };
@@ -221,7 +221,7 @@
     const item = (r, q = '') => {
       const li = el('li', ''), t = el('a', 'time', r.label), d = el('div', ''); t.href = r.href;
       d.appendChild(el('p', 'text')).append(marked(r.q, q));
-      d.append(el('p', 'who', [r.who && '— ' + r.who, r.sec].filter(Boolean).join(' · ')));
+      d.append(el('p', 'who', [r.who && '— ' + r.who, r.sec].filter(Boolean).join(', ')));
       if (r.ans) d.appendChild(el('p', 'ans')).append(marked(r.ans, q));
       li.append(t, d);
       return li;

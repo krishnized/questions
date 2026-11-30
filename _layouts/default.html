@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }}{% if page.author %} · {{ page.author }}{% endif %}</title>
+  <title>{{ page.title }}{% if page.author %}, {{ page.author }}{% endif %}</title>
   {% if page.avatar %}<link rel="icon" href="{{ page.avatar }}">{% endif %}
   <script>document.documentElement.className = 'js'</script>
   <style>
     :root {
       --blue: #2557d6;
       --ink: #1a1a1a;
-      --mute: #7a7a7a;
+      --mute: #767676;
       --line: #e4e4e4;
       --serif: "Times New Roman", Times, serif;
       --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -168,7 +168,7 @@
 </head>
 <body{% if page.fold %} class="fold"{% endif %}>
   <aside :onscroll.window.passive="track()" :fx="track(lit)">
-    <nav :fx="center(active, this)"><a :each="s in sections" :href="'#' + s.id" :title="s.lead ? s.lead + ' · ' + s.title : s.date ? s.title + ' · ' + s.date : s.title" :hidden="!lit.has(s.el)" :class="{ active: active === s.el }"><time :text="s.lead"></time><span :text="s.title"></span></a></nav>
+    <nav :fx="center(active, this)"><a :each="s in sections" :href="'#' + s.id" :title="s.lead ? s.lead + ', ' + s.title : s.date ? s.title + ', ' + s.date : s.title" :hidden="!lit.has(s.el)" :class="{ active: active === s.el }"><time :text="s.lead"></time><span :text="s.title"></span></a></nav>
   </aside>
   <nav class="top" :hidden="!away"><a href="./">← Все авторы</a><a href="#" :onclick.prevent="scrollTo({ top: 0, behavior: 'smooth' })">В начало ↑</a></nav>
   <main :onclick="play">
@@ -198,7 +198,7 @@
         <output class="found" :hidden="!q.trim() || !shown.size"><span :text="shown.size"></span> <span :text="noun"></span></output>
       </label>
       <select class="jump" aria-label="Перейти к разделу" :hidden="sections.length < 2" :value="active?.id" :onchange="location.hash = this.value">
-        <option :each="s in open" :value="s.id" :text="s.lead ? s.lead + ' · ' + s.title : s.title"></option>
+        <option :each="s in open" :value="s.id" :text="s.lead ? s.lead + ', ' + s.title : s.title"></option>
       </select>
     </div>
     <div class="content" :onclick="pick" :fx="highlight(q), size(shown, opened)">
