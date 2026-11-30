@@ -1,0 +1,17 @@
+{
+ "who": "Сарвагья дас (Сарвагья прабху)",
+ "address": "Сарвагья прабху, прабху",
+ "listing": "yt/lists/sarvagya.tsv",
+ "strip": [
+  [
+   "^\\s*Е\\.\\s?М\\.\\s*Сарвагья\\s+прабху\\.?\\s*",
+   ""
+  ]
+ ],
+ "front": [
+  "title: Ответы на вопросы",
+  "author: Сарвагья дас",
+  "avatar: sarvagya.jpg",
+  "youtube: https://www.youtube.com/@sarvajnadasa6254"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "who": "Бриджабаси дас (Бриджабаси прабху)",
+ "address": "Бриджабаси прабху, прабху",
+ "listing": "yt/lists/brijabasi.tsv",
+ "strip": [
+  [
+   "^\\s*Е\\.?\\s?М\\.?\\s*Бриджабаси\\s+[Пп]рабху\\s*(\\|\\||[-–.:])?\\s*",
+   ""
+  ],
+  [
+   "\\s*\\|\\|\\s*",
+   ", "
+  ]
+ ],
+ "front": [
+  "title: Ответы на вопросы",
+  "author: Бриджабаси дас",
+  "avatar: brijabasi.jpg",
+  "youtube: https://www.youtube.com/channel/UCyxGPiPBzhhuVZLvJRzDsqQ"
+ ]
+}
