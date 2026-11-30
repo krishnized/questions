@@ -1,0 +1,18 @@
+{
+ "id": "_kJ1LZg9a3Q",
+ "rows": [
+  {
+   "sec": 6303,
+   "label": "1:45:03",
+   "q": "Где и в каком городе вы родились?",
+   "ctx": null,
+   "tags": [
+    "Лекции"
+   ],
+   "a": "Родился в Беларуси, так получилось: в маленьком городе Орша на границе Белоруссии и России.",
+   "a_at": 6291,
+   "source": "asker"
+  }
+ ],
+ "format": "The text opens mid-lecture and the one substantial question has a garbled name and a truncated end, so its final clause is inferred."
+}

@@ -101,3 +101,35 @@ pKdptxWS0qs 6:02 scout: He announces 'our first question: the secret of happines
 pKdptxWS0qs 18:30 lead: question reconstructed from garbled fragments (note rule) :: В каком настроении лучше служить преданным и как улучшить своё сердце, настроить его?
 pKdptxWS0qs 27:19 lead: question text mostly garbled; only his «я понял вопрос» is clear :: В девятом стихе говорится, что преданные общаются между собой, а в десятом о тех, кто служит Кришне. Как эти стихи связаны между собой?
 note: Lectures (tails): tail.py read beside the captions on 10 of them: rYg8QkNAozE starts 2 minutes before his invitation «Какие-то вопросы, комментарии, замечания, протесты»; VdDlXqQtU20 right (its hits at 33 min are the talk); PAZ3o_RgouU and -mF_KItOA4Y start on talk phrases («пришёл вопрос» in a story), early, text only; the six «none» (parikrama talks, a festival class) end without questions.
+## batch 4
+PHTRUYyF7yQ 2:25:55 scout: Short exchange about two different Madhus; only a fragment of a remark or question is audible, no clear question
+evqpbq-DYbk 36:02 lead: the scout rebuilt the question from garbled fragments (note rule) :: Когда слушаешь, бывает большой прорыв: видишь услышанное картинками, как фильм, и проживаешь это эмоционально. А если этого не получается?
+w-MpbAf9wPg 1:47:43 scout: asker's words are garbled (something about age 88/80); his reply reads as a blessing exchange, no clear question
+SevRmN_w82o 2:09:35 lead: the asker’s key word is a guess («голубок» as «полубог») and the verb is missing :: За огонь ведь отвечает полубог. Как тогда понимать огонь в этой истории?
+_WxL6sZJaHg 1:53:29 scout: asker names the svanishtha/parinishtha/nirapeksha classification, but he cuts in and explains nirapeksha before any question is stated
+fVvkVUApp24 1:46:56 scout: Premise and subject of the question are garbled (what 'она' refers to); only partly audible: how to make something manifest when visiting a place
+fVvkVUApp24 1:43:35 lead: the scout rebuilt the question from garbled fragments (note rule) :: Во Вриндаване обитатели могут принимать обычные облики. Зачем они проявляются перед людьми, зная, как те себя ведут?
+y706COmKRqU 2:20:26 scout: A short question from the hall is inaudible in the captions; he says he does not know exactly and will ask and answer later.
+r3_xQ1xxhYI 2:09:44 scout: asker starts about some lines she is trying to recall (garbled), no question audible; he answers on Vrindavan vs Navadvipa but the asker's question cannot be recovered without using his words
+BSsc9l6qY8o 59:19 lead: subject implied, a name restored, and the first statement may be his own (note rule) :: Говардхан каждый год уменьшается на горчичное зёрнышко? А почему так происходит?
+dQ_XXR880Rc 1:55:06 lead: the scout rebuilt the question from garbled fragments (note rule) :: Как стать ближе к Кришне и научиться обращаться к Нему, а не просить, если постоянно оказываешься в «лесном пожаре», не видишь логических связей и сентиментален?
+dQ_XXR880Rc 2:01:53 lead: names read from the talk’s context, the rest of the question lost :: Деревни Рангадеви и Судеви находятся рядом друг с другом?
+dQ_XXR880Rc 2:16:07 lead: the scout rebuilt the question from garbled fragments (note rule) :: Отношения с Кришной это совсем другое, личное. Можно ли проводить такие параллели с событиями этого мира и как это применять? Мне трудно это принять.
+e7REo3vCFQw 1:40:56 lead: the scout rebuilt the question from garbled fragments (note rule) :: Как понимать внешние противоречия? Правильно ли я понимаю, что они возникают, чтобы расширить понимание?
+e7REo3vCFQw 2:06:14 lead: the scout rebuilt the question from garbled fragments (note rule) :: Правильно ли я понимаю последовательность сегодняшних настроений: глубокая разлука, возвращение возлюбленного, опустошение Лалиты? Я до конца не поняла.
+Dk0cL-P2HYY 1:46:26 scout: asker's wording is garbled ('как разъясняет проходил'), what is being asked cannot be made out; he answers that he has already told it
+Dk0cL-P2HYY 2:12:55 scout: asker's question about a book describing manjari service is garbled ('больше о нупе Баве. Почему не на барвот?'), the comparison cannot be made out; he answers only that he has not read those books and does not know
+Dk0cL-P2HYY 1:57:19 lead: two names restored from garbles, one of them the scout’s least certain guess :: В чём была ошибка Дживы Госвами, когда он вступил в спор с Валлабхачарьей, и как ему следовало поступить? Почему потом его отругал учитель?
+Dk0cL-P2HYY 2:03:04 lead: the question is never stated; inferred from his reply (note rule) :: Мы видим две параллели: Вриндаван и игры Господа Чайтаньи. На Картику едем во Вриндаван изучать игры Кришны, весной в Майяпур. Так и должно быть?
+qqNZtrzqzew 1:45:03 scout: Follow-up after the 'наика' answer is garbled (something about who is angry); he answers that it is Tungavidya who calms Radharani so she stops being angry with Krishna.
+qqNZtrzqzew 1:56:41 lead: the scout rebuilt the question from garbled fragments (note rule) :: Шукадева намеренно проверял Парикшита. А как быть, когда авторитетные старшие, которым доверяешь, говорят разное, а квалификации в этом разобраться не хватает?
+PaPkiCFFy9c 1:38:51 scout: Asker's remark (she heard earlier a different number, about 87) is garbled and has no clear question; his reply is only that it is described so here, a pramana
+PaPkiCFFy9c 1:39:04 lead: no referent: the person is named only in his answer :: Когда он ждал целый год, это было до камня в этой истории или после?
+PaPkiCFFy9c 1:54:32 lead: the question is implied and the name a caption guess (note rule) :: Нитьянанда запретил раскрывать имена, но разве те, кто постоянно общался, не могли знать их лично?
+gbznq1tuBw8 1:52:48 scout: Second question of the same asker is about bhayanaka-rasa, but the wording is broken ('вот разве страха, переживаний каких-то') so the actual question cannot be recovered; his answer (secondary rasas as spice) is audible
+WOp4sqoXbrQ 1:29:58 scout: asker's question about Lalita is cut off before the question itself; he declines to discuss her yet
+WOp4sqoXbrQ 1:48:23 scout: a woman is called on but her question is not in the captions; his reply is only about whom to pray to
+_kJ1LZg9a3Q 1:45:12 scout: 'А как вы пришли?' is cut off, its object is not audible; he put it off as too long to tell.
+_kJ1LZg9a3Q 1:45:33 lead: the name is garbled and the end of the question lost (note rule) :: Я слышала, что Тхакур оставил этот мир разочарованным. Отчаяние слышно и в голосе искренних проповедников, и сама я часто его испытываю. Возможно ли с ним справиться?
+TFUchIV1W-8 2:04:07 lead: the scout rebuilt the question from garbled fragments (note rule) :: Родители закладывают в нас парадигму, и она проявляется в нашей карме. А почему Гандхари такая?
+note: y706COmKRqU 8088: the asker names a fallen guru while saying she would rather not name anyone; the name is left out of q.
