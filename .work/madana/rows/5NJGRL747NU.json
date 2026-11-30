@@ -1,0 +1,19 @@
+{
+ "id": "5NJGRL747NU",
+ "rows": [
+  {
+   "sec": 3590,
+   "label": "59:50",
+   "q": "Когда между учителем и учеником образуется связь и с какого момента учитель реально берёт на себя ответственность за ученика?",
+   "ctx": null,
+   "tags": [
+    "Гуру",
+    "Дикша"
+   ],
+   "a": "Связь и ответственность возникают, когда ученик начинает полагаться на наставления и следовать им; инициация закрепляет это торжественным обязательством.",
+   "a_at": 3592,
+   "source": "asker"
+  }
+ ],
+ "format": "Nothing strains here beyond the question being split across two caption lines, so its first words and start second are approximate."
+}

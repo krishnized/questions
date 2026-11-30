@@ -45,7 +45,9 @@ def heading(title, upload):
     t = re.sub(r'"([^"]+)"', r'«\1»', t)
     date = iso = None
     if m := re.search(r'(\d{4})([-.])(\d{2})\2(\d{2})', t):                # 2022-09-04 or 2022.09.04
-        y, mo, d = int(m[1]), int(m[3]), int(m[4]); date, iso = f'{d} {MON[mo - 1]} {y}', f'{y:04d}-{mo:02d}-{d:02d}'
+        y, mo, d = int(m[1]), int(m[3]), int(m[4])
+        if mo > 12 >= d: mo, d = d, mo                                  # «2023-15-01»: the day and the month changed places
+        date, iso = f'{d} {MON[mo - 1]} {y}', f'{y:04d}-{mo:02d}-{d:02d}'
     elif m := re.search(r'(\d{1,2}) (' + '|'.join(MON) + r') (\d{4})', t):
         date, iso = f'{int(m[1])} {m[2]} {m[3]}', f'{m[3]}-{MON.index(m[2]) + 1:02d}-{int(m[1]):02d}'
     elif m := re.search(r'(' + '|'.join(MNOM) + r') (\d{4})', t, re.I):

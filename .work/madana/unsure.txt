@@ -121,3 +121,28 @@ Df-A0wz2PbY 1:18:33 scout: Question about the Gauravena/Vishrambhena talk and ke
 Df-A0wz2PbY 1:23:14 lead: co-presenters; his part attributed by content only :: Мои родители, ровесники старших преданных, остаются в Вязьме. Может ли быть так, что моя плохая садхана не позволяет им выбраться оттуда?
 note: DVFfyvMfw-c 2038 kept: the co-presenter, speaking right after the answer, says «прабху меня благословил» of him; rn9RogaROoM 4239 kept: «вы сказали вставать в 4:00» and he asks Мадхуврата to add; f0MsKi87QOI 2706: the asker addresses him by name.
 note: p0fBA7tqYd0 4226: «почата мантры» is the Панча-таттва mantra garbled in the caption itself: kept.
+## batch 6
+9bSU9-Bg2QE 1:03:48 scout: His reply about how many languages he knew implies a question, but it is not audible in the captions; the reply itself is garbled ('не думаю' is probably a caption error).
+9bSU9-Bg2QE 1:02:17 lead: the person asked about is named only in his answer :: Он долго изучал санскрит ещё до Прабхупады?
+9bSU9-Bg2QE 1:04:26 lead: «его дом» inferred from his reply :: Чтобы проникнуться атмосферой вашего обучения: оно проходило у него дома или у вас было другое место?
+_qle51w8EO0 1:27:12 scout: Looks like his own rhetorical questions about a stained-glass window (where is Krishna, who is the rest), speaker unclear
+K_JCEYy2AvY 1:17:17 scout: Question on Krishna's central quality was handed to the co-presenter and answered by him, no sign Madana-mohan answers
+trCzHTvusBY 1:44:19 scout: Question on contact with non-devotee believers; the handover to the answerer is garbled and the answer's voice and fillers match the host, so no positive sign that he answers.
+trCzHTvusBY 1:36:52 lead: no handover; speaker judged by voice and style :: Когда я не понимаю, зачем Господь послал испытание, трудно принять его как милость: возникают и другие эмоции. Что делать на этом этапе, пока непонятно, для чего?
+iXUkIl1C788 2:10:05 scout: Host says a question is being shouted from the hall and invites it; the text ends before the asker or any answer
+neAGHeQq62s 1:27:02 scout: Question on living in gratitude was answered by the guest speaker through translation; no sign Madana-mohan is the one answering
+neAGHeQq62s 1:00:26 lead: put to the guest speaker; the kept stretch may be the guest's words in translation :: Вы показали пример, что смотрите на мир глазами Шрилы Прабхупады и видите во всём Кришну. Как у вас происходил этот переход, как менялся ваш взгляд?
+FKNyy8_oT28 59:20 scout: Host's question is only «А что?» (apparently about why he chose his path); his reply is audible but the question cannot be made out
+OaBtj_eMgak 52:16 scout: Read question on why Lord Chaitanya's mission declined so soon after his departure; the answer from 3156 is given by one of the two guests, and 'Да, Мадана-Мохан' at 3202 addresses him, so it is probably the co-guest answering
+OaBtj_eMgak 30:19 lead: two guests; Манибандха прабху answers first and nothing marks where his part starts :: Господь Чайтанья предсказал, что святое имя будут петь во всех городах и деревнях. Это уже исполнилось, или нас ждёт ещё более масштабное распространение санкиртаны?
+OaBtj_eMgak 40:39 lead: Манибандха прабху takes it first («Мадана-мохан что-то подкорректирует») and the kept stretch continues that voice :: Как искренне поверить, что участники Гаура-лилы и есть Господь Кришна и Его божественная свита, а не искусственно принятые роли, вроде «ты Баларама, ты Хануман»?
+hZ_mzL7564g 1:43:12 scout: Brief back-and-forth asking for a book title and where to get it; askers unclear, answered in passing, no substantive question.
+hZ_mzL7564g 1:45:14 scout: Hall asks where to find a book and its audiobook; speakers unclear, logistics only.
+sWOLhrXdFFU 1:49:18 scout: Interjection «через 35» / «35 млн» is a garbled joke or question; he later says he answers Vishnu Prabhu's question by reading Prabhupada on the quality of chanting, but the question itself cannot be made out
+3785NmJCOEw 1:39:44 scout: A request for a blessing (not to be attached to the results of work, to offer everything to Krishna) with no question asked; he answers at length (offer the best, earn more without sacrificing spiritual life, avoid asociality, laziness is an anartha), so the lead may want to reclaim it
+hHFHWAon9us 1:50:13 scout: Question on applying Brahma's prayers in life; several panelists answer in turn with no handover to Madana-mohan by name, so no sign he is the one answering
+hHFHWAon9us 2:04:09 scout: Garbled exchange, a request to someone to add something; cannot tell the speaker or the question
+hHFHWAon9us 2:04:22 scout: Cut off after two words, question cannot be made out
+note: j9lqaYLbrXU: skipped by its scout (MISSING RECORDING); set back to tail.
+note: FKNyy8_oT28: a podcast interview; the host's questions kept as rows (as FwH9uXBQUpE, sadhu.md interviews).
+note: trCz 4479, K_JC 5068, 7XL7 4258: his addition after the co-presenter, which refers back to that answer: kept.
