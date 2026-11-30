@@ -1,0 +1,27 @@
+{
+ "who": "Ватсала дас (Олег Сунцов)",
+ "address": "Ватсала прабху, прабху, Гурудев",
+ "listing": "yt/lists/vatsala.tsv",
+ "strip": [
+  [
+   "\\s*[|.,–-]?\\s*Ватсала\\s+дас\\w*\\.?\\s*",
+   ", "
+  ],
+  [
+   "^\\s*[,.]\\s*",
+   ""
+  ],
+  [
+   "\\s*[|]\\s*",
+   ", "
+  ]
+ ],
+ "front": [
+  "title: Ответы на вопросы",
+  "author: Ватсала дас",
+  "aka: Олег Сунцов",
+  "avatar: vatsala.jpg",
+  "youtube: https://www.youtube.com/@Vatsaladas",
+  "support: https://www.youtube.com/@Vatsaladas/about"
+ ]
+}

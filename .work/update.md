@@ -17,6 +17,8 @@ One page per lecturer, one `##` section per recording, one row per question, the
 | `sagara.md` | Бхакти Расаяна Сагара Свами | @sagara_swami, @sagara_maharaj | `lec.py md sagara` |
 | `madana.md` | Мадана-мохан дас | @madanamohan | `lec.py md madana` |
 | `dayavan.md` | Даяван Свами | @Dayavan_Swami | `lec.py md dayavan` |
+| `vatsala.md` | Ватсала дас | @Vatsaladas | `lec.py md vatsala` |
+| `lakshmi.md` | Лакшми Нараяна прабху | «Ведическое знание» (a followers' archive; only titles naming him) | `lec.py md lakshmi` |
 | `prabhupada.md` | Шрила Прабхупада | books, not recordings | `.work/prabhupada/md.py`; `check.py` proves every answer is his words verbatim |
 
 The main page's search across lecturers reads the pages themselves when the visitor types, so there is no index to rebuild; a new page joins it, and the list of lecturers, by having `author:` in its front matter.
@@ -68,6 +70,7 @@ What the owner has decided, and where each channel stands. Update this list when
 
 - **Бхакти Расаяна Сагара Свами**: the whole channel (about 2,500 lectures; three in four end with questions; about 49K scout tokens each). 112 recordings on the page.
 - **Даяван Свами, Мадана-мохан дас**: at least 100 recordings each, then the rest of the channel. 78 and 50 on the page.
+- **Ватсала дас, Лакшми Нараяна прабху**: started 2026-11-30 at the owner's request; at least 100 recordings each, then the rest. Lakshmi Narayana's are recordings of 1999-2005 on a followers' archive channel: the first lead judges whether the captions are usable. He has no picture yet.
 - **Бхакти Вигьяна Госвами**: the whole channel, newest first; done back to mid-2020 (149 recordings). About one lecture in three ends with questions.
 - **Чайтанья Чандра Чаран прабху's lectures**: the whole channel; done back to early 2025 (350 lectures). Five lectures lost their first question to a late start (listed in the runbook's cccpl section).
 - **Шрила Прабхупада**: one book done. Next in the same form on ahakimov.com, awaiting the owner's choice: «Наука самоосознания», «Жизнь происходит из жизни», «Путешествие вглубь себя», «В поисках просветления».

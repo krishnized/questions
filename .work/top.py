@@ -17,7 +17,8 @@ FAQ = os.path.join(ROOT, '.work', 'faq')
 PAGES = [('prabhupada.md', 'Шрила Прабхупада', True), ('vrajendra.md', 'Враджендра Кумар', False),
          ('cccp.md', 'Чайтанья Чандра Чаран', False), ('sadhu.md', 'Бхактиведанта Садху Свами', False),
          ('bvg.md', 'Бхакти Вигьяна Госвами', False), ('sagara.md', 'Бхакти Расаяна Сагара Свами', False),
-         ('madana.md', 'Мадана-мохан дас', False), ('dayavan.md', 'Даяван Свами', False)]
+         ('madana.md', 'Мадана-мохан дас', False), ('dayavan.md', 'Даяван Свами', False),
+         ('vatsala.md', 'Ватсала дас', False), ('lakshmi.md', 'Лакшми Нараяна', False)]
 MONTHS = 'января февраля марта апреля мая июня июля августа сентября октября ноября декабря'.split()
 
 HEAD = re.compile(r'^## \[([^\]]+)\]\([^)]*\)(?: (\d{1,2}) ([а-я]+) (\d{4}))?')

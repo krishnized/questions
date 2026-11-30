@@ -52,6 +52,7 @@ def merged(src):
         for l in open(f, encoding='utf-8'):
             r = l.rstrip('\n').split('\t')
             if len(r) < 4 or not ID.match(r[0]) or r[0] in rows: continue
+            if src.get('only') and not re.search(src['only'], r[3], re.I): continue   # a shared archive channel: only his recordings
             r[3] = re.sub(r'\s+', ' ', r[3]).strip()                    # «11 января  2020»: one kind of space, so dates parse
             last = when(r[3]) or (r[2] != 'NA' and (int(r[2][:4]), int(r[2][4:6]), int(r[2][6:]))) or last
             rows[r[0]] = (last or (0, 0, 0), len(rows), r)
