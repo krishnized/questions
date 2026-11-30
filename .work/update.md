@@ -69,11 +69,11 @@ A campaign over a channel runs for days and is handed from lead to lead. Its sta
 What the owner has decided, and where each channel stands. Update this list when a campaign ends or a decision changes.
 
 - **Бхакти Расаяна Сагара Свами**: the whole channel (about 2,500 lectures; three in four end with questions; about 49K scout tokens each). 112 recordings on the page.
-- **Даяван Свами, Мадана-мохан дас**: at least 100 recordings each, then the rest of the channel. 78 and 50 on the page.
+- **Даяван Свами**: 106 recordings on the page (the owner's 100 met), now the rest of the channel; run his tail.py with `--turns`. **Мадана-мохан дас**: at least 100, then the rest; 50 on the page, his captions are first in the queue.
 - **Ватсала дас, Лакшми Нараяна прабху**: started 2026-11-30 at the owner's request; at least 100 recordings each, then the rest. Lakshmi Narayana's are recordings of 1999-2005 on a followers' archive channel: the first lead judges whether the captions are usable. He has no picture yet.
 - **Бхакти Вигьяна Госвами**: the whole channel, newest first; done back to mid-2020 (149 recordings). About one lecture in three ends with questions.
 - **Чайтанья Чандра Чаран прабху's lectures**: the whole channel; done back to early 2025 (350 lectures). Five lectures lost their first question to a late start (listed in the runbook's cccpl section).
-- **Шрила Прабхупада**: one book done. Next in the same form on ahakimov.com, awaiting the owner's choice: «Наука самоосознания», «Жизнь происходит из жизни», «Путешествие вглубь себя», «В поисках просветления».
+- **Шрила Прабхупада**: one book done; the owner asked for the other four on ahakimov.com («Наука самоосознания», «Жизнь происходит из жизни», «Путешествие вглубь себя», «В поисках просветления»), a lead started 2026-11-30 12:20.
 - **FAQ**: built for precision; about 10,000 candidate pairs are unread, so counts are lower bounds (`python3 .work/top.py new` lists candidates).
 - Captions for all five channels are queued in the scratch folder, about 6,000 recordings, days of fetching. If the folder is gone: `update.py list`, the worker, `update.py caps <slug>`.
 - Open with the owner: darkening the grey secondary text (`--mute: #7a7a7a`, 4.3:1) to pass contrast.
