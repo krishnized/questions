@@ -160,3 +160,20 @@ note: 7kAbGHpXe4c 4285: the guru he names in the answer («Шрила Мукун
 note: 7kAbGHpXe4c 4064: kept with a null answer (he thanked the asker and told a story).
 note: FYq7ADXV3RQ 6893 «Шрило Ранже» and 7522 «Шака упали»: kept as garbles of Шрила Ниранджана (garbled the same way three times in this recording) and Шрила Прабхупада (the flute story at 315 is his).
 note: Skipped before prep (hand.tsv): TYcZhZ4mPuE, nPY4D6HYRkw, VY-OjXPaJ1o (false `turns` starts), 8AIg_zmMauo (questions put off to day 2).
+## batch 8
+arnpWzpqv8M 1:50:26 scout: question on priorities among kinds of sanga and service; answered by the co-presenter, who speaks of him in the third person
+arnpWzpqv8M 1:57:31 scout: follow-up on respect and humility from the same woman, answered by the co-presenter
+b0ahE3zQB4Y 1:27:37 scout: answered by Dayavan Swami (the answerer later cites him in the third person); a hand-off about chatur-vyuha at 5521 is unclear
+b0ahE3zQB4Y 1:43:45 scout: newcomer's question on whom to ask personal questions; answered by the host, no sign it is him
+b0ahE3zQB4Y 1:45:29 scout: question on other sampradayas answered by Dayavan Swami (thanked as Maharaja), then the host added a quotation
+LQHMDGc2-Yk 1:06:41 scout: audience remark about a person turning between two directions, garbled and with no clear question; his reply cites Rupa Goswami
+LQHMDGc2-Yk 1:26:41 scout: 'Святое имя может раскрыться без инициации?' reads as his own rhetorical question, no sign of an audience speaker
+KryE7Ab14co 1:20:15 lead: a request to tell a story, not a question (scout note) :: Можно попросить вас рассказать историю об учениках, ту самую про корову, которую вы рассказывали в Маяпуре на лекции?
+h5eD_JBfT6w 1:27:44 lead: question garbled («после школ вернули», «целый год не было»); its subject is known only from his answer (scout note) :: Чем закончилось всё это после того, как вернули? Не было ли потом разочарований?
+Napm2VLwy4A 1:04:34 scout: Someone's joke or remark about Prabhupada and cutting off heads and hands, unclear if a question and unclear who speaks; he reacts with a short remark about Prabhupada's humour.
+Cx82aw9KQhE 1:32:43 scout: request to add her husband to the disciples' chat, not a question; he answers with a joke that he is not allowed into that chat either
+note: Cx82aw9KQhE 1566: he names his own guru «Шрила Мукунда Махарадж… вашего парам-гуру» (also 7kAbGHpXe4c 4326, 24 times in his captions); the runbook's opening line says he is a disciple of Бхакти Вигьяна Госвами: to be checked by the owner.
+note: ODhTg9dPV2Q 5304: the lens image (5321) is the asker's continuation, not his; cut from the answer.
+note: iWy66pnAelU 2912: his reply on his own prema is a zugzwang joke and silence; the answer says he kept silent and gives only his general point.
+note: Attribution kept on signs: arnpWzpqv8M 6078, 7213 (the answering voice names Ачьютатма прабху in the third person, 6259, 7294); b0ahE3zQB4Y 5570 (his «Махарадж сказал» at 5902 and the next speaker's «Мадана-мохан»); nVlYobFHTZc 4391 (the first answerer hands over by name at 4680, the other replies «Ну, вы сказали»); 3-yt_ZinzeY 2859 (no turn mark between his reading, invitation and comment).
+note: moofaf8OpcI 4002: «Михаил» is the asker (introduced at 2931); a mataji then explains the etymology: the answer holds his one line.
