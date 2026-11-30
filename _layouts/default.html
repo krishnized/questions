@@ -55,6 +55,7 @@
     header > a:has(.avatar) { flex: none; display: flex; }
     h1 { margin: 0; font: 400 3.25rem/.85 var(--serif); text-wrap: balance; }
     .author { margin: .3rem 0 0; font-size: 1.6rem; color: #333; }
+    .note { margin: .35rem 0 0; color: var(--mute); font-size: .95rem; text-wrap: pretty; }
     .actions, .links { display: flex; align-items: center; gap: 1.25rem; white-space: nowrap; }
     .actions { margin-left: auto; }
     .actions a { font-size: 1.05rem; }
@@ -174,6 +175,7 @@
         <a class="home" href="./">← Все авторы</a>
         <h1>{{ page.title }}</h1>
         {% if page.author %}<p class="author">{{ page.author }}</p>{% endif %}
+        {% if page.note %}<p class="note">{{ page.note }}</p>{% endif %}
       </div>
       {% if page.youtube or page.site or page.support or page.ask %}
       <nav class="actions">
