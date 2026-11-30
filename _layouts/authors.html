@@ -31,8 +31,9 @@
 
     h2 { margin: 3.25rem 0 .9rem; font: 400 2.1rem/1.2 var(--serif); }
     li a.q { grid-template-columns: minmax(0, 1fr) auto; padding: .85rem 0; }
-    .all { display: inline-block; margin-top: 1rem; color: var(--blue); font-size: 1.05rem; text-decoration: none; }
-    .all:hover { text-decoration: underline; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+    /* Opens the rest of the list in place: a quiet control, like a sidebar item, with the arrow saying which way it goes */
+    .all { display: inline-block; margin-top: .9rem; color: var(--mute); font-size: .95rem; text-decoration: none; }
+    .all:hover { color: var(--ink); }
     .q .name { font-size: 1.35rem; }
 
     /* Search across every lecturer's page: the pages themselves are the index, fetched when the first letter is typed */
@@ -166,7 +167,7 @@
     {%- endfor %}
     </ol>
     {%- if top.questions.size > 12 %}
-    <a class="all" href="{{ src }}">Все вопросы: {{ top.questions.size }}</a>
+    <a class="all" href="{{ src }}">Все вопросы: {{ top.questions.size }} ↓</a>
     {%- endif %}
     {%- endif %}
   </main>
