@@ -1,0 +1,19 @@
+{
+ "id": "emmAJQdCQI8",
+ "rows": [
+  {
+   "sec": 3327,
+   "label": "55:27",
+   "q": "Санджая был секретарём Дхритараштры и должен был пересказывать события, но в конце добавил свой вывод: где Кришна, там победа. Зачем он так сказал?",
+   "ctx": null,
+   "tags": [
+    "Гита",
+    "Махабхарата"
+   ],
+   "a": "Предполагает, размышляя вслух: секретарь говорит правду, а ученику Вьясадевы она открылась, и он не мог её утаить. К тому же готовил Дхритараштру к неизбежному исходу битвы.",
+   "a_at": 3456,
+   "source": "asker"
+  }
+ ],
+ "format": "One asker, but the answer is a very long digression (levels of faith, Gandhari, Draupadi story) before he returns to the question, so the point has to be assembled from the start and the end."
+}

@@ -1,0 +1,19 @@
+{
+ "id": "FEe15ow4exI",
+ "rows": [
+  {
+   "sec": 4764,
+   "label": "1:19:24",
+   "q": "Вы сказали, что преданный старается удовлетворить Кришну и в то же время говорит: пусть будет, как Ты хочешь. Можно пример, как это сочетается?",
+   "ctx": null,
+   "tags": [
+    "Молитва",
+    "Желания"
+   ],
+   "a": "Пример из письма: молиться, чтобы Кришна заставил хотеть служить и не хотеть материальных наслаждений, хотя пока не хочется. Опираться на молитвы и примеры преданных.",
+   "a_at": 4816,
+   "source": "asker"
+  }
+ ],
+ "format": "Captions are too broken in the first half of the Q&A to rebuild three audience questions, and sentences run across speakers, so only the late prayer question is clean."
+}

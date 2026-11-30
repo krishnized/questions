@@ -1,0 +1,19 @@
+{
+ "id": "RghoVP-o0KQ",
+ "rows": [
+  {
+   "sec": 4368,
+   "label": "1:12:48",
+   "q": "Как научиться ценить преданных не за то, что они делают, не за их качества и не за отношение к нам, а просто за то, что они есть?",
+   "ctx": null,
+   "tags": [
+    "ИСККОН",
+    "Любовь"
+   ],
+   "a": "Слушать о преданных от тех, кто их хорошо знает; незаметно служить им, не присваивая результатов; смотреть на их хорошие качества, а не на недостатки, помня, что они не наши преданные.",
+   "a_at": 4408,
+   "source": "asker"
+  }
+ ],
+ "format": "The question starts mid-line right after a host's hand-over, and a same-topic follow-up from the asker comes inside his answer, so it is folded into one row."
+}

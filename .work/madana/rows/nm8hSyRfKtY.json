@@ -1,0 +1,19 @@
+{
+ "id": "nm8hSyRfKtY",
+ "rows": [
+  {
+   "sec": 2845,
+   "label": "47:25",
+   "q": "Скажите, ваш гуру рассказывал вам какие-нибудь интересные истории о Шриле Прабхупаде?",
+   "ctx": null,
+   "tags": [
+    "Прабхупада",
+    "Гуру"
+   ],
+   "a": "Гуру всё, что хотел написать об этом, написал в книге «Чудо на Второй авеню»; советует прочитать её и потом поделиться историями.",
+   "a_at": 2887,
+   "source": "asker"
+  }
+ ],
+ "format": "A chatty guest session where the single real question gets a deflecting answer and other turns are asides or answered by someone else."
+}
