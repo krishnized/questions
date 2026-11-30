@@ -1,0 +1,19 @@
+{
+ "id": "VoLRedl_IP0",
+ "rows": [
+  {
+   "sec": 4646,
+   "label": "1:17:26",
+   "q": "Как вы пришли к сознанию Кришны? Когда вы первый раз услышали о Кришне?",
+   "ctx": null,
+   "tags": [
+    "Лекции",
+    "Прасад"
+   ],
+   "a": "Сам ещё идёт. В марте 1991 в Петербургском университете преданный угостил прасадом: сначала попробовал Кришну на вкус, потом услышал о Нём. Раздавать прасад как можно больше.",
+   "a_at": 4647,
+   "source": "asker"
+  }
+ ],
+ "format": "The captions mark no speaker change at the closing question, so whether the asker is audience or host rests on content alone."
+}

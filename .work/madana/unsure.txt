@@ -220,3 +220,25 @@ note: MuCfN5EMB-0 6606 kept: the answering voice speaks of «[Медини]-па
 note: 1-GZadYOysY 5532 kept: the answering voice says «вот [Нитьянанда]-чаран прабху, он очень много книги распространял» (5664).
 note: uUZiQDwK8VY 4841: the host names the asker (a personal name); the row carries none; ctx «Учёный» is the host's introduction.
 note: Clauses cut as not in the captions: «главная, может быть единственная квалификация» (hrVe 3160), «Прабхупада советовал общаться с преданными ИСККОН» and «винить нужно себя» (3Z0g 3477), «это лишь промежуточная фаза» (xwJO 4714), «отвадить неискренних» (Z0G1 2424, the first of his three reasons is garbled), ««р» в слове Кришна гласная» (qVH5 4050), «начинать с исполнения сказанного» (UCMf 3991), «вайшнавы жертвуют всем ради Кришны» (HfMR 4157); Prabhupada restored as the source in HfMR 4157 and Bhaktivinoda Thakur in BD2e 4395.
+## batch 11
+pBGWazJnsuM 1:08:53 lead: a one-line request he put off as off-topic («это не по теме… я вам отдельно расскажу»); no answer and nothing for a reader :: Расскажите про встречи с Путиным?
+5MHrF1ijzLM 1:00:10 lead: a request to repeat the session's homework; logistics, not a question on a topic :: Можно ещё раз уточнить домашнее задание: что конкретно нужно прочитать и сделать?
+WQCsElObA6M 1:02:42 scout: First of two questions is garbled beyond use ('вопросов два есть, привязано..., перво...'); his answer opens with two criteria for recognising devotees, but the asked text is lost
+bzXMIWamNoA 1:21:52 scout: asker's question about fear and the desire for liberation is too broken to restate; only fragments are audible
+UKUDw_QSyWk 1:07:27 scout: asker's question about the five stages is too garbled to restate, and his reply is not an answer to a clear point
+AtvV6vvnJ3I 1:10:29 scout: speaker unclear; reads like the lecturer himself speaking of the topic he was assigned, no audience question is audible
+6R5wv16LCaY 53:47 scout: Request to re-read verse 4.22.39 (not a question); he reads it again.
+VVDh8LwYJtw 1:41:24 scout: Asker quotes Prabhupada ('поклонение божествам нужно для того чтобы с...') but the question is cut off in the captions; he answers about team worship and service to pure devotees (6105-6420).
+VVDh8LwYJtw 1:50:01 lead: the Maharaj's name is garbled («ранна махара»); a status report about a person the row cannot name :: Когда вы в последний раз общались с Махараджем и где он сейчас находится?
+8zx-Q2koXQo 49:51 scout: A host relays that someone asked a question about a Maharaja earlier and asked to pass it on; it was already discussed off-mic and was not put to him here
+8zx-Q2koXQo 50:14 scout: Asker's question mostly lost: only 'Бхагавад-гита ... она всё-таки действует и бездействует' is audible and the subject is unclear; his long answer on who acts (soul or gunas, Krishna acting through devotees) cannot be tied to a stated question
+m4WZjv255s0 1:03:06 scout: question about a Vaishnava mentioned in earlier lectures and why he said something is too broken to restate; the speaker and subject are unclear
+41yU8eq_TTs 1:26:16 scout: a mataji's question about a book and its author is inaudible; only his reply is captured
+1MDZoK6PM7s 1:12:07 scout: An asker's question at the start of Q&A is unreadable ('корова ного ми... вопрос'); his reply is that we were in the spiritual world and still are, per Prabhupada, but the question itself cannot be made out.
+note: pBGWazJnsuM 4154: «был такой момент? Ну, наверное, был» (4175) is the asker's guess about him; the scout wrote it as his answer. Cut.
+note: 8zx-Q2koXQo 4038: his «лайфхак» (ask the praiser to repeat it louder before everyone) is a joke; the row keeps his serious point.
+note: Eyu7TFcKbK0 3223: «всё устроил Кришна» was not in the captions; «сам сам всё за…» at 3319 is about the other side of the debate. Cut.
+note: 5MHrF1ijzLM 3690: his «Я не знаю, как влияет» restored; «облагораживается» not in the captions.
+note: WQCsElObA6M 4494: «бояться стоит, когда боли нет» came from his joke about not feeling lust (4605). Cut.
+note: VVDh8LwYJtw 6661: «он постоянно думает…» is the Maharaj, not the lecturer; cut from the answer. «Махарадж» there may be Ниранджана Свами («ранна махара», «Казахстан полтора месяца»), not his guru.
+note: 8zx-Q2koXQo 2491 and uUZiQDwK8VY 4841 (b10): the captions name the askers («вопрос Владимира», «Матвей»); the rows carry no names.
