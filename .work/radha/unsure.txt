@@ -17,3 +17,18 @@ note: qCc_b9Dx4fI 14367, 14950: ctx «Мать двоих детей» not in th
 lYX-SahUdaM 1:00:32 scout: Same asker adds a remark about travelling, garbled and with no clear question; his answer is about writing it into the standard and a shalagrama or picture on the road.
 note: ndwMchjRhYs 9747: «скрывать как секрет» was the scout's; he says «прятать не истерически, держать в секрете значит не афишировать». 10885: q cut to the part he answered. ctx such as «Вопрос кандидата в ученики», «Вопрос матаджи», «Расшифровывает лекции» set null: an asker relaying someone's question is in q, not a label of the asker.
 note: ndwMchjRhYs 9667: kept with no answer (he asks for the transcript passage to look it up).
+## batch 4
+GdVUCPxnEsY 1:01:42 scout: An audience member adds a remark (mission can be served in a servant's mood, temple floors) ending in a tag question; no real question, he comments.
+GdVUCPxnEsY 1:20:15 scout: The asker's question falls in a caption gap (4815 to 4866); his answer is about balance and mentors being available 24/7, but no restatement of the question is audible.
+RB4q7ISeySw 3:22:24 lead: logistics of his trip to Gaura-purnima (dates, bookings): no teaching; the scout's «нет денег на билеты» was not in the captions :: Вы собираетесь на Гаура-пурниму? До сих пор нет ни дат, ни другой информации, а нам нужно успеть позаботиться.
+qolX0VDp2jo 1:58:50 scout: Question about who the strict cook was: the asker is not audible, there is no context, and it may be his own recollection rather than an audience question.
+Jvdzryx9N8I 3:29:20 scout: The asker reports nine years of strong ups and downs; captions broken (12580-12610), no audible question, and the reply is a brief remark that one must tire of the roller coaster.
+note: Batch 4: the 2024 seminars («Как Нарада Муни…», «Обязанности ученика…») and Румыния 2025 are in English with a Russian translator, or have English askers: his answers reach the captions as the translator's Russian (bvg precedent), kept. The 2024 captions are unpunctuated.
+note: RB4q7ISeySw 6432: «склоняется проверять… отправлять на реабилитацию» was more than he said («сам пока ещё нахожусь в процессе размышления»). RY3e3Yr9_v8 10361: «сам бы так не стал» not in the captions, cut. RB4q7ISeySw 8464: «зрелый подход», «объяснить тем, кто дал» not found, cut.
+note: I0Sfns2CW_Q: initiation ceremony after the talk, no questions ('empty').
+## batch 5
+7AbuZg00H40 1:34:43 scout: Asker speaks about sadhu-sanga and retells what a lecturer once told him (no devotee became one without sanga), but the actual question is not audible; his answer near 5890 refers to it without restating it.
+lKnsIxzWo1A 1:09:39 scout: Asker requests practical advice, but what it is for ('подани ... во время') is garbled; his answer (shauca, mauna, mantra-artha-bhavana) cannot be tied to a stated question without borrowing from the answer.
+rLAeyw_dvLI 2:27:50 lead: his answer (repeated mistakes of seniors toward us) answers the asker's garbled Romanian re-ask, not the question as first worded; the pair does not match :: Вы говорили, что мы живём, чтобы нас корректировали, а теперь, что не наставникам исправлять других не стоит. Как думать, чтобы не контролировать других преданных и избавиться от такого настроения?
+note: Batch 5: 9B-FcrbGBeU hand-set from 4060 (in hand.json) and eLGo47r6cnI stay queued (--full).
+note: 0GwwYNvGyYw 7676: «гуру раздражительнее… думает, не меняет» was not his; cut to what he said of his shiksha-gurus' age. rLAeyw_dvLI 4465: «75/25» was «70-75 / 25-35». 7AbuZg00H40 6143: q cut to the audible part.
