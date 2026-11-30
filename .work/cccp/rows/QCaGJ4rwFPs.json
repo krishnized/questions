@@ -1,0 +1,60 @@
+{
+ "id": "QCaGJ4rwFPs",
+ "heading": "«Умственные спекуляции», аудиолекция",
+ "date": "6 ноября 2021",
+ "rows": [
+  {
+   "sec": 1038,
+   "label": "17:18",
+   "q": "Чем интерпретация и размышление отличаются от умственных спекуляций?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Писания",
+    "Ум"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 1558,
+   "label": "25:58",
+   "q": "Как соотносятся доверие, доверчивость и вера?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Вера",
+    "Любовь"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 796,
+   "why": "Garbled; seems an asker mentions a stereotype that spiritual life leaves no room for thinking (and a deleted article), wording unrecoverable",
+   "by": "scout"
+  },
+  {
+   "t": 1396,
+   "why": "Garbled; an asker addresses him ('вы сказали... вы несёте ответственность'), content of the question unrecoverable",
+   "by": "scout"
+  },
+  {
+   "t": 2437,
+   "why": "Only sparse one-word fragments; likely a question about one mentor versus many teachers (his answer at 2621-2739), wording unrecoverable",
+   "by": "scout"
+  },
+  {
+   "t": 3503,
+   "why": "Fragments 'почему', 'кто-то жертвует', 'какая необходимость'; likely a question about donations or supporting projects, wording unrecoverable",
+   "by": "scout"
+  },
+  {
+   "t": 1901,
+   "why": "turn garbled; one fragment at 1995 («напряжена по работе долгий срок»), start time unknown",
+   "by": "lead",
+   "q": "Как быть, если на работе уже долго напряжённые отношения с людьми?"
+  }
+ ],
+ "format": "The captions are so garbled and his long monologues so dominate that most askers' own wording is unrecoverable, so only topic-level questions could be written and several were dropped."
+}

@@ -1,0 +1,51 @@
+{
+ "id": "gnT8gEVkxZg",
+ "heading": "Фестиваль «Садху-санга», часть 3",
+ "date": "5 сентября 2022",
+ "rows": [
+  {
+   "sec": 882,
+   "label": "14:42",
+   "q": "Можно ли поздравлять преданных с днём рождения в праздники, при закрытом алтаре и в конце программы?",
+   "ctx": "Записка",
+   "name": null,
+   "tags": [
+    "Этикет",
+    "Божества"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 963,
+   "label": "16:03",
+   "q": "Люди по большей части предатели, невежды и эгоисты. Как их любить? Я не понимаю, что с этим делать.",
+   "ctx": "Записка",
+   "name": null,
+   "tags": [
+    "Любовь",
+    "Психология"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1328,
+   "label": "22:08",
+   "q": "Руководитель учения синтеза считает себя аватаром и за деньги раздаёт титулы младших аватаров и владык. Что с такими людьми делать, чтобы они от этого избавились?",
+   "ctx": "Записка",
+   "name": null,
+   "tags": [
+    "Религии",
+    "Аватары"
+   ],
+   "source": "read"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 18,
+   "why": "A question (apparently about trusting dreams and people who consider themselves avatars) was asked before this part; only a garbled fragment is audible and the speaker at 18-254 is already answering.",
+   "by": "scout"
+  }
+ ],
+ "format": "The recording is a closing Q&A where the first question was asked before the clip starts and every audible question is a note read out by a host through very garbled captions, so wording has to be reconstructed from fragments."
+}

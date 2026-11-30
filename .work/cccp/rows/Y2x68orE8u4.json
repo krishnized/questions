@@ -1,0 +1,39 @@
+{
+ "id": "Y2x68orE8u4",
+ "heading": "Фестиваль «Садху-санга», встреча № 2",
+ "date": "4 сентября 2022",
+ "rows": [
+  {
+   "sec": 1262,
+   "label": "21:02",
+   "q": "Чем отличается состояние контролёра от ответственности?",
+   "ctx": "Записка",
+   "name": null,
+   "tags": [
+    "Дхарма",
+    "Философия"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1702,
+   "label": "28:22",
+   "q": "Шримати Радхарани принадлежит только Кришне. Как соприкоснуться с Личностью Радхарани, получить Её милость и признание, чтобы преданную представили Кришне?",
+   "ctx": "Записка",
+   "name": null,
+   "tags": [
+    "Бхакти",
+    "Кришна"
+   ],
+   "source": "read"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 0,
+   "why": "Recording starts mid-answer: a question about whether devotees go to hell (offences against the holy name) was asked before the recording, only the answer is audible",
+   "by": "scout"
+  }
+ ],
+ "format": "The recording opens mid-answer so the first question is missing, and the two audible questions are host-read notes with garbled captions and no asker names, so ctx 'Записка' is inferred from the host's reading format."
+}

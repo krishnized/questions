@@ -1,0 +1,56 @@
+{
+ "id": "Rzl8v3mpN2U",
+ "heading": "Алматы",
+ "date": "17 июня 2020",
+ "rows": [
+  {
+   "sec": 1848,
+   "label": "30:48",
+   "q": "Прошу объяснить понятие майи: как она соотносится с неведением и Сатаной?",
+   "ctx": "Комментарий",
+   "name": null,
+   "tags": [
+    "Майя",
+    "Религии"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1926,
+   "label": "32:06",
+   "q": "Вчера вы говорили о предопределённости. Становление на духовный путь тоже предопределено или всё же это милость?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Свобода-выбора",
+    "Садхана"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 2015,
+   "label": "33:35",
+   "q": "Правильно ли я понимаю, что, не предавшись Господу, все души уже по умолчанию предались чувственным наслаждениям, став преданными майи?",
+   "ctx": null,
+   "name": "Александр",
+   "tags": [
+    "Майя",
+    "Душа"
+   ],
+   "source": "read"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 1350,
+   "why": "Garbled lines mention Ганеша and Гуру, likely a question from the hall but nothing recoverable",
+   "by": "scout"
+  },
+  {
+   "t": 1491,
+   "why": "His long answer on Western vs Indian devotees and Ekadashi fasting follows with no audible question before it",
+   "by": "scout"
+  }
+ ],
+ "format": "Captions are almost pure noise for the first 24 minutes, so any hall Q&A there is unrecoverable and only three chat questions read by the host can be indexed."
+}

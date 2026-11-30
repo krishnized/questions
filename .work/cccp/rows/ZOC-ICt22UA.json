@@ -1,0 +1,54 @@
+{
+ "id": "ZOC-ICt22UA",
+ "heading": "«Слава святого имени», Алматы",
+ "date": "11 декабря 2021",
+ "rows": [
+  {
+   "sec": 1170,
+   "label": "19:30",
+   "q": "Бывают ли духовные сентименты, и не опасна ли сентиментальность в духовной жизни?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Бхакти",
+    "Психология"
+   ],
+   "source": "paraphrase"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 693,
+   "why": "Question not captioned (gap 693-743); his answer is about chanting for oneself versus preaching, but the wording is unknown",
+   "by": "scout"
+  },
+  {
+   "t": 855,
+   "why": "Question not captioned (gap 835-889); his answer is about family life versus spiritual progress, wording unknown",
+   "by": "scout"
+  },
+  {
+   "t": 1922,
+   "why": "Question not captioned, only fragments (1922-1936); answer is about systematic progress and attaining one's svarupa",
+   "by": "scout"
+  },
+  {
+   "t": 2510,
+   "why": "Question not captioned (gap 2503-2539); answer is about book distribution and asking for donations",
+   "by": "scout"
+  },
+  {
+   "t": 0,
+   "why": "recording opens mid-talk; no audible asker, likely his own lead-in",
+   "by": "lead",
+   "q": "Как относиться к распространению трансцендентной литературы, к книжному марафону?"
+  },
+  {
+   "t": 2227,
+   "why": "question not captioned; rebuilt only from the story he tells in reply",
+   "by": "lead",
+   "q": "Если мы духовные души, а живём в материальном мире, помнят ли нас в духовном мире?"
+  }
+ ],
+ "format": "Captions drop most audience speech entirely, so several questions survive only as gaps before his answers and two rows can be rebuilt only from his own restatements."
+}

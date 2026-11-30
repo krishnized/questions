@@ -1,0 +1,27 @@
+{
+ "id": "Q5v7NYNpfpc",
+ "heading": "Вриндаван Парк",
+ "date": "18 декабря 2025",
+ "rows": [
+  {
+   "sec": 2570,
+   "label": "42:50",
+   "q": "Не могли бы вы подробнее рассказать про творчество: какой это вид служения? Что вы имели в виду?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Служение",
+    "Бхакти"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 2450,
+   "why": "Remarks around 2450-2481 about the place looking beautiful and festivals may answer an unheard question; asker not audible",
+   "by": "scout"
+  }
+ ],
+ "format": "Almost the whole recording is a retreat farewell of thank-you testimonials and stories, so the single audience question sits among long non-question speeches and its key terms are garbled by the captions."
+}

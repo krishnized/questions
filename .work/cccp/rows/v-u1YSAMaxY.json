@@ -1,0 +1,281 @@
+{
+ "id": "v-u1YSAMaxY",
+ "heading": "Фестиваль «Садху-санга»",
+ "date": "4 сентября 2022",
+ "rows": [
+  {
+   "sec": 220,
+   "label": "3:40",
+   "q": "Какая атмосфера лучше для духовного развития: с конфликтами и негативом или без них?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 474,
+   "label": "7:54",
+   "q": "Вы говорили организовать жизнь так, чтобы в ней был Кришна. Практиковать получается, но не хватает общения с преданными: перевестись на другую работу или остаться?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Работа"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 566,
+   "label": "9:26",
+   "q": "Все тренеры в нашем клубе курят, и мне трудно не обращать на это внимание. Нужно ли на это реагировать или пусть курят?",
+   "ctx": "Работает в фитнес-клубе",
+   "name": null,
+   "tags": [
+    "Этикет",
+    "Проповедь"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 726,
+   "label": "12:06",
+   "q": "Что значит вернуться домой, обратно к Богу?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Духовныймир",
+    "Освобождение"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 889,
+   "label": "14:49",
+   "q": "Правильно ли я понимаю, что со временем в отношениях с гуру начинаешь чувствовать в нём проявление не только Нитьянанды, но и Радхарани? Как это понять, гуру-таттва везде?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Гуру",
+    "Чайтанья"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 1038,
+   "label": "17:18",
+   "q": "Мы собираемся вместе читать и обсуждать, но я не понимаю, чего этому не хватает. Чего именно?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Писания"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 1440,
+   "label": "24:00",
+   "q": "Можно ли продавать прасад, если Прабхупада говорит, что его нельзя продавать, а только раздавать за пожертвование?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Прасад",
+    "Прабхупада"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 1720,
+   "label": "28:40",
+   "q": "Про душу все говорят разное, в том числе что она в спящем состоянии. Как это понимать?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Душа"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 1865,
+   "label": "31:05",
+   "q": "В процессе бхакти необходимо прилагать усилия, не полагаться на милость. Как понять, что эти усилия не амбиции?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Бхакти"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 1910,
+   "label": "31:50",
+   "q": "Вы говорили на лекции, что каждому важно следовать своему долгу. Как определить свой долг: его могут указать преданные или он приходит по милости Господа в сердце?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Дхарма"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2118,
+   "label": "35:18",
+   "q": "Меня 13 лет мучает вопрос: у Кришны есть любимая, а есть ли такая же у Баларамы? Это Ревати, и где о ней подробнее прочитать?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Аватары",
+    "Кришна"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2263,
+   "label": "37:43",
+   "q": "Могу ли я просить у Кришны какого-то конкретного служения?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Молитва",
+    "Служение"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2381,
+   "label": "39:41",
+   "q": "Как различить, когда человеку пора менять ашрам?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Варны"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2501,
+   "label": "41:41",
+   "q": "Вы сегодня на лекции сказали, что женщин нужно задействовать в служении Кришне. Что конкретно имеется в виду, например служение Божествам?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Пол",
+    "Служение"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2666,
+   "label": "44:26",
+   "q": "Я живу с мамой, она не преданная и искренне молится Иисусу Христу. Если я не ем её еду, она обижается. Нужно ли предлагать такую обычную еду Кришне и как?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Прасад",
+    "Семья"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2881,
+   "label": "48:01",
+   "q": "Я слышала, что если думаешь о духовном учителе, он думает о тебе. Как это происходит?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Гуру",
+    "Параматма"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3052,
+   "label": "50:52",
+   "q": "Я мечтаю изображать Радхарани и Кришну. Нужна ли для этого какая-то квалификация?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Служение",
+    "Божества"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3295,
+   "label": "54:55",
+   "q": "Через мультфильм я понимаю лилы Кришны, но это другое, чем читать книги Прабхупады. Как вы к этому относитесь?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Писания",
+    "Кришна"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3319,
+   "label": "55:19",
+   "q": "Почему отношения Радхи и Кришны паракия, а не супружеские?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Бхакти",
+    "Кришна"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3475,
+   "label": "57:55",
+   "q": "Как настроиться на милость сегодняшнего дня в киртане?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Харинама",
+    "Садхана"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 321,
+   "why": "His answer on getting up early for japa is audible ('все знают, но большинство спят'); the asker's question just before it is missing from the captions",
+   "by": "scout"
+  },
+  {
+   "t": 400,
+   "why": "Possibly a question 'как отличить апарадху от ...' about telling aparadha from pointing out faults; the second half is unreadable and the speaker is unclear",
+   "by": "scout"
+  },
+  {
+   "t": 805,
+   "why": "Garbled question (805-865) about japa in a car or in front of an image and a feeling of separation from God ('связь с Богом'); only his closing 'есть реализация' is clear",
+   "by": "scout"
+  },
+  {
+   "t": 1270,
+   "why": "A worry that Radha and Krishna love 'только друг друга и никого больше' is clearly being answered (1276-1317); the asker's own words are not audible",
+   "by": "scout"
+  },
+  {
+   "t": 1332,
+   "why": "Asker apparently asks if there is a 'secret' or an innate quality (about his not planning or his ease); his reply is 'я не планирую', but the question itself is unreadable",
+   "by": "scout"
+  },
+  {
+   "t": 2059,
+   "why": "Question about time ('как пережить время') is not audible; his answer is 'ты не знаешь что такое время, подожди 80 лет'",
+   "by": "scout"
+  },
+  {
+   "t": 2079,
+   "why": "A question about tiredness or rejection of practice is answered ('нужно немножко отдохнуть, ничего страшного'); the question is not audible",
+   "by": "scout"
+  }
+ ],
+ "format": "Automatic captions merge the asker's words with his answers and mark no speakers, so many questions are only partly recoverable and his rhetorical questions are hard to tell from audience questions."
+}

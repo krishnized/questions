@@ -1,0 +1,111 @@
+{
+ "id": "W82yppf7_t4",
+ "heading": "Кызыл-Кайрат",
+ "date": "21 декабря 2022",
+ "rows": [
+  {
+   "sec": 3371,
+   "label": "56:11",
+   "q": "Одно из требований кураторов: принадлежность к одному из ашрамов. Будет ли признаваться ашрам человека, у которого есть дом, но нет жены?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Варны",
+    "ИСККОН"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3867,
+   "label": "1:04:27",
+   "q": "Почему люди, годами добровольно практикующие аскезу, сходят с пути, например из-за психологии, и как мне самой не сойти?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Психология"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 5268,
+   "label": "1:27:48",
+   "q": "Как понять, принял ли Кришна прасад?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Прасад",
+    "Кришна"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 5488,
+   "label": "1:31:28",
+   "q": "Если преданный готовит для Господа, это гарантия, что Господь примет приготовленное, или есть какие-то условия?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Прасад",
+    "Кришна"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 5842,
+   "label": "1:37:22",
+   "q": "Сказано, что один раз омывшись в водах «Бхагавад-гиты», человек очищается навсегда, но девушка не чувствует очищения. Как правильно «омываться», чтобы почувствовать, что процесс идёт?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Гита",
+    "Садхана"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6735,
+   "label": "1:52:15",
+   "q": "Что эффективнее для распространения прасада: массово и бесплатно или платный изысканный прасад, который купят те, кто бесплатно не пойдёт? Какая стратегия охватит больше людей?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Проповедь",
+    "Прасад"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 7399,
+   "label": "2:03:19",
+   "q": "Я привязана к цифрам своего служения: на наши кулинарные мастер-классы приходит 12-16 человек в месяц, и результат меня не устраивает. Менять направление или добавить что-то?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Служение",
+    "Желания"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 3323,
+   "why": "recording opens mid-turn; unclear whether this is a question or his explanation of knowledge versus understanding, and the question itself is not recoverable",
+   "by": "scout"
+  },
+  {
+   "t": 4624,
+   "why": "handed to a woman devotee (Mandakini) who answers",
+   "by": "lead",
+   "q": "В храме среди преданных проще помнить о Господе. Как помнить о Нём в мирской жизни, когда в семье шаткий баланс, а вечером понимаешь, что не думал о Нём?"
+  },
+  {
+   "t": 7623,
+   "why": "answered by a second speaker from 7658 (speaker marks, not checked against audio)",
+   "by": "lead",
+   "q": "Что такое маха-маха-прасад?"
+  }
+ ],
+ "format": "The recording is a long kirtan with the question session starting about 55 minutes in, and a second speaker (Mandakini) answers several questions, so askers, answerers and the host blur together in unmarked captions."
+}

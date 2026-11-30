@@ -1,0 +1,57 @@
+{
+ "id": "NX1B-Z9sn5k",
+ "heading": "Пермь",
+ "date": "23 апреля 2026",
+ "rows": [
+  {
+   "sec": 0,
+   "label": "0:00",
+   "q": "Каким должен быть формат харинам сейчас: оставить всё как есть или учесть рекомендации старших преданных? Что посоветуете для больших шествий по центру города?",
+   "ctx": "Организует харинамы",
+   "name": null,
+   "tags": [
+    "Харинама",
+    "Проповедь"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 419,
+   "label": "6:59",
+   "q": "Почему важно служить вайшнавам и как им служить? Мне хочется служить старшим, но они отказываются: «Да не, ничего не надо».",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Служение",
+    "Этикет"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 605,
+   "label": "10:05",
+   "q": "Чайтанья Махапрабху учит быть смиреннее травы и не требовать почтения к себе. Правильно ли я понимаю, что этот стих призывает служить всем людям как Богу?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Чайтанья",
+    "Служение"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 785,
+   "label": "13:05",
+   "q": "Как развивать первый тип разума: услышать из авторитетного источника и сразу принять, а не идти путём, когда наступаешь на грабли?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Ум",
+    "Садхана"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [],
+ "format": "Speaker turns are marked only by >> and the opening greeting of the first asker is merged with a garbled reference to other teachers, while a host remark about mantra-yoga halls at 325 sits inside the answer and had to be excluded as a non-question."
+}

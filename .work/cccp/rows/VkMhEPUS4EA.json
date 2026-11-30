@@ -1,0 +1,106 @@
+{
+ "id": "VkMhEPUS4EA",
+ "heading": "Слушатели курса Vegalife",
+ "date": "2 ноября 2020",
+ "rows": [
+  {
+   "sec": 20,
+   "label": "0:20",
+   "q": "Вы больше 35 лет не едите мясо. Как вы к этому пришли, через что-то?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Питание",
+    "Лекции"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 372,
+   "label": "6:12",
+   "q": "Можно ли вегетарианцу и мясоедам жить в одной семье? Как строить отношения и стоит ли проповедовать родственникам?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Семья",
+    "Проповедь",
+    "Питание"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1030,
+   "label": "17:10",
+   "q": "Правда ли, что раньше все люди были вегетарианцами?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Питание",
+    "История"
+   ],
+   "source": "paraphrase"
+  },
+  {
+   "sec": 1295,
+   "label": "21:35",
+   "q": "Можно ли готовить и предлагать прасад на кухне, где родные готовят мясо? Будет ли это отвечать высоким стандартам?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Прасад",
+    "Семья",
+    "Питание"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1332,
+   "label": "22:12",
+   "q": "Почему есть список определённых продуктов, которые нельзя предлагать?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Прасад",
+    "Питание"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1601,
+   "label": "26:41",
+   "q": "Могут ли вегетарианцы заводить животных и кормить их кормом для животных?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Животные",
+    "Питание"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1736,
+   "label": "28:56",
+   "q": "Когда говоришь, что ты вегетарианец, отвечают: это у нас в крови, все предки ели мясо. Как грамотно ответить?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Питание",
+    "Проповедь"
+   ],
+   "source": "read"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 1948,
+   "why": "Question after 'благодарю вас' is garbled ('nissan finance', 'сколько там или что носить его'); apparently asks how the misconception arose that some religion permits meat eating, subject unrecognisable. His answer covers Jesus and Muhammad.",
+   "by": "scout"
+  },
+  {
+   "t": 2130,
+   "why": "Host's own garbled line 'что ж не сказать участникам ну-ка настрой меня'; possibly asks what to tell course participants or for encouragement, his answer is about running vegetarian courses.",
+   "by": "scout"
+  }
+ ],
+ "format": "A recording where a host reads student questions and half of them arrive as garbled host phrasing mixed into his answers, so the start of an asker's turn and the question's exact wording often have to be reconstructed."
+}

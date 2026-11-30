@@ -1,0 +1,24 @@
+{
+ "id": "FTLsQ_ocAtI",
+ "heading": "«Конкуренция», аудиолекция",
+ "date": "29 декабря 2021",
+ "rows": [],
+ "dropped": [
+  {
+   "t": 0,
+   "why": "Title says answers on competition, but the recording opens mid-answer; the asker's question is not captured and the captions are too garbled to reconstruct it",
+   "by": "scout"
+  },
+  {
+   "t": 318,
+   "why": "Possibly a follow-up question about competition and sport in family life, but the caption is unintelligible",
+   "by": "scout"
+  },
+  {
+   "t": 968,
+   "why": "Possibly an asker or host restating ('получается, вы говорите... престиж... на болоте'), but speaker is unclear and the wording is garbled",
+   "by": "scout"
+  }
+ ],
+ "format": "This is a single-speaker answer session with no speaker-change markers and captions garbled beyond recognition, so no asker's words could be separated from his reply."
+}

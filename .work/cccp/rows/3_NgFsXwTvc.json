@@ -1,0 +1,33 @@
+{
+ "id": "3_NgFsXwTvc",
+ "heading": "Творческий вечер",
+ "date": "6 ноября 2025",
+ "rows": [
+  {
+   "sec": 7225,
+   "label": "2:00:25",
+   "q": "Связь с гуру и преданными я чувствую при живом общении и служении. Как её поддерживать, когда из-за маленьких детей нет ни того, ни другого?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Гуру",
+    "Служение",
+    "Дети"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 7604,
+   "why": "A handed-out written question about the first harinama may have been read, but only his Petersburg story is audible, not the question",
+   "by": "scout"
+  },
+  {
+   "t": 7823,
+   "why": "Topic of decoding initiation names raised without an explicit question; speaker unclear and likely Gurudev himself musing, so not counted as an audience question",
+   "by": "scout"
+  }
+ ],
+ "format": "This is a concert evening with performances and a short closing Q&A, so almost all dialogue is performers and hosts, and telling a real audience question from his own prompting or from questions put to the performers rests on caption speaker-change marks that are unreliable."
+}

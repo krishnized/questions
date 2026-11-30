@@ -1,0 +1,39 @@
+{
+ "id": "_iCzEAeJ7ts",
+ "heading": "Фестиваль «Бхакти Джанани», Алматы",
+ "date": "11 мая 2024",
+ "rows": [
+  {
+   "sec": 692,
+   "label": "11:32",
+   "q": "Можно ли мне получить детское духовное имя? Я попросил маму, можно ли попросить его у Гуру Махараджа.",
+   "ctx": "Из Риги",
+   "name": null,
+   "tags": [
+    "Дикша",
+    "Дети"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 758,
+   "label": "12:38",
+   "q": "Какое значение у имени Мадхумангала?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Дикша",
+    "Санскрит"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 0,
+   "why": "The question was asked before the recording starts; only the end of his answer about yajna and justice is audible",
+   "by": "scout"
+  }
+ ],
+ "format": "Most of this recording is a long thank-you speech and two requests to take shelter (a man at 965, Светлана at 1103) that carry no question, so by the rules only two rows survive and the opening question is cut off before the captions begin."
+}

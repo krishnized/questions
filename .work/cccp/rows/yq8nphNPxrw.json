@@ -1,0 +1,120 @@
+{
+ "id": "yq8nphNPxrw",
+ "heading": "Красноярск",
+ "date": "4 июля 2023",
+ "rows": [
+  {
+   "sec": 75,
+   "label": "1:15",
+   "q": "Как вы видите развитие нашего общества в целом? Где мы сейчас по сравнению с прошедшими годами?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "ИСККОН"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 1632,
+   "label": "27:12",
+   "q": "Как нам помочь своим детям, семьям, родственникам и людям вокруг?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Проповедь",
+    "Семья"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2005,
+   "label": "33:25",
+   "q": "Как воспитывать детей в сознании Кришны, если часто приходится проявлять строгость?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Дети",
+    "Семья"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 2994,
+   "label": "49:54",
+   "q": "Как на начальном этапе вдохновлять людей на служение, чтобы в дальнейшем они стали проповедниками?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Служение",
+    "Проповедь"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 510,
+   "why": "Question about war, military service or leaving Russia is inaudible; only his answer (527-678: devotees should leave if they can, varna-dharma, who is right) is audible",
+   "by": "scout"
+  },
+  {
+   "t": 854,
+   "why": "Only the word 'почему' is audible; his answer is about suras and asuras, two mothers' children, and the Lord being impartial",
+   "by": "scout"
+  },
+  {
+   "t": 1100,
+   "why": "Question about women's dress or how devotees dress while preaching is inaudible; his answer runs 1114-1308",
+   "by": "scout"
+  },
+  {
+   "t": 1352,
+   "why": "Question inaudible; he says 'ты права' and answers about free choice in the material world and being offended as a woman",
+   "by": "scout"
+  },
+  {
+   "t": 2364,
+   "why": "Fragmentary line ('я хочу чтобы меня контролировали'); the question about inclinations, mind and men is unrecoverable",
+   "by": "scout"
+  },
+  {
+   "t": 2546,
+   "why": "Woman who recently got initiation speaks about japa in relationships/marriage and he says he remembers her; question itself is not audible",
+   "by": "scout"
+  },
+  {
+   "t": 3133,
+   "why": "Only 'Как можно' is audible; his answer is about gurus accepting disciples and men or women as gurus",
+   "by": "scout"
+  },
+  {
+   "t": 3480,
+   "why": "Question inaudible; his answer is about a devotee suffering from past karma who keeps serving, and the need for devotee association",
+   "by": "scout"
+  },
+  {
+   "t": 3950,
+   "why": "Question inaudible; his answer is about Krishna connecting a person to devotees and devotees who do not want initiation",
+   "by": "scout"
+  },
+  {
+   "t": 723,
+   "why": "asker audible only to «своего бывшего»; «гуру» and «упал» came from his answer",
+   "by": "lead",
+   "q": "Как ученику относиться к своему бывшему гуру, если тот упал?"
+  },
+  {
+   "t": 1887,
+   "why": "asker says only «как это лучше делать правильно»; «интернетом» inferred from his answer",
+   "by": "lead",
+   "q": "Подскажите, пожалуйста, как правильно пользоваться интернетом?"
+  },
+  {
+   "t": 3699,
+   "why": "asker garbled («как нам напрягаться потому что дискомфортно»); topic inferred from his answer",
+   "by": "lead",
+   "q": "Как нам не напрягаться, когда дискомфортно?"
+  }
+ ],
+ "format": "The captions carry almost only his answers, so most questions are missing or reduced to one garbled line, which forces many drops and makes several rows partial reconstructions."
+}

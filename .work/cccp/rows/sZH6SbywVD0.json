@@ -1,0 +1,80 @@
+{
+ "id": "sZH6SbywVD0",
+ "heading": "Омск",
+ "date": "7 марта 2026",
+ "rows": [
+  {
+   "sec": 6215,
+   "label": "1:43:35",
+   "q": "Как человек переходит в следующую варну, если он, например, удовлетворён своим положением? Это сам закон так работает?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Варны",
+    "Реинкарнация"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6442,
+   "label": "1:47:22",
+   "q": "Утром говорили о вере: она как дверь, которую человек сам открывает. Правильно ли, что вера ведёт к знанию?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Вера",
+    "Писания"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6515,
+   "label": "1:48:35",
+   "q": "Слушая лекции, я чувствую всё больше желания отречения и не понимаю, как это происходит. Как это связано с подавлением материальных желаний?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Желания",
+    "Садхана"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6789,
+   "label": "1:53:09",
+   "q": "Вы говорили, что женщина ищет прибежище у отца, мужа, сына, а затем у Бога. Мне давали материальное, сейчас ищу его у Бога. Как мне дать детям безусловную любовь?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Дети",
+    "Любовь",
+    "Пол"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 5702,
+   "why": "Asker's question about whether one will feel love for God is garbled; only his answer is clear.",
+   "by": "scout"
+  },
+  {
+   "t": 5813,
+   "why": "Question about how fast Lord Chaitanya's movement spreads is mostly lost in captions; only his answer (forest fire, tsunami) is audible.",
+   "by": "scout"
+  },
+  {
+   "t": 6134,
+   "why": "Likely a question on what to do to restore varnashrama, but speaker merge makes it unclear whether it is the asker or him.",
+   "by": "scout"
+  },
+  {
+   "t": 5583,
+   "why": "question garbled («получил инициацию денор», maybe remote initiation); «как исключение» is his interjection",
+   "by": "lead",
+   "q": "Как вы относитесь к тому, что человек получил инициацию? Допустимо ли это как исключение, если ждать неизвестно сколько: год, два, три?"
+  }
+ ],
+ "format": "A recording of mostly kirtan and storytelling with a short Q&A tail, where captions garble speaker merges so that several questions survive only through his answers."
+}

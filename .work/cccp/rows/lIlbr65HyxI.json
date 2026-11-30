@@ -1,0 +1,59 @@
+{
+ "id": "lIlbr65HyxI",
+ "heading": "Ильский, часть 1",
+ "date": "25 августа 2022",
+ "rows": [
+  {
+   "sec": 1821,
+   "label": "30:21",
+   "q": "Скажите, какое настроение должно быть, когда просто стоишь?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Харинама",
+    "Садхана"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2385,
+   "label": "39:45",
+   "q": "Как быть, когда кому-то не нравится любое движение, танец?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Этикет",
+    "Харинама"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 2138,
+   "why": "Someone describes newcomer programmes, courses and attendance falling from 40-50 to about 20; no question audible, his fishing-net story answer starts at 2279",
+   "by": "scout"
+  },
+  {
+   "t": 2580,
+   "why": "Question about what a person of limited ability (age or illness?) should do is inaudible; only his answer is captured (2629-2671: serve Krishna, keep Ekadashi, study)",
+   "by": "scout"
+  },
+  {
+   "t": 2759,
+   "why": "His reply says an insult should not be taken seriously; the question before it is missing from the captions",
+   "by": "scout"
+  },
+  {
+   "t": 2785,
+   "why": "Short asker fragments ('сказали про', 'как чтобы'); his answer (anyone can reach perfection, story of a devotee who drank and was purified by chanting) hints at a question on bad habits and chanting, not audible",
+   "by": "scout"
+  },
+  {
+   "t": 3033,
+   "why": "Fragments only ('комлева', 'где держали'); his answer (you are not reading Prabhupada's books, association needs physical presence, we live in the mind) shows a question on association, inaudible",
+   "by": "scout"
+  }
+ ],
+ "format": "Nearly the first 30 minutes are captioned only as 'а' and the later captions are so garbled that the askers' own words are mostly lost, so only two partial questions could be recovered and the rest are inferable only from his answers."
+}

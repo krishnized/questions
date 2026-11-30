@@ -1,0 +1,57 @@
+{
+ "id": "CyyhmVlSKvo",
+ "heading": "Кызыл-Кайрат",
+ "date": "23 декабря 2022",
+ "rows": [
+  {
+   "sec": 5642,
+   "label": "1:34:02",
+   "q": "Что должен сделать сын для своих родителей после их смерти?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Смерть",
+    "Семья"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 6635,
+   "label": "1:50:35",
+   "q": "Православная традиция не предполагает кремации. Можно ли кремировать родителей, не учитывая их традицию, даже если они ей не сильно принадлежат?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Смерть",
+    "Религии"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6750,
+   "label": "1:52:30",
+   "q": "Ещё до того, как называют имя ушедшего преданного, мне в голову приходит его образ, как в 2015 году. Что это такое, связь между преданными, и как к этому относиться?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Мистицизм",
+    "Смерть"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6855,
+   "label": "1:54:15",
+   "q": "Как нынешнему поколению обрести такой же дух проповеди, какой был вначале у сознания Кришны в СССР?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Проповедь",
+    "История"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [],
+ "format": "Most of the recording is kirtan and his own stories, and the unpunctuated captions merge host, lecturer and asker, so the relayed online question and the woman's follow-ups are separated only by context."
+}

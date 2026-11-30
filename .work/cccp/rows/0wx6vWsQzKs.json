@@ -1,0 +1,27 @@
+{
+ "id": "0wx6vWsQzKs",
+ "heading": "Шримад-Бхагаватам 4.8.34, часть 2",
+ "date": "7 июля 2023",
+ "rows": [
+  {
+   "sec": 446,
+   "label": "7:26",
+   "q": "Как не ошибиться насчёт собственной природы? Человек может заблуждаться, просто следовать стандарту и много читать.",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Варны",
+    "Дхарма"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 1001,
+   "why": "He answers 'да да именно там выбор происходит в Анкаре' (ahankara, choice to leave or return to God) but the question itself is missing from the captions",
+   "by": "scout"
+  }
+ ],
+ "format": "This is part 2 of a Q&A with no speaker markers and the questions asked before the clip or missing from the captions, so asker and answerer cannot be told apart and the opening lines at 55 read as his own rhetorical question, not an audience one."
+}

@@ -1,0 +1,157 @@
+{
+ "id": "CgLy0xQz-rU",
+ "heading": "Встреча с Юлией Брук",
+ "date": "20 февраля 2022",
+ "rows": [
+  {
+   "sec": 60,
+   "label": "1:00",
+   "q": "Как сделать ум позитивным?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Ум",
+    "Психология"
+   ],
+   "source": "paraphrase"
+  },
+  {
+   "sec": 689,
+   "label": "11:29",
+   "q": "Как справляться с тяжёлыми эмоциями: есть ли общий ответ или каждый должен выработать свой подход, свой алгоритм?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Психология",
+    "Ум"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 826,
+   "label": "13:46",
+   "q": "Как встретить учителя и найти нужную информацию?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Гуру",
+    "Садхана"
+   ],
+   "source": "paraphrase"
+  },
+  {
+   "sec": 1278,
+   "label": "21:18",
+   "q": "Как научиться слышать свою интуицию? И что значит чистое намерение?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Параматма",
+    "Ум"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1746,
+   "label": "29:06",
+   "q": "Как не падать духом, если хронические заболевания и постоянная боль, а в молодом возрасте хочется жить полной жизнью?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Здоровье",
+    "Психология"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1772,
+   "label": "29:32",
+   "q": "Нужно ли прощать родителей?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Семья",
+    "Психология"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 2227,
+   "label": "37:07",
+   "q": "Как простить себя?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Психология",
+    "Грех"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 2287,
+   "label": "38:07",
+   "q": "Как очистить сознание мужа?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Брак",
+    "Любовь"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 2309,
+   "label": "38:29",
+   "q": "Дети бывают старше нас духовно, и возникает дисбаланс. Как с ними общаться?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Дети",
+    "Семья"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 2468,
+   "label": "41:08",
+   "q": "Мой сын-школьник в любом коллективе примыкает к хулиганам и перенимает их поведение и привычки. Перевести его на семейное обучение или оставить как есть, ради опыта?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Дети",
+    "Общество"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 2624,
+   "label": "43:44",
+   "q": "По каким критериям оценивать себя?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Психология"
+   ],
+   "source": "read"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 1767,
+   "why": "'вопрос что делать с детьми' is only a title, no content",
+   "by": "scout"
+  },
+  {
+   "t": 1767,
+   "why": "'какую роль очищения организма играет эгоизм' is garbled and never answered",
+   "by": "scout"
+  },
+  {
+   "t": 2288,
+   "why": "'как общаться с людьми которые не понимает или' cut off mid-sentence; may be the kids question that follows",
+   "by": "scout"
+  }
+ ],
+ "format": "A two-host session where audience notes are audible only as titles he skims from his phone or as Yulia's summaries, so most rows are one-line reads with no asker voice, names or context, and her own questions to him (next topics, homework) are not audience questions."
+}

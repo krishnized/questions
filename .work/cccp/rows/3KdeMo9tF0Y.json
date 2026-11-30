@@ -1,0 +1,112 @@
+{
+ "id": "3KdeMo9tF0Y",
+ "heading": "Ильский, часть 2",
+ "date": "23 августа 2022",
+ "rows": [
+  {
+   "sec": 2224,
+   "label": "37:04",
+   "q": "Что делать с обидами на близких?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Психология",
+    "Семья"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2409,
+   "label": "40:09",
+   "q": "У нас нет времени друг на друга, встречаемся на служении и харинаме. Как правильно находить время на неформальное общение?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "ИСККОН",
+    "Любовь"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2835,
+   "label": "47:15",
+   "q": "Совместная поездка или долгое пребывание со старшими бывает и приятным, и мучительным: не знаешь, как продолжать диалог. Что делать?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Этикет",
+    "Любовь"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3148,
+   "label": "52:28",
+   "q": "Вы сказали, что не хватает желания делать правильные вещи. Как активировать желание, а не просто ходить?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 440,
+   "why": "question on humility vs desire for fame asked in the gap 416-462, asker inaudible; only his answer 'это другая тема, смирение'",
+   "by": "scout"
+  },
+  {
+   "t": 719,
+   "why": "question inaudible (gap 628-719); his answer is about taking a step, 'никто тебя не убьет'",
+   "by": "scout"
+  },
+  {
+   "t": 765,
+   "why": "question about envy hindering joint service, asker inaudible; only his answer from 774",
+   "by": "scout"
+  },
+  {
+   "t": 904,
+   "why": "asker too quiet ('ты так тихо говоришь'); apparently whether seniors can envy juniors, inferred only from his answer",
+   "by": "scout"
+  },
+  {
+   "t": 1033,
+   "why": "question about ahankara / false ego asked in gap 975-1033, inaudible; only fragments of his reply",
+   "by": "scout"
+  },
+  {
+   "t": 1386,
+   "why": "question inaudible (only 'я знаю что'); his answer is about pride and being a fallen servant of Krishna",
+   "by": "scout"
+  },
+  {
+   "t": 1590,
+   "why": "question about a devotee in the mode of passion, fragments only ('сомнение и'), wording unrecoverable",
+   "by": "scout"
+  },
+  {
+   "t": 1845,
+   "why": "question about burnout (выгорание) from garbled fragments 1800-1845; asker's wording unrecoverable",
+   "by": "scout"
+  },
+  {
+   "t": 2032,
+   "why": "question about opening one's mind/heart to others, inaudible (gap 1992-2032); only his answer",
+   "by": "scout"
+  },
+  {
+   "t": 2771,
+   "why": "question about something chronic (fatigue or laziness vs illness?), asker inaudible; only his reply 'нужно лечение'",
+   "by": "scout"
+  },
+  {
+   "t": 3091,
+   "why": "question about fatigue, only fragments ('вот этот прогресс'); his answer starts at 3111",
+   "by": "scout"
+  }
+ ],
+ "format": "Almost every question is asked away from the microphone or too quietly, so the captions hold mostly his answers and the askers' wording often cannot be recovered."
+}

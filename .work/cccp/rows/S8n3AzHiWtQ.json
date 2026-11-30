@@ -1,0 +1,189 @@
+{
+ "id": "S8n3AzHiWtQ",
+ "heading": "Школа лидеров, Алматы",
+ "date": "4 января 2021",
+ "rows": [
+  {
+   "sec": 154,
+   "label": "2:34",
+   "q": "Сегодня говорили, что ИСККОН это мозги общества. Что нам конкретно делать в этом направлении?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "ИСККОН",
+    "Общество"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 830,
+   "label": "13:50",
+   "q": "Исследования говорят, что побеждает команда, а не одиночные менеджеры. Как связаны харизма и сотрудничество, если харизматичные обычно одиночки?",
+   "ctx": "Из интернета",
+   "name": null,
+   "tags": [
+    "Психология",
+    "Работа"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 973,
+   "label": "16:13",
+   "q": "Вы сказали, что тело ИСККОН больное и должен начаться процесс исцеления. Какие первые шаги предпринять, чтобы не наделать ошибок?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "ИСККОН"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 1162,
+   "label": "19:22",
+   "q": "Что должен сделать ИСККОН и в чём его миссия?",
+   "ctx": "Из интернета",
+   "name": null,
+   "tags": [
+    "ИСККОН",
+    "Смысл"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1216,
+   "label": "20:16",
+   "q": "Мы прославляем строгость ачарьев в проповеди, но нам будто нужно идти на компромиссы. Как расставить чёткие приоритеты, где и как нам себя вести?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Проповедь",
+    "Бхактивинод",
+    "Прабхупада"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 1841,
+   "label": "30:41",
+   "q": "Как появляются лидеры? Видение и цель санги создают лидеров?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "ИСККОН",
+    "Дхарма"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1860,
+   "label": "31:00",
+   "q": "Как выявляется лидер в санге? Бывает, все признают кого-то лидером, а он сам не чувствует этого и отказывается.",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "ИСККОН",
+    "Психология"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 1935,
+   "label": "32:15",
+   "q": "Опасно ли сочетание харизматичного лидера и административного положения?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "ИСККОН",
+    "Психология"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 2018,
+   "label": "33:38",
+   "q": "Вы сказали, что начальник и подчинённые не могут дружить полноценно. Но в команде нужен лидер, как бы начальник, и должна быть дружба. Как это совместить?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Любовь",
+    "Работа"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2211,
+   "label": "36:51",
+   "q": "Вы сказали, что грихастхам пора всерьёз включиться в экономику и поддержание общины. У меня ступор: как эту экономику поднимать?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Варны",
+    "Работа",
+    "ИСККОН"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3639,
+   "label": "1:00:39",
+   "q": "Система варнашрамы из «Бхагавад-гиты» обсуждается уже 100 лет. Планируется ли её реализовать в отдельной организации или глобально?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Варны",
+    "Гита",
+    "ИСККОН"
+   ],
+   "source": "read"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 299,
+   "why": "Participant comment that ISKCON cannot offer an economic model while dependent on outside society; no explicit question, he agrees and continues",
+   "by": "scout"
+  },
+  {
+   "t": 622,
+   "why": "Participant says he fears to approach his busy mentor; no explicit question, but the host treats it as a request for advice at 793 ('be bolder')",
+   "by": "scout"
+  },
+  {
+   "t": 4527,
+   "why": "Garbled read-out about a regional common project beyond shared philosophy; the question itself cannot be recovered",
+   "by": "scout"
+  },
+  {
+   "t": 445,
+   "why": "asker's lines garbled; every word of the row comes from his answer",
+   "by": "lead",
+   "q": "Городским преданным не хватает наставников, особенно семейных пар, которым можно поверять мысли и проблемы. С чего начать это решать?"
+  },
+  {
+   "t": 4350,
+   "why": "answered by the Omsk leader",
+   "by": "lead",
+   "q": "Возможно ли сотрудничество волков и овец без харизматичной личности?"
+  },
+  {
+   "t": 4684,
+   "why": "answered by the Omsk leader",
+   "by": "lead",
+   "q": "Как быть лидером, если уровень твоей садханы ниже и ты чувствуешь, что тебя ждут большие сложности?"
+  },
+  {
+   "t": 4990,
+   "why": "answered by the Omsk leader",
+   "by": "lead",
+   "q": "Что главное в этой системе: организация или настроение?"
+  },
+  {
+   "t": 5214,
+   "why": "answered by the Omsk leader; the ask inferred from that answer",
+   "by": "lead",
+   "q": "Что делать преданным, которые живут очень далеко от города и храма, но принадлежат к общине?"
+  }
+ ],
+ "format": "The second half is led by a different unnamed speaker (an Omsk leader) after Chaitanya Chandra Charan leaves, and chat questions are read out in garbled or cut-off wording, so who answers and what exactly was asked is often uncertain."
+}

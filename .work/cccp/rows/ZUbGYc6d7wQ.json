@@ -1,0 +1,24 @@
+{
+ "id": "ZUbGYc6d7wQ",
+ "heading": "«Духовная жизнь», Омск",
+ "date": "6 января 2022",
+ "rows": [],
+ "dropped": [
+  {
+   "t": 256,
+   "why": "Question asked before this point is not in the captions (0-250s is noise); his answer cites Gita 12.10 and speaks of initiation and inability to follow regulating principles, but the asker's words are not audible",
+   "by": "scout"
+  },
+  {
+   "t": 1511,
+   "why": "He signals another question ('вот еще один') but its wording is not captured; only fragments about attachment and liberation follow",
+   "by": "scout"
+  },
+  {
+   "t": 1734,
+   "why": "Fragment '12 и 13 ... что противоречит' suggests a question about an apparent contradiction (possibly Gita chapters 12 and 13), but the asker's words are not audible",
+   "by": "scout"
+  }
+ ],
+ "format": "The captions contain almost only the lecturer's answers with the audience speech missing, so the method of extracting askers' words has nothing to extract and no question could be written without inventing it from his answers."
+}

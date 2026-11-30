@@ -1,0 +1,63 @@
+{
+ "id": "4zS8yszqDSo",
+ "heading": "«Предназначение премы», аудиолекция",
+ "date": "3 октября 2021",
+ "rows": [
+  {
+   "sec": 1038,
+   "label": "17:18",
+   "q": "В каком процентном соотношении нужно говорить о Кришне?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Кришна"
+   ],
+   "source": "read"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 194,
+   "why": "Asker's question inaudible; only 'скажите как' and his remark that it is an important question survive",
+   "by": "scout"
+  },
+  {
+   "t": 1590,
+   "why": "Asker apparently asks how much time is needed (for some result), but the object of the question is garbled",
+   "by": "scout"
+  },
+  {
+   "t": 1984,
+   "why": "Possibly an asker saying they want to leave this world soon, or his own story; captions too garbled to tell",
+   "by": "scout"
+  },
+  {
+   "t": 3227,
+   "why": "Asker seems to say 'I heard that...' about quality of chanting; question unrecoverable",
+   "by": "scout"
+  },
+  {
+   "t": 3969,
+   "why": "Possible asker speaking 'as a doctor' or a read comment; unintelligible",
+   "by": "scout"
+  },
+  {
+   "t": 4266,
+   "why": "Follow-up from an asker ('как я понял'), the question itself is unrecoverable",
+   "by": "scout"
+  },
+  {
+   "t": 4670,
+   "why": "Asker asks permission to put a question on this topic; the question itself is garbled",
+   "by": "scout"
+  },
+  {
+   "t": 2366,
+   "why": "only his garbled restatement; «просьбы» is a guess for «на сеновале»",
+   "by": "lead",
+   "q": "Почему Бог не отвечает на наши просьбы?"
+  }
+ ],
+ "format": "The automatic captions are so garbled that most of this 83-minute Q&A has no recoverable asker speech, so only two questions could be partly reconstructed and the rest sit in dropped."
+}

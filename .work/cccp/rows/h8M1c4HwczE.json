@@ -1,0 +1,93 @@
+{
+ "id": "h8M1c4HwczE",
+ "heading": "Ответы на вопросы. Иркутск",
+ "date": "15 июня 2026",
+ "rows": [
+  {
+   "sec": 5935,
+   "label": "1:38:55",
+   "q": "Вы рассказали, что мистические переживания вашей молодости исчезли, когда появились духовные учителя, и я разочаровалась. Как на самом деле должно ощущаться преданное служение?",
+   "name": null,
+   "tags": [
+    "Бхакти",
+    "Мистицизм"
+   ],
+   "source": "asker",
+   "ctx": null
+  },
+  {
+   "sec": 6019,
+   "label": "1:40:19",
+   "q": "Прабхупада критиковал атеистический Запад, но и там, и в нашей атеистической стране приняли сознание Кришны. Как это получилось?",
+   "name": null,
+   "tags": [
+    "Прабхупада",
+    "Проповедь",
+    "Общество"
+   ],
+   "source": "asker",
+   "ctx": null
+  },
+  {
+   "sec": 6389,
+   "label": "1:46:29",
+   "q": "Вы говорили о силе прасада. Как сделать, чтобы в нашем кафе, где обедает много людей, был именно прасад?",
+   "name": null,
+   "tags": [
+    "Прасад",
+    "Служение"
+   ],
+   "source": "asker",
+   "ctx": null
+  },
+  {
+   "sec": 6463,
+   "label": "1:47:43",
+   "q": "Как развить настроение чистого преданного служения, если в деятельности всё равно что-то присутствует?",
+   "name": null,
+   "tags": [
+    "Бхакти",
+    "Служение"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6608,
+   "label": "1:50:08",
+   "q": "Как семейной паре следует медитировать на гуру? Это может быть один гуру на обоих или у супругов разные гуру?",
+   "name": null,
+   "tags": [
+    "Гуру",
+    "Брак"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6720,
+   "label": "1:52:00",
+   "q": "Когда я читаю про проповедь в СССР, мне кажется, что это очень страшно: полиция, преследования. Что вами двигало продолжать?",
+   "name": null,
+   "tags": [
+    "Психология",
+    "Лекции",
+    "Проповедь"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 2538,
+   "why": "Hall exchange at the start of the lecture is garbled: 'лекции плохо слышно', then 'кришнаги рамара Раштараш кришна баларам' and 'кришна бара мантро вместо другой неправильно мат'; apparently a question about someone using another mantra instead of the maha-mantra (his reply, 2574 onward, is about unauthorized lines), but the asker's wording cannot be recovered.",
+   "by": "scout"
+  },
+  {
+   "t": 6653,
+   "why": "Woman who is new to practice asks to be given a garland to bring to her gurus who could not come; a request, not a question.",
+   "by": "scout"
+  }
+ ],
+ "format": [
+  "About 42 minutes of kirtan at the start and 30 minutes at the end, plus a long lecture before the Q&A; only six askers in about 20 minutes (5936 to 7187), none named, all heard directly on the hall mic. Asker turns share caption lines with his replies, and the one question at 2538 is too garbled to write."
+ ]
+}

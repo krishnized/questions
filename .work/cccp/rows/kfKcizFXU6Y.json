@@ -1,0 +1,57 @@
+{
+ "id": "kfKcizFXU6Y",
+ "heading": "Вриндаван Парк, Казахстан",
+ "date": "9 апреля 2024",
+ "rows": [
+  {
+   "sec": 6181,
+   "label": "1:43:01",
+   "q": "Что такое настроение, в котором повторяешь Кришна, и как оно влияет на характер? Ведь настроение у человека быстро меняется.",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Психология",
+    "Джапа"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6573,
+   "label": "1:49:33",
+   "q": "Почему Лалита красивее Радхарани? И почему Радхарани золотая, а Лалита белая?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Кришна",
+    "Бхакти"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6691,
+   "label": "1:51:31",
+   "q": "В «Чайтанья-чаритамрите» (Ади-лила 3.48) говорится, что в каждый период у Господа Чайтаньи было по четыре имени. Не могли бы вы раскрыть это, ведь комментария к стиху нет?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Чайтанья",
+    "Писания"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 8236,
+   "label": "2:17:16",
+   "q": "Спасибо, что погружаете нас в атмосферу. От чего зависит и как можно обрести эту милость?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Бхакти"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [],
+ "format": "Captions have no speaker markers and badly garble the audience voices, so the first and last questions are only partly recoverable and the child's question comes through the mother's relay."
+}

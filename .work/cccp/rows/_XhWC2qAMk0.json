@@ -1,0 +1,54 @@
+{
+ "id": "_XhWC2qAMk0",
+ "heading": "Ильский, часть 2",
+ "date": "25 августа 2022",
+ "rows": [
+  {
+   "sec": 970,
+   "label": "16:10",
+   "q": "Можно ли сразу приводить группу новых людей в паломническую поездку?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Служение",
+    "Проповедь"
+   ],
+   "source": "paraphrase"
+  },
+  {
+   "sec": 3395,
+   "label": "56:35",
+   "q": "Почему демонические силы оказываются более сильными?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Мистицизм",
+    "Полубоги"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 629,
+   "why": "Host hands over the microphone, then about 65 seconds of asker speech are missing from the captions; only a stray 'выйти из' at 694.",
+   "by": "scout"
+  },
+  {
+   "t": 790,
+   "why": "Microphone handed over, then about 70 seconds of asker speech are missing before his answer.",
+   "by": "scout"
+  },
+  {
+   "t": 1088,
+   "why": "Asker's turn is captioned only as garbled fragments (1106-1143); no question can be recovered.",
+   "by": "scout"
+  },
+  {
+   "t": 3272,
+   "why": "About 50-second gap before his answer on good and bad in relation to Krishna; asker's words are not captioned (may be a continuation of his own story).",
+   "by": "scout"
+  }
+ ],
+ "format": "Askers' voices are mostly missing from the captions, which are dominated by his answers (including a 30-minute personal story), so only two questions could be recovered and the rest are dropped."
+}

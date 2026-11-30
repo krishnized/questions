@@ -1,0 +1,75 @@
+{
+ "id": "I-yI_RR7_zw",
+ "heading": "Вриндаван Парк, Казахстан",
+ "date": "28 мая 2023",
+ "rows": [
+  {
+   "sec": 4642,
+   "label": "1:17:22",
+   "q": "Сегодня говорили, что Бог «сам для себя» наслаждающийся. Что это значит?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Философия",
+    "Кришна"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 5296,
+   "label": "1:28:16",
+   "q": "Непонятно слово «вечно» в «вечно обусловленная душа»: если душа возвращается к Богу и служит Ему, как она вечно обусловлена?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Душа",
+    "Освобождение"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 4049,
+   "why": "Opening exchange about animal products (leather, horn, hide, cows, scorpions) is garbled with speakers merged; the asker's question is not recoverable.",
+   "by": "scout"
+  },
+  {
+   "t": 4192,
+   "why": "A woman asks something about where to apply something / social circle vs developing spiritually (his answer is about sanga); captions too garbled to restate.",
+   "by": "scout"
+  },
+  {
+   "t": 4552,
+   "why": "Short fragment 'Когда будет ругать жену' before his answer about a husband scolding a wife and Yashoda punishing Krishna; asker's actual question not audible.",
+   "by": "scout"
+  },
+  {
+   "t": 4890,
+   "why": "Fragments 'сколько усилить так много' and 'Почему' just before his tree-and-guru story about not letting go of attachment; question text lost.",
+   "by": "scout"
+  },
+  {
+   "t": 5595,
+   "why": "Possible question on the role of the guru in liberation, but it may be his own rhetorical line; unclear.",
+   "by": "scout"
+  },
+  {
+   "t": 5892,
+   "why": "After he invites more questions, an asker speaks but nothing is captured; his reply starts 'Да, в каком-то смысле' about guru-disciple as a model.",
+   "by": "scout"
+  },
+  {
+   "t": 6308,
+   "why": "Short garbled lines about 'three types' and 'difference between them' may be the last asker's question (his answer covers practitioners and who can be guru) or his own aside.",
+   "by": "scout"
+  },
+  {
+   "t": 4464,
+   "why": "object of «поклоняться и пригласить домой» not audible",
+   "by": "lead",
+   "q": "Я хотела бы попросить ваше благословение. Можно ли мне поклоняться и пригласить домой?"
+  }
+ ],
+ "format": "Automatic captions in this recording drop or merge almost every asker's words into his answers, so only three questions are audible and most are recoverable only as dropped fragments."
+}

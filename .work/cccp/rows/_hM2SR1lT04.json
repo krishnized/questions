@@ -1,0 +1,217 @@
+{
+ "id": "_hM2SR1lT04",
+ "heading": "Вриндаван, Индия",
+ "date": "4 апреля 2023",
+ "rows": [
+  {
+   "sec": 469,
+   "label": "7:49",
+   "q": "Говорят о пяти измерениях: пока мы в первых трёх, мы не слышим флейту Кришны. Как вы видите практический переход с третьего измерения на четвёртое?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Духовныймир",
+    "Садхана"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 806,
+   "label": "13:26",
+   "q": "Появляется ощущение безнадёжности: добраться даже до понимания, кто такой Кришна, кажется невозможным. Как выйти из этого состояния?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Психология",
+    "Садхана"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 1326,
+   "label": "22:06",
+   "q": "Можно ли принимать служение вне ИСККОН?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "ИСККОН",
+    "Служение"
+   ],
+   "source": "paraphrase"
+  },
+  {
+   "sec": 1532,
+   "label": "25:32",
+   "q": "Если человек не осознаёт своего желания и своей ошибки, но не мог поступить по-другому, как тогда быть?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Желания",
+    "Свобода-выбора"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 1859,
+   "label": "30:59",
+   "q": "Мои взгляды немного отличаются от того, что говорят старшие, ведущие эту программу. Куда мы должны вести людей?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "ИСККОН",
+    "Проповедь",
+    "Философия"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2090,
+   "label": "34:50",
+   "q": "Бывает, что за малейшие материальные ошибки Кришна сразу наказывает. Почему так?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Карма",
+    "Кришна",
+    "Грех"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2390,
+   "label": "39:50",
+   "q": "Когда в практике идёт углубление, у меня пропадает интерес к социальным вещам, например к работе. Что с этим делать?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Работа",
+    "Садхана",
+    "Психология"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 2713,
+   "label": "45:13",
+   "q": "Какое значение имеет распространение книг и движения, особенно в Индии?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Проповедь",
+    "Прабхупада"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3135,
+   "label": "52:15",
+   "q": "Может ли проповедь Святого имени быть надуманной, придуманной умом, если она всё равно связана с распространением прасада, благовоний и чтением книг?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Проповедь",
+    "Харинама",
+    "Прасад"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3848,
+   "label": "1:04:08",
+   "q": "Мне кажется, у них внутренней чистоты больше, чем внешней, а у нас наоборот. Хочется сделать замечание: так не делается. Как правильно действовать?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Этикет",
+    "ИСККОН"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3917,
+   "label": "1:05:17",
+   "q": "Я предаюсь Кришне в расчёте, что мои ожидания осуществятся, а они не осуществляются, и я обижаюсь. Что такое предаться и как не ставить целей?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Бхакти",
+    "Желания"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 4507,
+   "label": "1:15:07",
+   "q": "Во многих лекциях в Эстонии упоминают Иисуса Христа до 30 лет. Знаете ли вы место, связанное с крестом, и можно ли его найти?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Религии",
+    "История"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 4734,
+   "label": "1:18:54",
+   "q": "Людям нравится определённый стиль. Это проявление духовной индивидуальности или просто материальный вкус?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Харинама",
+    "Бхакти"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 990,
+   "why": "Asker's remark 'Нет, это наше место жительства. Почему' is too fragmentary; seems to concern living in Vrindavan and sadhana, question unclear.",
+   "by": "scout"
+  },
+  {
+   "t": 2283,
+   "why": "Asker inaudible; his answer suggests a question on whether chanting fulfils desires (money).",
+   "by": "scout"
+  },
+  {
+   "t": 2555,
+   "why": "Asker mostly inaudible; his answer is about fear of death and confusion, question itself not recoverable.",
+   "by": "scout"
+  },
+  {
+   "t": 3319,
+   "why": "Asker's turn garbled to a fragment about 'внешнее и внутреннее' criteria; his answer concerns sahajiya, but the asker's own words are not recoverable.",
+   "by": "scout"
+  },
+  {
+   "t": 3542,
+   "why": "Asker inaudible; answer is about whether genuine spiritual emotion stays inside or shows outwardly.",
+   "by": "scout"
+  },
+  {
+   "t": 3629,
+   "why": "Asker inaudible; answer reads as about bathing in Radha-kunda, inferred from his reply only.",
+   "by": "scout"
+  },
+  {
+   "t": 4226,
+   "why": "Asker inaudible (gap after he calls on someone); answer is about devotees settling in Vrindavan, marrying or having children there.",
+   "by": "scout"
+  },
+  {
+   "t": 1431,
+   "why": "asker inaudible; only his «этот вопрос об инициации», wording unknown",
+   "by": "lead",
+   "q": "Как получить инициацию?"
+  },
+  {
+   "t": 4119,
+   "why": "what «такие возможности» refers to is not audible",
+   "by": "lead",
+   "q": "Как лучше: нам пойти послушать или пропускать такие возможности?"
+  }
+ ],
+ "format": "Many askers' turns are missing from the captions so only his answer or fragments remain, forcing paraphrase rows and drops, and the request for blessings at 4632 had no question."
+}

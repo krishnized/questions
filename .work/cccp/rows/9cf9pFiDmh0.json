@@ -1,0 +1,94 @@
+{
+ "id": "9cf9pFiDmh0",
+ "heading": "Вриндаван Парк, Казахстан",
+ "date": "27 мая 2023",
+ "rows": [
+  {
+   "sec": 4964,
+   "label": "1:22:44",
+   "q": "Каковы первые признаки выгорания и как его избежать?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Психология",
+    "Здоровье"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 5473,
+   "label": "1:31:13",
+   "q": "Есть подозрение, что всё в нашей жизни предопределено. Где тогда место свободе выбора: она включается в предопределение?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Свобода-выбора",
+    "Карма"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 5990,
+   "label": "1:39:50",
+   "q": "Главным качеством для проповеди и распространения книг мне назвали чистоту. Как же проповедовать, если у меня нет такого качества?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Проповедь",
+    "Садхана"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 6451,
+   "label": "1:47:31",
+   "q": "Ради одного Прахлады явилась целая аватара, а нам ничего. Разве это не несправедливо?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Аватары",
+    "Бхагаватам"
+   ],
+   "source": "paraphrase"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 4430,
+   "why": "First question mostly inaudible ('а нам не приносит'); his answer is about spiritual life bringing joy versus material anxiety",
+   "by": "scout"
+  },
+  {
+   "t": 4640,
+   "why": "Question inaudible (4622 'вот ли вопрос'); his answer is about a person who does not forgive a sincere apology",
+   "by": "scout"
+  },
+  {
+   "t": 4795,
+   "why": "Question inaudible; his answer ('я тоже могу пожаловаться') is about difficulty sitting for long chanting and secluded places",
+   "by": "scout"
+  },
+  {
+   "t": 5740,
+   "why": "Question inaudible; his boxing-ring analogy suggests ego or old tendencies returning after success in practice",
+   "by": "scout"
+  },
+  {
+   "t": 6185,
+   "why": "Possible question inaudible; answer on growing closeness with purification and listening to lectures without close contact",
+   "by": "scout"
+  },
+  {
+   "t": 6335,
+   "why": "Question inaudible (6345 garbled); his answer is about the Lord's feet not touching matter when He descends",
+   "by": "scout"
+  },
+  {
+   "t": 5325,
+   "why": "garbled; what the asker wants to help with is not audible",
+   "by": "lead",
+   "q": "Я правильно поняла, что наша задача двигаться? А можем ли мы как-то способствовать?"
+  }
+ ],
+ "format": "The captions carry almost only his voice, so most askers are inaudible and their questions can only be flagged as dropped, not reconstructed without borrowing from his answers."
+}

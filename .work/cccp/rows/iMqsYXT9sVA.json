@@ -1,0 +1,62 @@
+{
+ "id": "iMqsYXT9sVA",
+ "heading": "Вриндаван Парк, Казахстан",
+ "date": "15 апреля 2023",
+ "rows": [
+  {
+   "sec": 6750,
+   "label": "1:52:30",
+   "q": "Вчера вы говорили, что безумие считать, что в материальном мире может быть счастье. Но в лекциях вы часто говорите, что мы должны быть счастливыми. Как это сочетается?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Смысл",
+    "Психология"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6972,
+   "label": "1:56:12",
+   "q": "Если человек оскорбил гуру из-за причин в прошлом, в чём тогда его вина? Разве его не заставила карма?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Карма",
+    "Свобода-выбора",
+    "Гуру"
+   ],
+   "source": "paraphrase"
+  },
+  {
+   "sec": 7661,
+   "label": "2:07:41",
+   "q": "Можно положиться на Кришну, но насколько адекватно такое беспечное поведение? Это авантюра, хотя у вас всё получается.",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Вера",
+    "Служение"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 7161,
+   "why": "Short garbled interjection about jnana ('зачем разрушать гьяну'), the actual question is not audible; his answer compares karma, jnana, meditation and bhakti",
+   "by": "scout"
+  },
+  {
+   "t": 7327,
+   "why": "Asker says 'Можно пожалуйста' and then garbled words; his answer (Prabhupada in Calcutta during the bombing) is about astrology, but the question itself is unrecoverable",
+   "by": "scout"
+  },
+  {
+   "t": 7764,
+   "why": "He says 'давай последний вопрос' and the question is not captioned; his answer is about kirtan at a stone-crushing plant",
+   "by": "scout"
+  }
+ ],
+ "format": "Most of the recording is uncaptioned kirtan and in the Q&A the askers' turns are mostly missing or merged with his answers, so only one question is in the asker's own words and the rest depend on his restatements or fragments."
+}

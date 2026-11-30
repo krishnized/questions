@@ -1,0 +1,56 @@
+{
+ "id": "fZMIzZ4KtfQ",
+ "heading": "Вриндаван Парк, Казахстан, часть 1",
+ "date": "13 апреля 2024",
+ "rows": [
+  {
+   "sec": 0,
+   "label": "0:00",
+   "q": "Как сделать так, чтобы люди не бросали мусор в масштабах всей страны, например в Индии? С чего начинать?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Общество"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 318,
+   "label": "5:18",
+   "q": "Что значит вспомнить свою природу?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Душа",
+    "Садхана"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 575,
+   "label": "9:35",
+   "q": "Я читала, что ученики Иисуса Христа писали много разных текстов, мнения различались. Как сохранить миссию единой, чтобы не начинались споры?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Религии",
+    "ИСККОН"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 786,
+   "label": "13:06",
+   "q": "В главе с молитвами царицы Кунти она просит больше испытаний. Мой ум ещё не окреп и боится такого. Как правильно воспринимать такие примеры?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Бхагаватам",
+    "Страдание"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [],
+ "format": "Without speaker markers it is hard to tell audience questions from his own rhetorical asides (e.g. the Prahlada/Arjuna passage near 909 and the long cat story), and the question at 318 is merged into the end of his previous answer."
+}
