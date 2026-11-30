@@ -177,3 +177,28 @@ note: ODhTg9dPV2Q 5304: the lens image (5321) is the asker's continuation, not h
 note: iWy66pnAelU 2912: his reply on his own prema is a zugzwang joke and silence; the answer says he kept silent and gives only his general point.
 note: Attribution kept on signs: arnpWzpqv8M 6078, 7213 (the answering voice names Ачьютатма прабху in the third person, 6259, 7294); b0ahE3zQB4Y 5570 (his «Махарадж сказал» at 5902 and the next speaker's «Мадана-мохан»); nVlYobFHTZc 4391 (the first answerer hands over by name at 4680, the other replies «Ну, вы сказали»); 3-yt_ZinzeY 2859 (no turn mark between his reading, invitation and comment).
 note: moofaf8OpcI 4002: «Михаил» is the asker (introduced at 2931); a mataji then explains the etymology: the answer holds his one line.
+## batch 9
+3-wVxA89DeU 1:16:45 scout: Question 'как проходит, что оно из себя представляет' is garbled and the referent of 'оно' cannot be recognised; he only says the guru will explain once accepted
+3-wVxA89DeU 1:13:10 lead: garbled; who «он» and «его ученик» are is unclear (scout note) :: Лекции духовного учителя вдохновляют, есть много мистических знаков, он проявляется в моей жизни больше, чем через его ученика. Как быть?
+3-wVxA89DeU 1:17:08 lead: the asker quotes Госвами Махарадж and never asks; «Как это понимать?» is the scout's (scout note) :: Госвами Махарадж говорит: если гуру и ученик не построят отношения, вся практика останется теорией. Как это понимать?
+gOkmTy1_VaQ 1:21:04 scout: joke question 'Когда же прасад?', speaker unclear (audience or him) and not answered
+gOkmTy1_VaQ 1:21:25 lead: after a joke question about prasad, unclear whether the hall or he voices «Когда же любовь к Кришне?» (scout note) :: Когда же придёт любовь к Кришне?
+v38TxD3yapw 32:28 scout: Procedural exchange about the meeting being recorded for YouTube; speakers unclear and it is not a question about the subject
+A1fN7OsPQBY 1:44:47 scout: Unclear whether 'can a jiva reach God's level of love' is an audience question or his own lead-in; no speaker marks
+ZZHZN3T-aI8 1:22:50 scout: his answer to a question asked before the text begins; the question itself is not in the text
+ZZHZN3T-aI8 1:38:27 scout: 'А всегда ли у Кришны на нас есть планы?' is most likely his own rhetorical question, answered at once in the same turn
+ZZHZN3T-aI8 1:45:55 scout: the online-association objection is voiced only inside his own talk (with a parody of an online devotee); not clear it was asked here
+ZZHZN3T-aI8 1:29:37 lead: a rambling ask he says he first misread; «уравновешивают друг друга» is the scout's reading :: Наша материальная привязанность к чему-то и надежды, которые мы на это возлагаем, как будто равносильны и уравновешивают друг друга. Так ли это?
+ZZHZN3T-aI8 1:45:20 lead: a brief «это другое совершенно, да?» whose subject is read from context (scout note) :: А Шрила Прабхупада в этом отношении совсем другое дело, да?
+m3q_z7GjP2c 1:09:52 lead: a local host and another speaker answer first; no sign which voice gives the point at 4512 :: Как выходить и передавать другим книги Шрилы Прабхупады?
+UC2pIMkPKhs 1:05:21 lead: what the asker asks him to repeat is garbled; q is vague (scout note) :: Повторите, пожалуйста, кто изначально сказал то, что вы приводили про бхакти?
+xiOLwniJVfU 11:14 scout: Roman's question was asked before the text begins; only his answer is visible (954: 'Роман, отвечая на ваш вопрос, спешка, не спешка...'), too thin to restate
+xiOLwniJVfU 58:50 scout: Gaura's remarks on putting off the course and its length are a mixed dialogue with no clear question to him
+xiOLwniJVfU 1:18:03 scout: logistics of tomorrow's schedule, not a teaching question; he defers to the organizer
+xiOLwniJVfU 40:28 lead: the asker's words are badly garbled; the question was read from his opening (scout note) :: Что можно сказать об отношениях ученика и учителя: что в них ложится на учителя?
+gAt0DPfIRAY 1:09:41 scout: a request to read the translation of the verse, not a question (he calls it a 'forbidden question' and reads it)
+gAt0DPfIRAY 1:26:38 scout: a request for more stories about Mukunda Goswami, not a question; he defers to tomorrow
+note: PaEGzsTDr98: title date «2025-03–23» has an en-dash; heading() kept it in the heading and took the upload date (24 марта). Heading and date set by hand in progress.json (plan keeps a heading once the upload is known).
+note: v38TxD3yapw 2629: «про намантру» twice read as пранама-мантра.
+note: A1fN7OsPQBY 5084: kept with his restatement «куда подевались 3000 с лишним стихов» after the asker's count (source paraphrase in effect).
+note: xiOLwniJVfU (a meeting with candidates for disciples): 12 of 13 rows kept; the asker's four linked questions on Видура (4004) are all in the asker's turn.
