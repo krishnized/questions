@@ -5,3 +5,15 @@ note: XUYu9PRj92k: captions heavily garbled; he reads pre-sent questions himself
 note: MlkIohaAhBg 0: the recording opens mid-sentence on a garbled question; q cut to its audible words.
 note: kzcnT8I2r18 4942: «всё начинается со смирения» was not in his answer (he says one may begin with any); replaced. 152: «длинные тени на закате» not found, cut.
 note: kzcnT8I2r18 6744, 8uKIAAEzZkE 1531: ctx not said in the row's stretch, set null.
+## batch 2
+uE9YCF8yJLE 2:36:22 scout: technical question about explosion noise or microphone defect, not about the subject; speaker unclear (likely a translator or host)
+FAl40_g7fbM 39:18 lead: question rebuilt from fragments («лила… раса… своего желания»); Lakshmi named only in his answer :: Есть ли какая-то лила, где исполняется желание Лакшми?
+note: Batch 2: the first lecture tails. Seminars of 3-4.5 h (Кена упанишад, Гопалатапани упанишад, Сварупа Дамодара, Нрига) run a talk of 60-105 minutes and then a moderated Zoom/hall Q&A of 1.5-3 hours; tail.py starts at the first invitation. Talk portions read by cue search: no audience questions in qCc_b9Dx4fI, cGh4DOvK0UA, GHiblh2bgq0, rXHo7FMKr-U (35 min: he asks the hall), uE9YCF8yJLE.
+note: cGh4DOvK0UA, uE9YCF8yJLE: a translator works between Russian and English; askers in English reach the captions through the translator's Russian, his answers are his Russian with the English after. Kept.
+note: Answers cut to clauses found in the captions: 2441 «Кришна-Баларам мандир», «тест»; 9781 «делегировать», «в ИСККОН»; 4210 «по отзывам близких»; 7292 «ревизора»; 7264 «ангел-хранитель», «пренебрежение апарадха»; 10997 «Кришна не помнит себя» restated as he put it; 8282 «вкус к лилам»; 5385 «Бхактисиддханта был счастлив».
+note: cGh4DOvK0UA 10881: q cut to the part he answered (the gayatri half got no answer).
+note: qCc_b9Dx4fI 14367, 14950: ctx «Мать двоих детей» not in the captions, null.
+## batch 3
+lYX-SahUdaM 1:00:32 scout: Same asker adds a remark about travelling, garbled and with no clear question; his answer is about writing it into the standard and a shalagrama or picture on the road.
+note: ndwMchjRhYs 9747: «скрывать как секрет» was the scout's; he says «прятать не истерически, держать в секрете значит не афишировать». 10885: q cut to the part he answered. ctx such as «Вопрос кандидата в ученики», «Вопрос матаджи», «Расшифровывает лекции» set null: an asker relaying someone's question is in q, not a label of the asker.
+note: ndwMchjRhYs 9667: kept with no answer (he asks for the transcript passage to look it up).
