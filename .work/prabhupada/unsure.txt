@@ -153,3 +153,528 @@ Row 15 (p43): his p46 continues the same answer but p45 is Bob's reply to his rh
 Row 16 (p47): p48 ends with his rhetorical question, left out of the quote.
 Row 17 (p54): "А почему?" refers to the end of p53 (worship of what is closely connected with Krishna is better than worship of Vishnu); context added in q.
 
+
+
+# Judgement calls, «Наука самоосознания» (ssr), 2026-11-30, second lead
+
+Pages: nine chapters, each a page holding several pieces under their own headings (interviews, conversations, lectures, essays). Rows come only from the pieces where someone asks him: ch1 «Что такое сознание Кришны?» (Мисс Никсон) and «Харе Кришна: религия или наука?» (Майк Робинсон); ch2 «Святые и мошенники» (Репортер); ch4 «Кришна, Кристос, Христос» (Отец Эммануил) and «„Не убий“ или „не убивай людей“?» (Кардинал Даниэлю); ch5 «В поисках пути к освобождению» (Леннон, Йоко Оно, Харрисон) and «Медитация и внутреннее „я“» (Мистер Фейл); ch6 four interviews (Лейтенант Моузи, Интервьюер, Бэк ту Годхед, Проф. Котовский); ch7 «Цель познания» (Д-р Бенфорд) and «Тесный мирок современной науки» (Д-р Сингх, Карандхара дас); ch8 «Поиски источника любви и красоты» (М-р О’Грэди). Chapters 3 and 9 are lectures and essays: no section. The preface and the appendix were not fetched.
+Scouts: chapters 5, 6, 7 were split by piece between two scouts each and merged in text order.
+Parser: ch5 ¶2 opens «Шрила Прабхупада:» in plain type (the label is bold everywhere else): text.py now takes a plain-type label when the same name is bold elsewhere on the page. ch5 ¶431 opens with a bold sentence of his («Сначала мы должны рассмотреть вопрос:»): a label is now at most four words. An italic paragraph (the editor's introduction, a verse reference) is nobody's turn, and a turn never runs across a heading.
+
+## Lead review (chapter 2 read row by row beside the text; the others: every row a scout flagged and five samples)
+ch2 row 21: the question began at ¶88 («Я вообще не обязан давать деньги?», his «Да.»), the row sat at ¶90; moved to ¶88, answer still ¶91.
+ch2 row 22 (Rolls-Royce guru): the scout took only ¶97; his direct reply ¶93 («мы останавливаемся в своем храме») now leads, ¶97 follows.
+ch2 row 30: «Сколько людей попалось…? То есть тысячи…» repeated row 29; now «То есть тысячи людей попались на удочку лжегуру, не так ли?» (context in a few words).
+ch5 row 20 (Lennon: who decides who belongs to the succession): his ¶212 «Но Махариши совсем ничего не говорит о Кришне» does not answer it; answer line removed.
+ch5 row 24: the scout's question carried an editor's note in brackets; now «Что означают эти слова Шанкарачарьи?».
+ch5 row 26 (Lennon: why no Hare Krishna in the Bible, does chanting «Господи Иисусе» work): answer extended to his «Иисус говорил: „Любите Бога“, а Кришна… говорит: „Любите Меня“. Это одно и то же.»
+ch5 row 23: question in brackets rewritten «Кто сказал, что истинный авторитет признает Кришну Верховным Господом?».
+ch6 row 20 (¶92, is not hard work honoured): his «Обвинение несправедливо – люди ведической цивилизации совсем не ленивы…» (¶96) was left out of every row; added after ¶93. It also answers row 16 (¶70, the charge of fatalism), but lies after later rows.
+ch4 row 8 «Не плотью?» given its context: «Значит, человек может питаться не плотью?». ch8 row 12: bracketed context made a sentence: «Но возможно ли осознать себя, не сознавая Бога?».
+Kept, though stated rather than asked: ch1 ¶141 (Robinson: «мне пока не ясно, как все это увязывается…»), ch1 ¶179 («Теперь перейдем к другому вопросу: насколько я понимаю…», he answers «Да»), ch1 ¶199 and ch6 ¶58 («Вы согласны?», «надеюсь, вы согласны»), ch6 ¶188 (unfinished «Но предположим, что правительство атеистическое...»).
+Kept: ch4 ¶11 «Мукти?» (Отец Эммануил mishears «бхакти»; his answer «Нет, бхакти…» explains that bhakti includes mukti).
+Thin answers kept: ch1 ¶183 (the car and petrol illustration is his reply to «как это происходит?»), ch6 ¶333 (asked how many disciples in India, he answers about Krishna-conscious people in India), ch7 ¶153 (cut around the typo «органичиваетесь»: «В этом случае вы … травой…»).
+
+## Scout notes, chapter 1 (Sonnet)
+p65 skip: Мисс Никсон states an observation («вы сказали, что вы не Бог… ваши преданные относятся к вам как к Богу»), asks nothing; he replies «Да, это их долг». Borderline, a reader may want it.
+p125 skip: «Все это очень трудно понять» is a remark.
+p127, p161, p163, p175, p177, p211: answers to his question, agreements, thanks.
+p171 skip: «Теми писаниями, которые вы цитировали?» only echoes his «ведической литературой»; he answers «Да…» to it.
+p189 skip: «Но христианские писания гласят…» is cut off, asks nothing.
+p191 skip: «А если этим же доводом воспользоваться иначе…» cut off, asks nothing.
+p193 skip: «Предположим, что у человека нет души…» is a supposition, no question.
+p205: Ученик reads the dictionary at his request, not a question.
+Paragraphs 22-78 and 111-212: p22 and p111 are editor's introductions, no rows.
+Row 7 (p40): the source turn is cut off («Каким изменениям подвергается человек на пути...»), so q ends with «…», nothing added.
+Row 15 (p63): «он» in the source is his spiritual teacher; q says «ваш духовный учитель» for context.
+Row 16 (p69): the turn trails off («Меня это удивляет, потому что...») and is a statement of intent to ask («Еще я хочу спросить о…»); kept as a row because he answers it as a question.
+Row 17 (p71): quote is p72 only (his «Да.» and the direct reply); the Божество explanation is also in p76 after his questions to her.
+Row 20 (p116): a ends at «(2.20)» before the colon and the transliterated verse.
+Row 29 (p141): not a question mark sentence («мне пока не ясно, как все это увязывается…»), kept as an indirect question; unsure.
+Row 33: merged p149 and p151 («Вы хотите сказать, что до настоящей жизни мы были кем-то еще?» + «И в следующий раз мы придем обратно уже кем-то другим?»); a from p152, his «Да.» at p150 left out.
+Row 34 (p153): a joins p154 «Да.» and p158 (same question; p155-157 are the disciple reading the verse).
+Row 40 (p179): the asker calls it «другой вопрос» but the sentence is a statement («насколько я понимаю…»); q is his sentence with a question mark. Unsure.
+Row 42 (p183): «А как это происходит?» gets its context in q; his answer is the car/petrol illustration, the closest short passage to «how». Unsure.
+Row 47 (p199): «надеюсь, вы согласны, что…» asks for his agreement, no question mark. Unsure.
+Row 48 (p201): a null. He does not say what role the scriptures play, he turns to «Наша религия – это наука» (p202); p204 answers the next question (why religion at all).
+Row 24 (p131): the turn trails off («…живем добродетельно...»); q keeps it.
+
+## Scout notes, chapter 2 (Sonnet)
+p39 skip: editor's introduction (_), not a question.
+p47 skip: his own question to the disciples.
+p48 skip: Ученик recalls his earlier answer to John Lennon, asks nothing; row 4 (p46) takes his reply at p49, not the "Да." that confirms the disciple.
+p53 skip: his own question back.
+p54 merged into row 6 (p52): "Но плохие гуру..." is cut off; the Reporter finishes it at p54 ("Плохой гуру просто хочет денег или славы"), so q holds both; row keeps p52.
+p88 merged into row 21 (p90): "Я вообще не обязан давать деньги?" only echoes his "Нет, это делается добровольно"; its "Да." not used.
+p94, p96 skip: statement and "Ну, я не знаю", no question.
+p101 skip: answer to his own question.
+p129, p130 skip: thanks and farewell.
+Row 5 (p50) unsure: p50 is the bare "Даже если он христианский священник?"; q gives it a subject ("он может быть истинным гуру") implied by his preceding definition of a true guru.
+Row 15 (p74) unsure: q adds "что ваше Движение единственный путь познания Бога" from the previous question (p72), which "такая уверенность" refers to.
+Row 22 (p92): a is from p97, not p93. At p93 he only says where he stays; the principle (spiritual life does not depend on poverty or wealth) comes at p97 after he asks back at p95. a_p skips the reporter's p94 (statement) and p96.
+Row 23 (p103) unsure: "это" in the reporter's turn is the understanding that one is not the body (p102); q spells it out as "понимание различия между собой и телом" (his words of p102).
+Row 30 (p120): q adds the previous question for context; row 29 and row 30 are two questions on the same topic, answered separately (p119, p121).
+Row 31 (p122): "ступень совершенства, о которой вы говорили ранее" kept as the reporter said it; no earlier turn names it exactly.
+
+## Scout notes, chapter 4 (Sonnet)
+p11 unsure: "Мукти?" is a one-word query (does he mean mukti?), not an echo, since his answer corrects it; kept, q is the word itself.
+p15: q written with an en-dash (source has an em-dash, which q may not contain); start keeps the source's em-dash.
+p22 skip: statement ("наше понимание имени Бога ограниченно"), asks nothing.
+p24: two sentences of the question kept in one row; a joins p25 and p27 (same answer, his question "Вы согласны?" and the reply between cut).
+p33 skip: turn is cut off ("Но разве самый важный момент – это не..."), question not recoverable; his reply p34 is not an answer to a stated question.
+p35 skip: Гость states what Christians think, asks nothing.
+p57 skip: Гость states his opinion, asks nothing.
+p82 skip: Кардинал states a view; the question is p84 "Не плотью?" (row 8, one-word follow-up to his p83).
+p86, p90, p94, p96, p103, p105, p107, p109 skip: Кардинал objects or states, asks nothing.
+p92 skip: cut off.
+p101 skip: Ученик states the Christian view on animals' souls, asks nothing.
+p65-75 lecture, no rows.
+
+## Scout notes, chapter 5, first part (Sonnet)
+p46 skip: "Какие картины?" only asks what pictures are meant; the disciple answers.
+p59 skip: "Следуем?" echoes his word.
+p87 skip: "Да, но молоко материально." objection, no question.
+p91+p93 merged: how to tell a true teacher; row keeps p91, answer is p94 (p92 "Вам не следует обращаться к какому-то духовному учителю" does not answer).
+p101 answer is p108 (his verdict after the flowers exchange p102-p107), not p102.
+p107 skip: "Душистый цветок лучше?" only echoes his own p102.
+p117 skip: sentence cut off, no question.
+p141 skip: Harrison's remark that the Gita is in Sanskrit, no question.
+p149 skip: "Какой мне смысл читать санскрит..." rhetorical objection; he replies p150 in one line.
+p154 skip: the disciple's question is put to Harrison, not to him.
+p159 skip: "Как выбрать среди этих знатоков?" put to the disciple/room; he answers only when Yoko asks outright at p163 (row 14).
+p169 skip: "разве Он переводил «Гиту» на английский?" an objection, not a request; he answers with "Вы согласны?".
+p177 skip: "Изучить санскрит? Вы шутите!" exclamation.
+p200 skip: who translated the maroon Gita: the disciple answers, not he.
+p204 skip: Yoko asks "Что вы имеете в виду под словом «канал»?" of the disciple who used it; he only joins at p206.
+p207+p211 merged (Lennon: who decides who belongs to the lineage; p208-p210 are interjections). Answer p212 is a thin reply to Maharishi; unsure how directly it answers.
+p214 row: a null, he turns to Maharishi (p215); he answers "Кришна значит Бог" only when asked again at p238 (row 25).
+p236 skip: cut off, no question.
+p240+p242 merged (Bible vs Hare Krishna; chanting "Господи Иисусе"). Answer p243 does not address the chanting question directly; unsure.
+p244 row: answer "Да, есть перевод." is his agreement with Lennon's p245 remark; unsure it answers Yoko's question.
+p234 row: "Что они означают?" follows his own gloss at p233; answer p235 explains the verse; unsure.
+p251, p253 skip: Harrison's statements.
+
+## Scout notes, chapter 5, second part (Sonnet)
+p403 skip: answer to his own question (what is meditation)
+p405 skip: answer to his own question
+p413 skip: remark, asks nothing
+p415 skip: agreement, asks nothing
+p425 merged: p427 (what «мистик» means) folded into the question; row 12 unsure: no direct yes/no from him, quote is his reframing (p428)
+p429 skip: statement («многие говорят, что мы должны искать истину в себе»), asks nothing
+p437 row begins mid-turn: «Ничем.» answers his rhetorical question at p436; the question is «требуют ли занятия…»
+p445 skip: translator's footnote
+row 9: a stops before «но определенные условия способствуют этому» to stay near the length limit
+
+## Scout notes, chapter 6, first part (Sonnet)
+p14 skip: apology, asks nothing
+p27 skip: remark, asks nothing
+p36 skip: remark ("очень трудная задача"), asks nothing
+p42 skip: thanks
+p56 skip: agreement remark
+p61 skip: remark
+p67 skip: reply to his own rhetorical question
+p72 skip: remark
+p76 row: context added in brackets-free form ("О стихе Бхагаватам 1.5.18"), the turn follows the verse of p74-75
+p78 skip: bare "Что вы имеете в виду?", echoes his last words, nothing new
+p80, p87, p94 skip: remarks / replies to his own questions
+p100: "в чем была бы проблема?" is a real question, kept
+p143, p145, p147, p149, p151, p160, p164, p166, p168, p174, p176, p186 skip: statements by Бэк ту Годхед, no question
+p178 skip: bare "Революция?" one word, no content; his reply is "Да."
+p4 row: a null, he asks back (p5), then answers a different point (p7); no direct reply on the difference
+p9 merged: p31 and p33 (same question restated after his counter-question p32); answer quoted from p32 and p34
+p12 unsure: "Если я вас правильно понял" is a request for confirmation, kept; answer p13 "Несомненно."
+p13 unsure: "Религия исчезнет? Мы станем животными?" mostly echoes his p46-49 but adds "исчезнет"; kept
+p15 unsure: his reply p59 does not say yes or no, quoted its first sentence
+p16 unsure: his direct reply to the fatalism charge ("Обвинение несправедливо") is at p96, after later rows (p76, p85, p90, p92); quoted p71 and p73 instead
+p19 unsure: p91 only partly answers whether ordinary people can understand
+p23: q has a context prefix in my words ("О том, что счастье и страдания предопределены"), taken from the turns before
+p24 unsure: his reply is rhetorical ("зачем стараться?"), not a plain yes or no
+p35 unsure: "Но предположим, что правительство атеистическое..." is an unfinished hypothetical, read as a question
+p123-141 essay, no rows (per job)
+
+## Scout notes, chapter 6, second part (Sonnet)
+range 205-372 only; p205 is the editor's introduction (_), no question.
+p276+p278 merged (branches: how many / where is the centre); row keeps p276, answer from 279 and 281.
+p321+p323 merged (submission must be followed by revolt; "Вы согласны?" gets "Да." at 322, the inference at 323 gets 324); row keeps p321, answer from 322 and 324. The q is built from both turns.
+p353+p355 merged (benefit of spreading Indian culture for ordinary Indians; 355 adds "надо что-то делать в Индии"); row keeps p353, answer from 356 (354 "Да, мы не против этого" answers the tractors remark, left out).
+Row 8 (p333, disciples/communities in India): unsure; he answers about Krishna-conscious people in India in general, gives no count of disciples or communities.
+Row 11 (p343): "Да, в Европу" is how he printed it; quote kept whole.
+Rows 9-11 (p339, 341, 343) are small talk about his plans; kept because each asks him something.
+Row 13 start is mid-sentence («каким образом…»): the turn opens with a remark («Да, вы правы…»), the question is the sentence inside.
+Row 10 start is the question sentence inside p341 (the turn opens with a remark).
+p288 and p290 q's are built from the full turns; p288 "Значит ли это" refers to his previous answer, so the q names the university point itself.
+skip p207, 211, 213, 219, 221, 223, 225, 229, 233, 238, 245, 247, 249, 254, 258, 260, 262, 265, 272, 280, 282, 294, 296, 298, 300, 304, 309, 311, 313, 325, 327, 331, 335, 337, 345, 347, 349, 357, 359, 361, 363, 365: statements, objections, echoes or remarks that ask nothing.
+p272 "Можно мне сказать?": asks leave to speak, then a statement; skip.
+p284 Ученик "В Париже? Фонтене-о-Роз?": answers his question about the place name, not a question to him; skip.
+p292 "Немного.": reply to his own question about Bengali; p235, 281, 283, 291, 308, 344, 348 his own questions; skip.
+p294 "вы тем самым отвергаете древние принципы...": accusation, no question; skip (his reply 295 "Нет, я утверждаю их").
+p296 "каждый член одного из этих четырех классов, варн, должен родиться в нем": claim, no question; skip.
+
+## Scout notes, chapter 7, first part (Sonnet)
+Range 1-180 only (conversation with Д-р Бенфорд).
+p2 skip: his own question to Бенфорд.
+p13 skip: statement of position, asks nothing.
+p17, p19 skip: objections, ask nothing.
+p25 skip: «В семь месяцев?» only echoes his words.
+p44 skip: remark on agnosticism, asks nothing.
+p57, p71, p133 skip: turns cut off mid-sentence; p133 «Вас волнует, что...» has no complete question to write.
+p61, p63, p65, p67, p97, p105, p111, p113 skip: objections or statements.
+p119 skip: «Я не понимаю.» is not a question; he explains with the mathematics teacher example.
+p123 skip: objection («передвигает проблему»).
+p127 «То есть вы несовершенны.» skip: statement without a question mark, though he replies «Нет, я не совершенен»; unsure, left out to avoid turning a statement into a question.
+p143, p145 skip: objections («Но вы тоже на это не способны», «только потому, что так вам сказали»).
+p149 «То есть, изучая физический мир, мы изучаем творение Кришны.» skip: statement; he replies «Да, но…»; unsure.
+p151, p163, p167, p169, p171, p173, p177, p179 skip: statements or objections. p173 is a concern («нужно принимать слепо»), p179 a claim he rejects with «Нет».
+Row 1 (p15): «Как это?» is two words, so prefix «Д-р Бенфорд:» is added; q gives its context (soul science established by logic, from p14).
+Row 4 (p36): answer joins p37 and p39 (same question, Бенфорд's one-word «Эволюция» between); mid-sentence cut at «… живое существо». Unsure it is the best direct reply.
+Row 6 (p69): q keeps the grass example from the same turn; his reply starts with a rhetorical question, cut with the quote beginning at «Трава растет».
+Row 8 (p75): follow-up on his «бессмысленная трата интеллектуальной энергии» (p74); q reads «это» for that.
+Row 15 (p93): q drops the opening «Да, но».
+Row 23 (p153): his sentence has the typo «органичиваетесь» (p154), cut with «…»; the quote is thin, unsure.
+Row 28 (p165): chose «Видя семя, мы видим Кришну. Кришна сказал: «Я семя».» because it has no em-dash; his first words in p166 («Кришна говорит: «Я – семя»…») are equal in sense.
+p163 skip also because his «Нет, это может быть доказано» replies to an objection, not a question.
+
+## Scout notes, chapter 7, second part (Sonnet)
+Range 181-320, piece «Тесный мирок современной науки»; p181 is the editor's intro, p319-320 are translator's notes (no rows).
+p189, p191, p206, p209, p211, p215, p217, p229, p231, p247, p266, p292, p296, p298, p300, p313, p315 skip: statements or objections by the guests, nothing asked.
+p197, p213, p253, p278, p280, p294, p302 skip: replies to his own questions.
+p199 skip: Брахмананда states the scientific method, asks nothing.
+p273 skip: Д-р Сингх restates («Иначе говоря, мы должны получать знания…»), no question and no request.
+Row 2: «засохло» added to the question as context (the dead tree of p196); Row 6: «Ученые и последователи санкхьи» added as context for «Они» (p250).
+Row 2 unsure: answer is his reply to the tree question; first sentence only plus its conclusion, p203 «Это другое дело» left out.
+
+## Scout notes, chapter 8 (Sonnet)
+Range p175-282 (М-р О’Грэди). Paragraphs 1-174 are diary, lectures, essays (no rows).
+p176 skip: compliment, asks nothing.
+p182+p186 merged (row keeps p182): he first dodged the request with a joke (p183, p185), O’Grady asked again at p186; the real reply is p187.
+p193 skip: objection («Но это тоже имя»), asks nothing.
+p200 skip: «Хорошо, но на индивидуальном уровне...» is a trailing fragment, no question stated.
+p207 row: same theme as p186, kept separate, he answers at p208.
+p212 skip: objection, asks nothing (p213 is a one-line agreement).
+p222 row: unsure of context; «Но это возможно?» follows p221, I read it as «осознать себя без сознания Бога», added in brackets. a stitches «Нет.» (p223) with the sun example (p225), which answers p224 and the same thread.
+p224 skip: statement («Человек может прийти к осознанию Бога…»), asks nothing.
+p226 skip: statement about students; the questions quoted there are the students', not put to him.
+p238 row: father's question; p240 «Кто научил Бога?» merged into it. a is p246 (сварат), the direct reply; p241 says «Нет. Прежде всего надо знать, кто такой Бог».
+p260 row: q opens with «О каком долге речь» to give context (after p259).
+p262 skip: «Я совершенно сбит с толку» is a statement; added to row p264 as context.
+p268 skip: «Проблема в том, как найти этого духовного учителя» is a statement, not a question or request (he answers at p269).
+p275, p277 skip: statements/objections; p279 asks, answer is only «Да.».
+p281-282 skip: thanks and translator's footnote.
+Unsure: row 3 (p182), the direct answer to «как одолеть систему» is arguable; row 12 (p222).
+
+
+# Judgement calls, «Жизнь происходит из жизни» (lcfl), 2026-11-30, second lead
+
+Pages: the sixteen morning walks, one page each, plus the introduction «Наука: истина и вымысел» and «Вызов», fetched and left out (essays, no one asks him). A walk's page is one conversation under topic headings; the date is the book's «Записано …» line. Most turns are Д-р Сингх's or a disciple's statements that he comments on: a row only where the turn asks him something. Walk 5 has no row (Брахмананда's «Знают ли ученые причину рака?» is put to Д-р Сингх, who answers); it is listed in book.json without a section.
+
+## Lead review (walk 10 read row by row beside the text; every row of the other walks read beside the asker's turn and his reply)
+walk 2 row 6: bracketed context rewritten as a sentence: «Но почему ученые не признают того, что душа не умирает, а лишь меняет тела?».
+walk 4 row 2: the address «Шрила Прабхупада,» dropped from the question.
+Kept, though stated rather than asked: walk 7 ¶22 («Но ученый все же захочет получить более подробные объяснения…», a request for explanation), walk 15 ¶57 (a librarian wanted proof that the Gita is five thousand years old: a difficulty put to him, he answers it).
+
+## Scout notes, walk 1 (Sonnet)
+p3 skip: his own question about scientists' view; Д-р Сингх's p4, p6 are replies to it.
+p7 skip: his rhetorical question "Почему они верят в это?".
+p8, p10, p19, p21, p23, p42, p43 skip: statements of scientists' views, no question asked.
+p25 skip: Карандхара answers his remark.
+p36 skip: Д-р Сингх's statement "разум – понятие относительное", asks nothing.
+p39 skip: Карандхара's "Стало быть, ..." is a statement of inference, no question or request.
+p41 skip: Брахмананда's remark.
+p26, p37, p44 skip: his own rhetorical questions.
+p28 row 1: "Правильно?" asks for confirmation; answer opens with "Да."
+p30 row 2: "А атом?" is too short to carry meaning alone; q given its context in a few words (the added context "тело человека и насекомого подобны вселенной" is from p29, not Карандхара's words), prefix added for uniqueness.
+
+## Scout notes, walk 2 (Sonnet)
+p48 unsure: Д-р Сингх quotes a textbook question and notes the books are silent on the soul; no explicit request, but he puts it for an answer and Prabhupada answers it directly. Kept as a row.
+p6 kept: Карандхара's "Кто же выбирает?" is a real question to him (not rhetorical in his turn); answered in p7.
+p4, p8, p10, p12, p14, p16, p18, p20, p22, p24, p26, p28, p32, p36, p38, p40, p56, p62, p67, p69, p71 skip: statements or remarks, no question to him.
+p30, p46 skip: replies to his own questions (p29, p45).
+p9, p19, p45, p50 skip: his own questions.
+p53 follow-up to p50-p52 (dead tree); the question is self-contained, no merge.
+p61 a: skipped the stage note (Смеется) with an ellipsis.
+
+## Scout notes, walk 3 (Sonnet)
+p4, p6, p8, p10, p15, p17: skip: Д-р Сингх answers his question or states a view, asks nothing.
+p19 skip: Ученик states what the Vedas say, asks nothing.
+p21 skip: Карандхара states what geologists do, asks nothing.
+Only one question put to him in the chapter (p23); answer in p24 starts with a direct Да.
+
+## Scout notes, walk 4 (Sonnet)
+p21 skip: Д-р Сингх states how scientists make discoveries, asks nothing
+p25 skip: Карандхара states a fact, asks nothing
+p26 skip: Брахмананда states a fact, asks nothing
+p28 skip: Д-р Сингх states a belief about Mars, asks nothing
+p30 skip: Д-р Сингх remark, asks nothing
+p39 skip: his own rhetorical question to Д-р Сингх (reply p40 is not a row)
+p32 row: an explicit request (нам хотелось бы услышать о...), not a question; q keeps the request
+p38 row: short and a little ambiguous (Д-р Сингх follows up on the previous answer); a_p 39 is his direct reply, kept the first two sentences only
+
+## Scout notes, walk 5 (Sonnet)
+p4 skip: Д-р Сингх agrees, asks nothing
+p6 skip: statement, asks nothing
+p22 skip: remark, asks nothing
+p27 skip: remark, asks nothing
+p30 skip: announcement of a lecture, asks nothing
+p31 skip: Брахмананда's question is put to Д-р Сингх (he answers at p32), not to Prabhupada; Prabhupada's p33 is a comment, not a reply
+p15, p17, p23, p26 skip: his own questions (rhetorical or to Д-р Сингх); p16 is the reply to them
+Chapter has no question put to him: 0 rows, empty rows list
+
+## Scout notes, walk 6 (Sonnet)
+p4 skip: Д-р Сингх states what scientists will say, asks nothing
+p7 skip: Брахмананда states a view, asks nothing
+p9 skip: Д-р Сингх objection (enzymes), asks nothing
+p23 skip: remark about the fish, asks nothing
+p26 skip: statement about scientists, asks nothing
+p30 skip: remark that the average man does not think he is dying, asks nothing
+Rows 1-3 are all clear questions put to him; no merges, none unsure
+
+## Scout notes, walk 7 (Sonnet)
+p10 skip: "Кто-то может возразить, что ученые выдвигают предположения" is an objection, asks nothing
+p18 skip: "Нет. Но если человек откажется от еды, он умрет." is an answer/objection, asks nothing
+p22 unsure: no question mark or "объясните"; an implicit request for a fuller explanation how the living being is independent of matter, answered at p23 ("ученый захочет получить более подробные объяснения, каким образом…"); kept as a row
+p5 kept: a question seeking confirmation ("То есть, существует и …?"); direct "Да." at p6
+
+## Scout notes, walk 8 (Sonnet)
+p13 skip: statement ("Но огонь - источник тепла и света"), asks nothing
+p25 skip: statement about scientists' disagreement on living/non-living, asks nothing
+p40 skip: statement ("противоречит теории Дарвина"), asks nothing
+p42 skip: statement of Darwinists' view, asks nothing
+p7 kept: "Вы имеете в виду, что ...?" asks for confirmation; "Как будто" (answer to his own question) not quoted
+p22 q: scientists' view kept as context for the "Правильно?" question
+p9 q: "Они" = жизнь и материя (from p8), context added in q
+p15 unsure: answer is the Да. plus the closing lines on desires (skipping the prison analogy); a shorter Да. + analogy is the alternative
+
+## Scout notes, walk 9 (Sonnet)
+p4 row: infers "материя происходит из жизни" from his p3; new content, not an echo; kept.
+row 7 (p31): unsure of the answer. p32 (Ученик: "Это тело действует почти как внутренний диктатор") sits between; his p33 "Да. Это значит, что вы находитесь под строгим контролем… майи" answers p32 and p31 together. Quoted p33 as the answer.
+p34 row 8: follow-up that depends on p33; q carries its context (control of maya).
+p35: his closing question to Д-р Сингх and p36 reply are not a row; quote stops before it.
+p9 row: q adds "убивать атеистов проповедью" from his p43 as context for "новый метод".
+p10 skip: Д-р Сингх statement (scientists have no data). p17, p38, p48, p52, p54: statements.
+p18 skip: Ученик on Buddhism, no question. p42 skip: Ученик on the Vietnam war, no question. p46 skip: Ученик observation ("Выходит, ... люди ниже животных"), asks nothing. p56, p60 skip: remarks.
+p32 skip: Ученик remark. p40 skip: remark. p50 skip: reply to his rhetorical question p49.
+p49, p53, p57 skip: his own questions (rhetorical or to Д-р Сингх).
+p58 row: Д-р Сингх asks about the consequence of his hypothetical in p57; answer p59 "Да. Причина в моем невежестве." Tags guessed.
+
+## Scout notes, walk 10 (Sonnet)
+p11 unsure: his answer is the clothes analogy (p12-16); quoted the closing statement from p16, his own questions p12, p14 left out.
+p27 and p33: separate rows (second is a follow-up about forgetting; q of p33 names "забывчивость" for context).
+p76 merged p78 ("Абсолютно так же?") into the row; answer is p79, p77 is only "Да.".
+p82 unsure: close to p76 (challenge after his sun-in-room explanation), kept as its own row.
+p7: p8 is an empty turn, the answer is p10 (p9 is the Sanskrit verse).
+p40 skip: statement ("Людям нужны другие доказательства"), asks nothing.
+p42 skip: objection of opponents, asks nothing.
+p44 skip: objection, asks nothing.
+p46 skip: statement of scientists' view, asks nothing.
+p58 skip: restatement of the energy-conservation law, asks nothing.
+p13, p15, p29, p31, p50-p54: replies of Д-р Сингх to his questions, not rows.
+p12, p14, p28, p41, p45, p51: his own questions, not rows.
+
+## Scout notes, walk 11 (Sonnet)
+p3, p5, p7, p13, p16, p18, p20, p22, p25, p29, p31 skip: statements by Д-р Сингх, no question
+p27 skip: "В самом деле?" only asks for confirmation of his last words, nothing new
+p33 q: "Он" written as "Кришна" for context (referent is in p32)
+p4, p8, p10, p14, p15, p17, p19, p30, p32: his own questions, rhetorical, not rows
+
+## Scout notes, walk 12 (Sonnet)
+p4 skip: Д-р Сингх states how fog forms, asks nothing
+p6 skip: statement
+p8 skip: statement (fog as colloid)
+p10 skip: Карандхара remark, asks nothing
+p13 skip: Кришнаканти remark about doctors and the brain, asks nothing
+p15 skip: his own question "Вы помните?" to Д-р Сингх; p16 is a reply to it
+p16 skip: reply to his question
+p21 skip: Д-р Сингх tells of astronaut quarantine, asks nothing
+p23, p25, p27 skip: Кришнаканти reports on the space program, asks nothing; p24, p26, p28 are his own questions
+p29 skip: answer to his question p28
+p31, p33, p35 skip: Д-р Сингх reports scientists' plans, asks nothing
+p19 a: the direct reply opens the paragraph ("Да. ...")
+
+## Scout notes, walk 13 (Sonnet)
+p10 skip: Д-р Сингх states scientists' view on trees, no question
+p12 skip: Хридаянанда quotes Gita, statement
+p14 skip: "Но это ужасно." remark
+p21 row 3: follow-up "Почему?" given its context (p19 and p23 objection folded into q); his answer is p24, to the objection p23
+p23 skip: objection "Но сердце ведь меняется..." asks nothing, folded into row 3
+p31 row 7: unsure, "Я хочу убедиться, правильно ли я вас понял" restates but adds the patient's soul entering the new heart; kept as a request for confirmation
+p40 skip: Д-р Сингх recaps what Prabhupada said, asks nothing
+p3 skip: his own question to the disciples (answered by others)
+
+## Scout notes, walk 14 (Sonnet)
+p3, p12, p14, p25, p28, p30, p32, p36, p38, p50, p52, p66, p67, p69, p71, p73 skip: Dr. Singh / Dr. Wolf-Rottkay state a view or remark, ask nothing.
+p5, p10, p34, p54 skip: replies to his own questions.
+p43 skip: disciple's remark about the oil shortage, no question.
+p59 skip: objection ("у науки, как будто, есть доказательство"), no question.
+p23: Wolf-Rottkay, who label printed «Д-р Вольф-Ротткей»; a_p only p24 (p27 answers p25, a statement).
+p48 row: short follow-up but a real question («Значит ... очень трудно?»), answer p49 direct.
+p61 row: answer p62 denies the premise; p65 added as his fuller reply to the same question (same piece, before no later row). Slightly unsure whether p62 alone is the better quote.
+
+## Scout notes, walk 15 (Sonnet)
+p3, p5, p7, p9, p11 skip: the disciple states the theologians' or scientists' view, no question to him
+p13 skip: disciple voices a scientists' objection («Ну а если то, что нам говорят, неверно?»), asks nothing of him
+p15, p17 skip: Dr. Singh states the atheists' position or what scientists will say, no question to him
+p19 skip: statement («нужна вера»), his reply is a comment
+p30 skip: statement; his p31 is his own clarifying question
+p40 skip: remark («своего рода доблесть»), asks nothing
+p44, p46, p48, p49, p51, p53, p55 skip: statements of Dr. Singh and Dr. Wolf-Rottkay, comments follow
+p57 unsure: the disciple reports a librarian's demand for proof, no explicit question or request to him; kept as a row, q stays a statement in the asker's words
+row 1: a joins his «Да.» (p22) and p24 across the Sanskrit verse line p23
+
+## Scout notes, walk 16 (Sonnet)
+p22 skip: Д-р Сингх states the scientists' light-speed machine theory, asks nothing.
+p25 skip: Д-р Сингх states that scientists claim they can prove their theories, asks nothing.
+p27 skip: Д-р Сингх states that scientists can build a model of the universe, asks nothing.
+p40 skip: Д-р Сингх reports that Western theologians say God is love, no question or request.
+p46 skip: Д-р Сингх remarks that many find it hard to accept God, no question or request (Prabhupada answers anyway in p47).
+p3, p5, p7, p9, p24 etc.: Prabhupada's own questions to others and rhetorical questions, not rows.
+
+
+# Judgement calls, «Путешествие вглубь себя» (jsd), 2026-11-30, second lead
+
+Pages: seven sections, one page each; the site prints them unnumbered under the book's title, so the page calls them «раздел 1-7» in the site's order. Rows come from: section 1 (Д-р Оливье; Д-р Фрейзер), 2 (Ученик), 3 (two turns labelled «Вопрос» after a lecture: no asker named, rows without a name; Ученик), 4 (Журналист), 6 (Студент-индиец after a lecture; Йогешвара дас in «Цивилизация мясников»). Sections 5 and 7 are lectures and essays: no section on the page.
+The book types its dash as a spaced hyphen: md.py now writes « - » as the page's dash.
+
+## Lead review (section 4 read row by row beside the text; the others: every row a scout flagged and five samples)
+s4 row 1 moved from ¶4 to ¶2, where the journalist opens the topic (self-proclaimed gurus); his direct reply ¶3 «Я могу вас заверить, что все они говорят вздор.» now leads the answer, ¶5 follows.
+s4 row 9 moved from ¶38 to ¶36, where the journalist asks his opinion of «the sexual problem»; answer still ¶39.
+s2 row 9 (¶82): the site glues his reply into the disciple's paragraph after an inline «Шрила Прабхупада.»; check.py now accepts an answer from the words after his name in the asker's paragraph (and only those). The answer «Они чрезвычайно опасны…» restored.
+s2 row 2: the answer led with the verse and ended mid-sentence; now his reply ¶40 «Зачем вам это многообразие? …» and the verse he gives as the answer (¶42).
+s2 row 3: the scout quoted the Gita translation (¶49); now his own conclusion ¶50 «Просто предайтесь Кришне…».
+s1 row 18: the question joined Д-р Фрейзер's follow-up («Постигнуть Бога и поступать так, как требует природа…?») without its sense; now only «в чем суть сознания Кришны?», answer ¶192 and ¶194.
+s3 row 3: the disciple's turn breaks off in the source («каким образом Иисус.»); the question ends in «…» instead of a question mark the asker did not put.
+Kept, though stated rather than asked: s1 ¶49 («Мы хотели бы знать, как можно возродить в себе духовность»), s1 ¶223 («у меня снова возникает сомнение…»). s2 row 1 is a magazine's written question read out by a disciple: the asker is «Ученик», as the book prints it.
+
+## Scout notes, section 1 (Sonnet)
+p23 skip: Оливье states the problem (how to prove spirit is objective), asks nothing
+p27 skip: remark that Christianity has no reincarnation, asks nothing
+p35 skip: states the problem of how to move modern man to study, no question or request; he asks back at p36
+p37, p39, p41, p43, p45, p47 skip: replies to his questions and remarks, nothing asked
+p55, p61, p65 skip: remarks and agreement, nothing asked
+p81, p83 skip: statement of difficulty, thanks
+p33, p59, p69, p71 skip: Ученик reads a verse or purport at his request
+p49 row 1 unsure: "хотели бы знать, как можно возродить в себе духовность..." is an indirect request, not a sentence with a question mark; his reply (p50) only points to the Gita
+p53 row 3: the question depends on his p52 (agreed that the body changes and I am the soul); a few words of that context added to q
+p63 row 4: q carries the sense of Оливье's p61 (God can reveal Himself to one who sincerely wants to know Him); answer is p64, p66 only adds the verse reference
+p159 skip: "очевидно, имеете в виду..." is Фрейзер's own reading of the soul, phrased as a statement, no question
+p175 skip: "Мне кажется, чтобы подобное лечение помогло, надо иметь определенный настрой" is an objection; his "Нет." at p176 answers a statement
+p177 skip: objection (many will not do this), asks nothing
+p171+p173 merged into row 11: p173 only asks to say more about the method; a_p 172, 174 (Да + the medicine is the mantra)
+p191+p193 merged into row 18: p193 offers a reading of "суть" (God plus nature's laws) that he corrects at p194; a_p 192, 194
+p195, p217, p219 skip: remarks, nothing asked
+p201 skip: "Значит, человек в сознании Кришны может заболеть, но не страдать душевно?" only restates his p198-200 reply; his "Да, он не будет страдать" adds nothing
+p205 skip: "Если я вас правильно понял..." is a garbled restatement (text broken), not a new question
+p209 row 22: his answer is the reply by analogy (p210); his rhetorical "Разве это не обращение в свою веру?" left out; p212 (objection reply: "мы лучшие друзья страждущих") not used as it answers p211
+p223 row 26 unsure: "возникает сомнение, является ли сознание Кришны единственным..." is an indirect question
+p187 row 16 unsure: his answer is general (knowing God makes knowledge perfect), not a step-by-step "how"
+p198: his own questions inside the answer ("Как можно их избежать?", "Почему же?", "Можете вы объяснить...?") cut with …
+p204: quote ends before "по этому" (broken word)
+Lines 1-21 and 85-151 (lectures, essays): no rows, as told. p152 is the editor's introduction.
+
+## Scout notes, section 2 (Sonnet)
+p51 skip: "Но индусы скажут: ..." is an objection, asks nothing.
+p34, p55, p76: journal questions read out by Ученик, counted as questions put to him; start taken from the question sentence inside the paragraph (p34, p76) or the question words (p55).
+p35 row 1: he reframes (the religion is for all living beings) before answering about rituals; the direct answer to the rituals follows in p39-50 (row 2).
+p42-43 row 2 and p49-50 row 3: his direct reply is the verse translation plus his call; no verse-free direct statement in range.
+p82 row 9: his answer ("Они чрезвычайно опасны. Чрезвычайно опасны. Они беспринципные приспособленцы. … Подобный человек не гуру, а лакей.") sits inside p82 itself, after an inline "Шрила Прабхупада." label in the Ученик paragraph; checker rejects a_p [82], so a is null. A real answer exists in p82; the source mislabels the turn.
+p77+p81 row 8: reply split by a verse reading (p78-80), same question.
+p63 row 6: answer is a bare «Да.»
+
+## Scout notes, section 3 (Sonnet)
+p31 skip: his own «Есть ли какие-нибудь вопросы?» (invitation, not a question put to him)
+p69 skip: Ученик «Мини-юбка.» answers his own question in p68, asks nothing
+p91 skip: his own «Есть ли какие-нибудь вопросы?»
+p101 skip: Ученик «Кришна там в образе маленького ребенка?» only checks his picture example inside row 4, adds nothing new; his reply p102-104 stays in row 4
+p1-30, 42-68, 105-138: lecture/essay (_:), no rows; p32 and p38 labelled «Вопрос» so who: null
+row 3 unsure: question text ends abruptly in source («каким образом Иисус.»); he answers the premise (Krishna as son) and never speaks of Jesus, quote kept to that direct reply
+row 4: a_p [100, 103]: p103 «наша философия позволяет стать даже выше Кришны» is the direct statement; p100 gives Vasudeva example; both are one reply to one question
+
+## Scout notes, section 4 (Sonnet)
+p2 skip: a statement that trails off ("и говорят, что."), asks nothing; its situation is the context of row 1 (p4).
+p4 unsure: his reply (p5) only adds "все они негодяи", little detail; p3 is the fuller reply but comes before p4.
+p10, p12 skip: remarks that ask nothing.
+p18 skip: reply to his own question at the end of p17; p20, p22, p24 are replies to it, not questions to him.
+p17 his question "Что вы на это ответите?" not a row.
+p28 skip: restatement "вы просите людей придерживаться этих принципов" asks nothing, only seeks his yes.
+p32 skip: restatement of his teaching ("Иначе говоря, ..."), no question.
+p36 merged into row 9 (p38): "Позвольте узнать ваше мнение" about the sexual problem; p37 "Да, все" answers only "we all went through it"; the question proper is in p38.
+p45 merged into row 12 (p44): continuation of the same turn.
+p49, p55, p57, p59, p61, p63, p66, p70, p72 skip: remarks, agreement or statements; p66 (man made in God's image, so God resembles man) asks nothing.
+Row 5 (p16): a sits in p17; the quote joins two parts of one reply with an ellipsis.
+Row 12 (p44): p46 opens with a general remark; the quote is the part about the mantra seller.
+
+## Scout notes, section 6 (Sonnet)
+p219 skip: Йогешвара recalls what he said about cow meat in India; asks nothing (he answers «Да.»)
+p229 skip: Бхагаван states that PhDs drive taxis; no question
+p230 skip: Йогешвара objects (they count as brahmanas); no question
+p232 skip: Бхагаван states priests fear dismissal; no question
+p234 skip: Джьотирмайи retells the priest's visit; no question
+p236 skip: Йогешвара reminds him cow is like mother; no question (he answers «Да.»)
+p240 skip: Сатсварупа's objection that people will lack meat; no question mark, asks nothing
+p242 skip: Йогешвара's observation that cows will multiply; asks nothing
+p252 skip: Бхагаван states people discuss reincarnation; no question
+p256, p259, p261 skip: remarks and a reminder; no question
+p238 row: the only turn that asks him something in 218-268; answer at p239 is his reframing, not a method, kept as is
+Paragraphs 1-45 and 47-53: 46 is the only turn by another speaker in 1-53; 218 is the editor's introduction
+
+
+# Judgement calls, «В поисках просветления» (qe), 2026-11-30, second lead
+
+Pages: seven chapters. Rows come from chapter 1 (Ученик and Студент after lectures) and chapter 6 (a disciple's talks with him on Jung, Socrates, Origen, Thomas Aquinas and Sartre; the disciple mostly states the philosopher's view and he comments: a row only where the turn asks). Chapter 6 was split by piece between three scouts. Chapter 5 holds two conversations (М-р Хеннис, Ученик) of statements and objections only: no row. Chapters 2, 3, 4, 7 are lectures and essays.
+
+## Lead review (chapters 1 and 6 read row by row beside the text)
+No row changed. ch6 row 2 (¶61 «То есть смерть для души не всегда радостна?») has no answer line: his reply (¶62) is the infection analogy without a statement that answers it.
+Skipped by the scouts and left so: ch6 ¶495 («Прабхупада, помните Олдоса Хаксли…?», a reminder that opens a topic), the disciple's quotations of Jung's own questions (¶30, ¶33, ¶74).
+
+## Scout notes, chapter 1 (Sonnet)
+p17 skip: Ученик states that people cannot grasp the soul and reincarnation; no question or request in the turn.
+p76 skip: Студент objection with the river-and-sea analogy; asks nothing.
+p26 unsure: Прабхупада opens with «Да.» then gives another example (smell) rather than discussing the child-hands argument; quote kept to the direct «Да.» plus his next sentences.
+p23 note: source paragraph begins with a stray ". Да."; quote starts at «Да.».
+p71 note: direct reply is spread over p72-75; chose the summary sentence at p75 (the previous paragraphs only set up the qualitative/quantitative example).
+Paragraphs 43-70 and 85 on are lecture text (_:), no rows.
+
+## Scout notes, chapter 5 (Sonnet)
+p3 skip: Хеннис states that clergy or philosophers are needed; asks nothing
+p5 skip: objection (animals eat each other); asks nothing
+p7 skip: remark on his organization's tasks; asks nothing
+p9 skip: statement about the organization's task and poverty; asks nothing
+p11 skip: unfinished agreement; asks nothing
+p13 skip: objection («нельзя же обвинять нас…»), phrased as a claim, no question and no request
+p15 skip: statement of what the ILO does; asks nothing
+p17 skip: opinion that views cannot be instilled by an international body; asks nothing
+p19 skip: agreement and description of the UN's role; asks nothing
+p21 skip: statement of what the secretariat tries to do; asks nothing
+p24 skip: Ученик recalls two earlier sayings of his (tractor, villages); no question, no request
+p26 skip: remark that village life is calmer; asks nothing
+p30 skip: Ученик recalls a saying about flowers; asks nothing
+p35 skip: statement about society's leaders; asks nothing
+p37 skip: statement («вы сажаете семена их краха»); asks nothing
+Whole chapter: no turn puts a question or request to him, so rows is empty (0 rows, 0 answers). Unsure only mildly about p13 and p24; both are statements in the text.
+
+## Scout notes, chapter 6, part 1 (Sonnet)
+Range 1-155 only. Four rows from 54 disciple turns; the rest state Jung's views, and his comments are not rows.
+p30 skip: the questions inside the Jung quote (how can God have distinguishing features) are Jung's, not put to him.
+p33, p22, p74 skip: questions inside Jung quotes, not asked of him.
+p70, p72 skip: Jung's karma question and the Buddha's evasion, stated as views.
+p2, p6, p8, p12, p58 etc. skip: statements; his replies are comments.
+p61 unsure: the direct reply «Нет. Если человек не развил в себе духовное сознание … смерть ужасна» stands at p60, before the question (the source order looks transposed). Not citable (a_p must follow p); p62 only gives the infection illustration and the gunas, no direct reply. Answer null.
+p108 unsure: q adds «при перерождении» from context of p106 (echo-style clarification, but it asks a new thing: does the personality stay the same); kept.
+p125: «Но разве …» starts with «Но»; link starts at «Но разве в «Шримад-Бхагаватам» нет примеров».
+
+## Scout notes, chapter 6, part 2 (Sonnet)
+Range 156-373 only. The disciple's turns at 156, 165, 168, 172, 176, 184, 195, 211, 213, 215, 218, 220, 222, 230, 232, 234, 236, 240, 242, 249, 251, 258, 260, 262, 267, 269, 271, 273, 278, 283, 288, 293, 296, 306, 312, 314, 317, 319, 323, 325, 327, 329, 334, 336, 338, 340, 342, 344, 346, 348, 350, 352, 354, 356, 358, 360, 362, 364, 366 present a philosopher's view or comment and ask nothing: skipped.
+p207 kept: not an echo, it adds "using reason" to his last words about thinking of Krishna.
+p209 kept: q gives its context (acting for Krishna consciousness) in a few words.
+p345 skip: his own question to the disciple (and the reply at p346). p363 skip: his own "Почему?".
+p368 kept: the source ends the question with a stray "?" before the closing quote and no final mark, still a question.
+p372 skip: the disciple reads the purport aloud at his request, asks nothing.
+Unsure: row 3 (p201) answer is only "Да." because that is his whole reply; row 4 (p203) "Да." answers the disciple's own statement about bhakti, the quote carries the point that Bhagavan is reached only by bhakti.
+
+## Scout notes, chapter 6, part 3 (Sonnet)
+Range 374-512 holds one question put to him (p463). All other Ученик turns in 374-504 are statements of Sartre's views or comments.
+p461 skip: «Ну а если на вас кто-нибудь нападает, в ваших силах выбирать…» is an objection, asks nothing.
+p463 row: «Разве это не героизм?» follows the disciple's own «Предположим, что кто-то в опасности, и вы спасаете его»; q carries that context. Tags are my guess (Свобода-выбора for the hero-or-coward choice).
+p495 skip: «Прабхупада, помните Олдоса Хаксли…?» is a reminder that introduces a topic, then a description of Huxley's idea; no question about it. Unsure: someone could count it as a row.
+p500 skip: reminder of his own remark about the test tube, asks nothing.
+p502, p504 skip: remarks (Nobel prize to the Lord, to you), no question.
+p487-p499 (Нобелевская премия): p490 is a statement, no questions.

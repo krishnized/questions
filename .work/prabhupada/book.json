@@ -1,7 +1,4 @@
 {
- "book": "Совершенные вопросы, совершенные ответы (Perfect Questions, Perfect Answers), перевод Бхактиведанта Бук Траст",
- "short": "Совершенные вопросы, совершенные ответы",
- "source": "ahakimov.com, one page per chapter; the English original is https://vedabase.io/en/library/pqpa/",
  "front": [
   "title: Ответы на вопросы",
   "author: Шрила Прабхупада",
@@ -13,15 +10,99 @@
   "units: бесед",
   "pin: true"
  ],
- "chapters": [
-  {"n": 1, "title": "Кришна — всепривлекающий", "date": "27 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/krishna-vseprivlekayuschiy.html"},
-  {"n": 2, "title": "Ведическая культура: варнашрама-дхарма", "date": "28 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vedicheskaya-kulitura-varnashrama-dharma.html"},
-  {"n": 3, "title": "Истинная цель жизни", "date": "28 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/istinnaya-celi-jizni.html"},
-  {"n": 4, "title": "Три гуны природы", "date": "28 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/tri-guny-prirody.html"},
-  {"n": 5, "title": "Путь очищения", "date": "29 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/puti-ochischeniya.html"},
-  {"n": 6, "title": "Совершенный преданный", "date": "29 февраля 1972", "note": "the heading prints «29 февраля, вечер»; the year is that of chapters 5 and 7, the same day", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/sovershennyy-predannyy.html"},
-  {"n": 7, "title": "Деятельность в сознании Кришны", "date": "29 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/deyatelinosti-v-soznanii-krishny.html"},
-  {"n": 8, "title": "Совершенствование в сознании Кришны", "date": "16 июня 1972", "note": "two letters (Bob 12 June, his reply 16 June 1972); Bob's letter asks him nothing, so the chapter has no rows and no section", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/sovershenstvovanie-v-soznanii-krishny.html"},
-  {"n": 9, "title": "Выбор будущего", "date": "4 июля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vybor-buduschego.html"}
+ "books": [
+  {
+   "id": "pqpa",
+   "book": "Совершенные вопросы, совершенные ответы (Perfect Questions, Perfect Answers), перевод Бхактиведанта Бук Траст",
+   "short": "Совершенные вопросы, совершенные ответы",
+   "source": "ahakimov.com, one page per chapter; the English original is https://vedabase.io/en/library/pqpa/",
+   "unit": "глава",
+   "chapters": [
+    {"n": 1, "title": "Кришна — всепривлекающий", "date": "27 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/krishna-vseprivlekayuschiy.html"},
+    {"n": 2, "title": "Ведическая культура: варнашрама-дхарма", "date": "28 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vedicheskaya-kulitura-varnashrama-dharma.html"},
+    {"n": 3, "title": "Истинная цель жизни", "date": "28 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/istinnaya-celi-jizni.html"},
+    {"n": 4, "title": "Три гуны природы", "date": "28 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/tri-guny-prirody.html"},
+    {"n": 5, "title": "Путь очищения", "date": "29 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/puti-ochischeniya.html"},
+    {"n": 6, "title": "Совершенный преданный", "date": "29 февраля 1972", "note": "the heading prints «29 февраля, вечер»; the year is that of chapters 5 and 7, the same day", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/sovershennyy-predannyy.html"},
+    {"n": 7, "title": "Деятельность в сознании Кришны", "date": "29 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/deyatelinosti-v-soznanii-krishny.html"},
+    {"n": 8, "title": "Совершенствование в сознании Кришны", "date": "16 июня 1972", "note": "two letters (Bob 12 June, his reply 16 June 1972); Bob's letter asks him nothing, so the chapter has no rows and no section", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/sovershenstvovanie-v-soznanii-krishny.html"},
+    {"n": 9, "title": "Выбор будущего", "date": "4 июля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vybor-buduschego.html"}
+   ]
+  },
+  {
+   "id": "ssr",
+   "book": "Наука самоосознания (The Science of Self-Realization), перевод Бхактиведанта Бук Траст",
+   "short": "Наука самоосознания",
+   "source": "ahakimov.com, one page per chapter; a chapter holds several pieces (interviews, conversations, lectures, essays), each under its own heading; the preface and the appendix «Бхакти-йога для всех» were not read",
+   "unit": "глава",
+   "chapters": [
+    {"n": 1, "title": "Познание науки о душе", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/poznanie-nauki-o-dushe-glava-pervaya.html"},
+    {"n": 2, "title": "Выбор духовного учителя", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/vybor-duhovnogo-uchitelya-glava-vtoraya.html"},
+    {"n": 3, "title": "У истоков сознания Кришны", "note": "lectures and essays: no one asks him, no rows", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/u-istokov-soznaniya-krishny-glava-tretiya.html"},
+    {"n": 4, "title": "Кришна и Христос", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/krishna-i-hristos-glava-chetvjortaya.html"},
+    {"n": 5, "title": "Практика йоги в наш век", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/praktika-yogi-v-nash-vek-glava-pyataya.html"},
+    {"n": 6, "title": "Духовное решение материальных проблем", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/duhovnoe-reshenie-materialinyh-problem-glava-shestaya.html"},
+    {"n": 7, "title": "Наука и лженаука", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/nauka-i-ljenauka-glava-sedimaya.html"},
+    {"n": 8, "title": "На пути к духовному миру", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/na-puti-k-duhovnomu-miru-glava-vosimaya.html"},
+    {"n": 9, "title": "Достижение совершенства", "note": "lectures and essays: no one asks him, no rows", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/dostijenie-sovershenstva-glava-devyataya.html"}
+   ]
+  },
+  {
+   "id": "lcfl",
+   "book": "Жизнь происходит из жизни (Life Comes From Life), перевод Бхактиведанта Бук Траст",
+   "short": "Жизнь происходит из жизни",
+   "source": "ahakimov.com, one page per morning walk; the dates are the book's «Записано …» line; the introduction «Наука: истина и вымысел» and «Вызов» are essays with no one asking him, fetched and left out",
+   "unit": "прогулка",
+   "chapters": [
+    {"n": 1, "title": "Первая утренняя прогулка", "date": "18 апреля 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/pervaya-utrennyaya-progulka.html"},
+    {"n": 2, "title": "Вторая утренняя прогулка", "date": "19 апреля 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/vtoraya-utrennyaya-progulka.html"},
+    {"n": 3, "title": "Третья утренняя прогулка", "date": "28 апреля 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/tretiya-utrennyaya-progulka.html"},
+    {"n": 4, "title": "Четвёртая утренняя прогулка", "date": "29 апреля 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetvjortaya-utrennyaya-progulka.html"},
+    {"n": 5, "title": "Пятая утренняя прогулка", "date": "3 мая 1973", "note": "no one asks him: the one question (Брахмананда, ¶31, the cause of cancer) is put to Д-р Сингх, who answers it; no rows", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/pyataya-utrennyaya-progulka.html"},
+    {"n": 6, "title": "Шестая утренняя прогулка", "date": "7 мая 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/shestaya-utrennyaya-progulka.html"},
+    {"n": 7, "title": "Седьмая утренняя прогулка", "date": "8 мая 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/sedimaya-utrennyaya-progulka.html"},
+    {"n": 8, "title": "Восьмая утренняя прогулка", "date": "11 мая 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/vosimaya-utrennyaya-progulka.html"},
+    {"n": 9, "title": "Девятая утренняя прогулка", "date": "13 мая 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/devyataya-utrennyaya-progulka.html"},
+    {"n": 10, "title": "Десятая утренняя прогулка", "date": "14 мая 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/desyataya-utrennyaya-progulka.html"},
+    {"n": 11, "title": "Одиннадцатая утренняя прогулка", "date": "15 мая 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/odinnadcataya-utrennyaya-progulka.html"},
+    {"n": 12, "title": "Двенадцатая утренняя прогулка", "date": "17 мая 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/dvenadcataya-utrennyaya-progulka.html"},
+    {"n": 13, "title": "Тринадцатая утренняя прогулка", "date": "2 декабря 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/trinadcataya-utrennyaya-progulka.html"},
+    {"n": 14, "title": "Четырнадцатая утренняя прогулка", "date": "3 декабря 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetyrnadcataya-utrennyaya-progulka.html"},
+    {"n": 15, "title": "Пятнадцатая утренняя прогулка", "date": "7 декабря 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/pyatnadcataya-utrennyaya-progulka.html"},
+    {"n": 16, "title": "Шестнадцатая утренняя прогулка", "date": "10 декабря 1973", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/shestnadcataya-utrennyaya-progulka.html"}
+   ]
+  },
+  {
+   "id": "jsd",
+   "book": "Путешествие вглубь себя (The Journey of Self-Discovery), перевод Бхактиведанта Бук Траст",
+   "short": "Путешествие вглубь себя",
+   "source": "ahakimov.com, one page per section; the site prints the seven sections unnumbered, in this order, under the book's title: «раздел N» is their place in it",
+   "unit": "раздел",
+   "chapters": [
+    {"n": 1, "title": "Природа души", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/priroda-dushi/.html"},
+    {"n": 2, "title": "Сверхсознание", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/sverhsoznanie/.html"},
+    {"n": 3, "title": "Счастье служения", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/schastie-sluzheniya/.html"},
+    {"n": 4, "title": "Духовный наставник", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/duhovnyy-nastavnik/.html"},
+    {"n": 5, "title": "Йога и медитация", "note": "lectures and essays: no one asks him, no rows", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/yoga-i-meditaciya/.html"},
+    {"n": 6, "title": "Материальные проблемы и их духовные решения", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/materialinye-problemy-i-ih-duhovnye-resheniya/.html"},
+    {"n": 7, "title": "Бог и законы кармы", "note": "lectures and essays: no one asks him, no rows", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/bog-i-zakony-karmy/.html"}
+   ]
+  },
+  {
+   "id": "qe",
+   "book": "В поисках просветления (The Quest for Enlightenment), перевод Бхактиведанта Бук Траст",
+   "short": "В поисках просветления",
+   "source": "ahakimov.com, one page per chapter; the preface and the appendix were not read",
+   "unit": "глава",
+   "chapters": [
+    {"n": 1, "title": "Благословения Кришны пребывают в Его Имени", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/blagosloveniya-krishny-prebyvayut-v-ego-imeni-glava-pervaya.html"},
+    {"n": 2, "title": "От материи к духу", "note": "lectures and essays: no one asks him, no rows", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/ot-materii-k-duhu-glava-vtoraya.html"},
+    {"n": 3, "title": "Духовный учитель", "note": "lectures and essays: no one asks him, no rows", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/duhovnyy-uchiteli-glava-tretiya.html"},
+    {"n": 4, "title": "Йога и медитация в век раздоров", "note": "lectures and essays: no one asks him, no rows", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/yoga-i-meditaciya-v-vek-razdorov-glava-chetvjortaya.html"},
+    {"n": 5, "title": "Духовное решение материальных проблем", "note": "two conversations (М-р Хеннис, Ученик) of statements he comments on; no one asks him, no rows", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/duhovnoe-reshenie-materialinyh-problem-glava-pyataya.html"},
+    {"n": 6, "title": "Западная философия и наука", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/zapadnaya-filosofiya-i-nauka-glava-shestaya.html"},
+    {"n": 7, "title": "Любовь к Богу — высшая цель", "note": "lectures and essays: no one asks him, no rows", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/lyubovi-k-bogu-vysshaya-celi-glava-sedimaya.html"}
+   ]
+  }
  ]
 }
