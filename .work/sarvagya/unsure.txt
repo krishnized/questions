@@ -34,3 +34,70 @@ crN7ccOVU0U 1:53:32 scout: Remark about the verse that maya is hard to overcome 
 note: Read beside the captions: every row whose note doubts the speaker or says the question was rebuilt, every flagged row, two samples per pack. Common fault: a clause added to an answer that is not in the captions (a source, a practical detail, a conclusion); trimmed to what he says in 25 answers.
 note: Multi-teacher meetings (8eKsV1Pp7oE, oq8ar4mIpg4, 4wM889tqyXs): rows kept only on a handover by name or another teacher referring back to his words (8eKsV1Pp7oE 7769: «Сарвагья прабху сказали … под руководством»).
 note: Long lecture+Q&A recordings sent from 3 minutes before the first question sign (hand.json), not whole: crN7ccOVU0U, 9XaHv8xXXwQ, pmNVhOA6aKI, 9N7-OQpd-QQ, cZNY2dDuBQU, lbndyQlz9dg, rUIjM6S6ar0.
+## batch 2
+9XaHv8xXXwQ 1:59:10 lead: garbled question, its referent lost; the speaker may be the course curator (note rule) :: Какой демон проявляется в данном случае и какое здесь правильное настроение? Кто его проявляет и кому нужно молиться о его обретении?
+9eIiT74gdKQ 26:28 scout: Asker's question is not intelligible in the captions (1588-1642 garbled); his answer from 1655 is about shoka, moha and bhaya (guilt over the past, confusion, fear of the future).
+9eIiT74gdKQ 49:00 lead: the question is implicit in a long scenario and a key term is a stand-in for a garble (note rule) :: Если преданный служит гуру лично (вапу), но ему трудно слушать наставления (вани), и он пишет гуру о недостатках других, а потом говорит им, что гуру расстроен из-за их оскорбления, как это понимать?
+3DjGDhYCE-M 20:57 scout: Garbled turn ('об культуру отношений ... как это переводится? уважение') may be an asker raising the culture of respect (mana-da) or his own aside; a talk on respect follows to about 2240 with no audible trigger.
+3DjGDhYCE-M 28:11 scout: Garbled fragments ('Демре', 'принци го') before his reply 'покажите мне того, у кого нет проблем с гордостью' suggest an asker's remark about pride, but nothing is readable.
+3DjGDhYCE-M 44:25 scout: 'бла парикрама. Что это значит?' may be an asker's question (26 second gap before it) or his own rhetorical question; cannot tell.
+3DjGDhYCE-M 18:30 lead: garbled interjection; not clear it is a question from the hall :: Что значит доставить удовольствие? Объясните, пожалуйста.
+X3WOKCzsovU 12:42 scout: Fragment 'к вопросу отношений ... преданными ... вопросов?' with a quoted verse; a question about relations with devotees seems posed, but speaker and wording are not recoverable.
+X3WOKCzsovU 18:17 scout: A woman speaks about a verse, commentary and her japa not going well; no question can be made out from the broken captions.
+X3WOKCzsovU 1:08:27 scout: 'Расскажите пожалуйста почему это всё привело' may be a request from the hall, but the topic is unrecoverable and speaker unclear.
+X3WOKCzsovU 50:17 lead: the asker’s ask is garbled and the answer turns to japa (note rule) :: Служение Божествам занимает много времени, а у меня обязанности перед семьёй: накормить мужа и маму и бежать на работу. Как быть?
+gQ0RWByaTaQ 59:24 scout: 'Насколько надо прилагать усилия' may be his own rhetorical question inside the talk; no change of speaker is marked.
+gQ0RWByaTaQ 1:15:41 scout: Husband and wife relations are raised but the wording is lost; may be a host prompt or his continuation of the verse explanation.
+gQ0RWByaTaQ 1:20:48 scout: Possible question on despair at being unable to change one's nature, but it may be his own illustration; captions broken.
+pmNVhOA6aKI 2:41:47 scout: asker's words garbled ('а у меня 50 песни да'); seems to ask about his seminars on a canto, he points to YouTube playlists, but the question itself cannot be recovered
+pmNVhOA6aKI 2:12:45 lead: her question is missing from the captions; implied from her words (note rule) :: Против воли возникает эта оскорбительность в представлениях о духовном, и в подсознании большое искушение переложить на него материальный опыт. Как с этим быть?
+EgUuGkw8GCs 0:05 scout: Opening question was asked before the text starts; only his reply (about compassion and caring for devotees) is audible, so the question cannot be recovered.
+EgUuGkw8GCs 24:59 scout: Short inaudible exchange; his reply at 1607 (never sent anyone away, only prayed) implies a question whose wording is not in the captions.
+EgUuGkw8GCs 35:49 scout: Hand raised after 2080, asker barely audible; no question recoverable, his reply at 2184 only stresses Krishna as the main ingredient of success.
+Q0jr1w1nH8w 31:05 scout: Asker's question inaudible (garbled, a remote participant); only his answer about two aspects is audible
+Q0jr1w1nH8w 39:34 scout: No question audible; his answer starts directly (Shiva as a person, not a post like Brahma)
+Q0jr1w1nH8w 43:08 scout: Question inaudible; he lists which Bhagavatam cantos he has covered and says recordings are online
+Q0jr1w1nH8w 44:03 scout: Question inaudible; he answers how to judge a lecturer by the fruits of listening
+Q0jr1w1nH8w 49:28 scout: Question inaudible; he says he can tell a few important things but one must try, then gives a prayer to the Bhagavatam
+Q0jr1w1nH8w 52:07 scout: Chat remark about why many women are in devotional movements, unclear that it is a question; he comments
+Q0jr1w1nH8w 52:40 scout: Question or remark inaudible; he opens with 'yes, true' that Krishna worships Shiva
+Q0jr1w1nH8w 53:55 scout: Only 'how to behave with them' is audible, the group is named only in his answer (those who hold Shiva as supreme)
+Q0jr1w1nH8w 57:59 scout: Question inaudible (he says he already answered): trials come with Krishna's sanction, usually from anarthas, sins or offences
+Q0jr1w1nH8w 1:00:43 scout: Question not read out; his answer starts 'yes, one may, but not if Shiva is seen apart from Krishna'
+Q0jr1w1nH8w 1:02:31 scout: Question inaudible; he answers about baby Krishna crying until Shiva came, then how to weep for Krishna
+Q0jr1w1nH8w 1:04:27 scout: Long gap before a 'yes, and therefore' answer on praying to Shiva to accept humiliation; question inaudible or a continuation
+Q0jr1w1nH8w 1:09:22 scout: Question inaudible; answer on offence in desiring a relationship with Krishna by right
+Q0jr1w1nH8w 1:12:41 scout: Question inaudible; answer on one God and respect for other religions (Chand Kazi story)
+Q0jr1w1nH8w 1:18:36 scout: Question inaudible; he names Krishna's cleverness and unpredictability as the quality that inspires him
+Q0jr1w1nH8w 27:21 lead: a read-out question with no referent («это»): meaningless out of context :: Было ли это осознанное желание показать пример другим?
+Q0jr1w1nH8w 41:09 lead: a read-out question with no referent («какие-то части» of what) :: Почему какие-то части могут нас вдохновлять, а какие-то нет?
+lbndyQlz9dg 2:07:48 scout: Asker's question is not in the captions (host's microphone check only); his answer at 7703 is about material versus spiritual humility.
+lbndyQlz9dg 2:09:35 scout: Asker's words are missing for about 70 seconds; his answer at 7847 is about whether there is any happiness in material things, but the question itself is not audible.
+lbndyQlz9dg 2:17:44 scout: Asker's question is garbled (only repeated 'почему'); his answer from 8369 is about lust versus love (kama and prema).
+lbndyQlz9dg 2:28:39 scout: Asker's words (8919-8941) are too garbled to state the question; it seems to ask about lingering interest in the material world, and his answer cites the verse about people's many topics of discussion.
+lbndyQlz9dg 1:21:59 lead: the question is the scout’s gist of a garbled turn (note rule) :: Как развить настоящее смирение, не впав в другую сторону медали: в гордость или в мысли «я не такой, я ничего не могу»?
+lbndyQlz9dg 1:33:16 lead: captions too garbled to tell whether the words of the question are the asker’s or his :: Как обрести настоящее смирение? Правильно ли я понимаю, что механизм один: слушать, слушаться и перенимать это у садху, а другого пути по большому счёту нет?
+lbndyQlz9dg 1:59:07 lead: names restored from garbles (Притху, Индра) and the answer’s captions are near gibberish :: Притху Махарадж благодаря смирению принял наставление Брахмы и проникся симпатией к Индре. Какие ещё качества, помимо смирения, для этого нужны и можно ли применять их в миру?
+p1GmiV1yfkk 34:22 scout: question to all teachers about the main quality of a disciple; answered by a woman teacher (feminine verb forms), no handover to him
+p1GmiV1yfkk 38:49 scout: follow-up whether humility has a positive mood; answerer unclear, apparently the same woman teacher, no positive sign it is him
+DMBsvt6k4p8 38:48 scout: Question on whether the title Shrila must be written in school materials; the answer at 2410 may be the host (study committee), who then says 'we will fix it'; no handover to him and no sign he is the speaker.
+rUIjM6S6ar0 1:11:04 scout: 'Вопрос: если ...' about a respected senior reacting aggressively to a humble correction, ending 'что здесь делать'; no greeting or handover, and it reads like his own first-person narrative or hypothetical, so audience vs him cannot be told.
+note: Captions of 2021-2022 school sessions (DMBsvt6k4p8, cZNY2dDuBQU, lbndyQlz9dg, pmNVhOA6aKI, EgUuGkw8GCs, p1GmiV1yfkk) are heavily garbled; scouts write cleaner answers than the captions carry. Answers checked by keyword search; clauses not found were cut, two rows dropped for names restored from garbles.
+note: Q0jr1w1nH8w: he reads chat questions; short ones without a referent dropped.
+## batch 3
+HuI29ZqFAQU 1:47:24 scout: He invites a question and someone is given the floor ('Да, пожалуйста. >> Хорошо.'), but the asker's words are not in the captions; he then speaks of Krishna katha as a prayer without a recoverable question
+_P0O25B7ZfY 1:54:05 lead: the asking clause and the example (Картабхаджа) inferred by the scout (note rule) :: Вы упоминали сообщества (апасампрадаи), которые считали гуру Богом, вроде Картабхаджа. Что это за течения?
+VdDlXqQtU20 1:39:53 scout: an audience question was asked after he invited questions, but the captions carry none of the asker's words; only his answer about a guru who has left the world is audible
+iB6cXDn39pk 1:34:26 scout: A second asker offers a remark that a devout woman is protected by the Lord and he tells a story in reply; no question is audible
+iB6cXDn39pk 1:33:03 lead: the question is never stated; the scout wrote a best reading of the preamble (note rule) :: Вы говорили о семейной жизни: если приходит гость, жене тоже нужно дать возможность послужить. Как это понимать в свете известной нам истории?
+NOCc85QQHOU 1:01:35 scout: asker's words garbled ('не ренам да'); likely a remark about Vrindavan rather than a question; his reply is the story of Shiva not admitted to the rasa dance
+NOCc85QQHOU 1:01:13 lead: a request to repeat which chapters, with no referent in the row :: Можете сказать ещё раз, какие это главы?
+hqptmqtd88w 1:35:45 scout: Question asked in the caption gap 5718-5745 is missing; only his answer on strong desire, sadhu-sanga and fading festival inspiration is audible, no restatement.
+hqptmqtd88w 1:43:23 scout: Question not captured; only his answer on nama-aparadha, abhasa and shuddha-nama and from whom to hear is audible, no restatement of what was asked.
+IoLG0AlKmkA 1:31:29 scout: request to read the verse again, not a question on content; he reads it
+IoLG0AlKmkA 1:37:21 scout: speaker unclear (a personal remark about a fallen guru, possibly the asker, possibly him); no question audible
+pKdptxWS0qs 0:11 scout: Recording opens inside an answer about difficulties as Krishna's plan; the question is not captured.
+pKdptxWS0qs 6:02 scout: He announces 'our first question: the secret of happiness' and answers at length; cannot tell whether it came from the audience (written question) or from him.
+pKdptxWS0qs 18:30 lead: question reconstructed from garbled fragments (note rule) :: В каком настроении лучше служить преданным и как улучшить своё сердце, настроить его?
+pKdptxWS0qs 27:19 lead: question text mostly garbled; only his «я понял вопрос» is clear :: В девятом стихе говорится, что преданные общаются между собой, а в десятом о тех, кто служит Кришне. Как эти стихи связаны между собой?
+note: Lectures (tails): tail.py read beside the captions on 10 of them: rYg8QkNAozE starts 2 minutes before his invitation «Какие-то вопросы, комментарии, замечания, протесты»; VdDlXqQtU20 right (its hits at 33 min are the talk); PAZ3o_RgouU and -mF_KItOA4Y start on talk phrases («пришёл вопрос» in a story), early, text only; the six «none» (parikrama talks, a festival class) end without questions.

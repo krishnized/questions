@@ -202,3 +202,21 @@ note: PaEGzsTDr98: title date «2025-03–23» has an en-dash; heading() kept it
 note: v38TxD3yapw 2629: «про намантру» twice read as пранама-мантра.
 note: A1fN7OsPQBY 5084: kept with his restatement «куда подевались 3000 с лишним стихов» after the asker's count (source paraphrase in effect).
 note: xiOLwniJVfU (a meeting with candidates for disciples): 12 of 13 rows kept; the asker's four linked questions on Видура (4004) are all in the asker's turn.
+## batch 10
+UCMf0jU6rzA 1:02:10 scout: Unclear whether lecturer or a listener speaks; reads like his own task to the hall ('я же вам задание дал'), which he then answers himself
+1-GZadYOysY 1:26:35 lead: joint session with Нитьянанда-чаран прабху: the asker addresses whoever mentioned the disciple in the lecture; no sign which voice answers :: Расскажите немного об одной из первых учениц: что известно о её жизни сейчас?
+1-GZadYOysY 1:37:40 lead: joint session, both guests; the biography answer («нам всем было… одного призыва») is attributed by inference only, and its «опомниться не могу» is a joke :: С чего началась ваша духовная жизнь и сколько вам тогда было лет?
+1-GZadYOysY 1:39:54 lead: joint session, both guests; no sign which voice answers (5532 is kept: the voice names Нитьянанда-чаран прабху in the third person at 5664) :: Вы говорили, что вожделение, гнев и жадность рождаются из желания удовлетворять себя. Если это желание во мне остаётся, значит ли это, что я взращиваю гнев и жадность?
+1-GZadYOysY 1:43:46 lead: joint session, same asker as 5994; no sign which voice answers :: Мы встречаем преданных расстроенных, немного недовольных. Выходит, что это даже может быть нормально?
+HfMR8GR3OEk 1:12:02 scout: Asker recalls a children's song about making a person, no explicit question; his answer is about upbringing by example
+MuCfN5EMB-0 1:36:52 scout: Thanking the guru for a lecture: first answer is the co-presenter's, then handed to Madana-mohan by name, who seems to say he has the same question; the following lines cannot be attributed
+MuCfN5EMB-0 1:41:09 scout: Rough, familiar address with friends and mother; the answer seems to be the co-presenter's (he is followed by 'в продолжение того, что Медини-пати рассказал')
+MuCfN5EMB-0 1:47:46 scout: Question on 'мой Кришна' versus 'мы есть у Гуру', with a thanking addendum; who is addressed and who answers cannot be told from the captions
+BD2eaBWpjUc 1:05:04 scout: Phone-breakdown question: the answer (short sentences with 'да?', 'смотрите') looks like the co-presenter Swami's style, and there is no handover to Madana by name.
+vwJ7J1OghAs 52:04 scout: Answer about worship of Govardhana-shila and not selling deities, but the question lies before the window
+vwJ7J1OghAs 53:48 lead: only his «отвечает на ваш вопрос: получается…», which may be his own bridge; the asker's turn lies before the window (scout dropped 3124) :: Получается, истинная духовная жизнь начинается только с прихода духовного учителя?
+note: BD2eaBWpjUc 4395 kept on a sign, not by style: the Swami says «вопрос ко мне, я быстро отвечу. [Мадана-мохан] добавит» (garbled «Машпада Маханда») and the second voice opens «Есть дополнение к ответу Махараджа» (4641).
+note: MuCfN5EMB-0 6606 kept: the answering voice speaks of «[Медини]-пати прабху рассказывал…» in the third person (6741).
+note: 1-GZadYOysY 5532 kept: the answering voice says «вот [Нитьянанда]-чаран прабху, он очень много книги распространял» (5664).
+note: uUZiQDwK8VY 4841: the host names the asker (a personal name); the row carries none; ctx «Учёный» is the host's introduction.
+note: Clauses cut as not in the captions: «главная, может быть единственная квалификация» (hrVe 3160), «Прабхупада советовал общаться с преданными ИСККОН» and «винить нужно себя» (3Z0g 3477), «это лишь промежуточная фаза» (xwJO 4714), «отвадить неискренних» (Z0G1 2424, the first of his three reasons is garbled), ««р» в слове Кришна гласная» (qVH5 4050), «начинать с исполнения сказанного» (UCMf 3991), «вайшнавы жертвуют всем ради Кришны» (HfMR 4157); Prabhupada restored as the source in HfMR 4157 and Bhaktivinoda Thakur in BD2e 4395.
