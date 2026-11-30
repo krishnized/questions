@@ -109,7 +109,7 @@ def page(qs):
             body.append(f'> {quotes[ref]["text"]}\n>\n> {book} [{verse}]({quotes[ref]["url"]})\n')
         for r in q['rows']: body += [f'{r["head"]} — _{r["src"]}_: {r["text"]}'] + ([r['answer']] if r['answer'] else [])
         body.append('\n')
-    return '\n'.join(['---', 'title: Частые вопросы', 'fold: true', 'questions:', *front, '---', '', *body]).rstrip('\n') + '\n'
+    return '\n'.join(['---', 'title: Частые вопросы', 'questions:', *front, '---', '', *body]).rstrip('\n') + '\n'
 
 
 def recording(key):
