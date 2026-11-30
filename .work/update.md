@@ -1,0 +1,104 @@
+# Updating the contents
+
+For an agent asked to bring the pages up to date: new episodes, new recordings, a new lecturer. This file is the standing procedure; where each campaign stands is in its own files (see "Continuing a campaign").
+
+## What there is
+
+One page per lecturer, one `##` section per recording, one row per question, the answer in brief on the line under it (see "Row format" below). `top.md` is the FAQ across all pages.
+
+`.work/sources.json` is the registry: for each page its lecturer, YouTube channels, where its state is kept, how it is made, and other places his answers live. Print it with `python3 -I .work/update.py sources`. On 2026-11-30:
+
+| Page | Lecturer | Channel | Made by |
+|---|---|---|---|
+| `vrajendra.md` | Враджендра Кумар прабху | @vrajendraru | hand-kept; the owner's own page, his wording is final |
+| `cccp.md` | Чайтанья Чандра Чаран прабху | @ahakimovlive | `.work/cccp/bin/md.py` from `.work/cccp/` (Q&A sessions) and slug `cccpl` (lectures) |
+| `sadhu.md` | Бхактиведанта Садху Свами | @bvsadhuswami | `lec.py md sadhu` |
+| `bvg.md` | Бхакти Вигьяна Госвами | @bhaktivijnana | `lec.py md bvg` |
+| `sagara.md` | Бхакти Расаяна Сагара Свами | @sagara_swami, @sagara_maharaj | `lec.py md sagara` |
+| `madana.md` | Мадана-мохан дас | @madanamohan | `lec.py md madana` |
+| `dayavan.md` | Даяван Свами | @Dayavan_Swami | `lec.py md dayavan` |
+
+The main page's search across lecturers reads the pages themselves when the visitor types, so there is no index to rebuild; a new page joins it, and the list of lecturers, by having `author:` in its front matter.
+
+Never edit a generated page by hand: change the rows in its store (`.work/<slug>/rows/<id>.json`; for `cccp.md`, `.work/cccp/rows/`) and run its writer.
+
+## The cycle
+
+Set `S` to a working folder (the session scratchpad). Nothing in it is kept: captions and listings are fetched again when needed.
+
+1. **What is new.** `S=… python3 -I .work/update.py list` queues one listing job per channel tab; start the worker (below); then `update.py new` merges the listings into `$S/yt/lists/<slug>.tsv` and prints, per page, the recordings its store does not know.
+2. **Captions.** `update.py caps <slug> [count]` queues caption jobs (recordings of 20 minutes or more, newest first). A recording without Russian auto-captions is logged `NOCAPS`; for those, an `audio` job and Whisper (`.work/lectures/asr.py`, Apple hardware) give a transcript in the same shape.
+3. **Rows and answers.** A lead (Opus) runs the page's pipeline with Sonnet scouts, batch after batch:
+   - a lecture-pipeline page: `.work/lectures/runbook.md` (`tail.py`, then `lec.py plan / prep / check / apply / md`, `verify.py`). `lecturer.json`'s `listing` must name the merged listing, `yt/lists/<slug>.tsv`. Recordings titled as Q&A go to scouts whole, lectures only from where the questions begin.
+   - `cccp.md`: lectures as above under slug `cccpl`, then `.work/cccpl/export.py N` and `.work/cccp/bin/md.py .`; recordings titled «Ответы на вопросы» by `.work/cccp/runbook.md`. Check with `.work/cccp/bin/verify-check.py . $S`.
+   - `vrajendra.md`: see below.
+4. **FAQ.** `python3 .work/top.py` (its `AUTHORS` list names the pages it reads; add a new page there).
+5. **Check.** The page's checker must print `problems: 0`. Read a few rows of every lead beside the captions yourself. `bundle exec jekyll build -d $S/site --disable-disk-cache`, then look at the page in a browser at desktop and phone width (`.work/perf/` has headless scripts: `snap.js`, `head.js`, `probe.js`; `measure.js` times a page).
+6. **Hand over.** Leave the state in the store and a few lines under the lecturer's heading in `.work/lectures/runbook.md` (what was done, what is next, what went wrong). Commit and push only when the owner says so; he is the sole author of every commit.
+
+## Row format
+
+```
+## [Выпуск 212](https://youtu.be/uHdd1VuOEQo) 27 ноября 2026
+
+* [1:04:37](https://youtu.be/uHdd1VuOEQo?t=3877s) — _Дмитрий Читающий_: Вопрос одной-тремя фразами. [#Лекции](#Лекции) [#Гита](#Гита)
+```
+
+- The date goes after the heading link, outside it. The layout shows it beside the title and keeps the anchor `#выпуск-212`.
+- The time label is what the player uses; `?t=` must agree with it.
+- `_Name_:` is the asker, in the nominative, as the lecturer says it. Leave it out when he names nobody or the name is unclear. On `cccp.md`, where names are rarely said, the same slot holds the name when two recognizers agree, otherwise who is asking in their own words, at most four words (`_Из Владивостока_`, `_Детский психотерапевт_`, `_Записка_`); nothing inferred, empty when nothing was said.
+- The question is condensed in the asker's voice: 1 to 3 sentences, the specifics kept, no answer. On `cccp.md` the owner asked for shorter: a median near 140 characters, nothing above 250.
+- 1 to 3 tags from `.work/tags.md`. Recent Vrajendra rows also carry finer tags from earlier work; do not invent new ones.
+- The answer in brief, when there is one, is the next line: two spaces, then the text in underscores (`  _Сначала научиться служить, тогда вкус придёт сам._`). The layout shows it in italics under the question, search covers it, `top.py` carries it into the FAQ. One or two sentences, the lecturer's point as a plain statement, nothing he did not say; no line when he did not answer. The owner's own notes about an answer («См. семинар …», «Враджендра Кумар пр. в ответе рекомендует …») sit on this line too, in his wording.
+- `vrajendra.md` from episode 196 down keeps a non-breaking space after one- and two-letter words, before ли/же/бы and before a dash. The newest episodes do not; follow the episode you are editing.
+
+## Continuing a campaign
+
+A campaign over a channel runs for days and is handed from lead to lead. Its state is in files, not in anyone's memory:
+
+- `.work/<slug>/progress.json`: every recording of the listing with its status (`waiting` for captions, `tail` ready to scout, `scouting`, `written`, `empty`, `none` no question section, `nocaps`, `duplicate`). `S=… python3 -I .work/lectures/lec.py status <slug>` prints the counts. For `cccp.md` the lecture slug is `cccpl`.
+- `.work/<slug>/unsure.txt`: every dropped row and judgement call, by batch.
+- `.work/lectures/runbook.md`: one section per lecturer, written by the leads; its last «Next» or «Hand-over» line says where to go on, and the section lists the recordings to leave out and what is particular to the channel.
+- The caption queue is in the scratch folder and does not survive it: `update.py caps <slug>` queues again whatever has no captions on disk.
+
+## The YouTube worker
+
+One process, ever: `python3 -I .work/lectures/yt-worker.py $S/yt` (copy it to `$S/yt/worker.py` if you change it). It serves `$S/yt/queue/*.job` in name order, one request every 18-24 seconds, pauses on HTTP 429, and stops for good when YouTube asks to confirm it is not a bot (`$S/yt/STOP`). Then stop everything and tell the owner: no cookies, no logged-in browser, no proxies, no other front-ends. `touch $S/yt/QUIT` stops it between jobs. Job kinds: `list`, `caps` (the original Russian track only, `ru-orig`; a machine-translated `ru` is answered with 429), `audio`, `json` (a channel's own record: title, followers, picture). Nobody else calls yt-dlp.
+
+## A new episode of Vrajendra's show
+
+The page is his official list (`vrajendra.ru/youtube` redirects to it), kept by the owner. His show is numbered: «Выпуск N», newest on top. For a new episode:
+
+1. Captions through the worker into `$S/vraj/subs`.
+2. He reads each question aloud («Далее Инга спрашивает…») and then answers. Write the section by hand or with one scout per episode: the time he starts reading, the asker's name as he says it, the question condensed in the asker's voice, 1 to 3 tags from `.work/tags.md`. A name goes in only when it is clear in the captions and, where they garble it, confirmed by a second recognizer (Whisper on a 20-second clip); otherwise leave the row unnamed.
+3. Put the section on top of `vrajendra.md` in the row format, the date after the heading link.
+4. Answers: `.work/answers/batch.py` (`prep N vraj <id>`, one scout, `check`, read the flags, `apply`).
+
+Episodes 210-212 were written this way on 2026-11-28. There is no one-command generator for this page.
+
+To audit the page for questions that were skipped: `python3 -I .work/answers/missing.py $S` lists the places where he announces a question («Далее Инга спрашивает…») and no row of the episode is near or carries its words. On 2026-11-30 it found twelve, all added. It sees only announcements made in those words, and most of what it prints is his own narration: read each one.
+
+## A new lecturer
+
+1. Find his own channel (an official one, not re-uploads) and add him to `.work/sources.json`.
+2. `update.py list <slug>`, then the worker, then `update.py new <slug>`.
+3. `.work/<slug>/lecturer.json`: who he is, how he is addressed, `"listing": "yt/lists/<slug>.tsv"`, `strip` patterns that turn a title into a heading (no date, no his name), and the page's front matter (`title`, `author`, `avatar`, `youtube`, `site`). Copy one from `.work/bvg/` or `.work/sadhu/`.
+4. His profile in the front matter: `aka` (civil name, only when a public source gives it), `site`, `support` (a page of his own that says how to give; the layout shows «Поддержать»), `ask` (where to send a question). Take them from his own site, channel description or video descriptions, open each link before adding it, and note the source in `.work/sources.json`.
+5. A picture `<slug>.jpg`, 320 px square: the channel's own picture (a `json` job gives its address). A picture under a licence that asks for credit gets `photo:` and `photo_url:` in the front matter; the layout links it.
+6. Run the cycle. Before the first lecture batch read `tail.py`'s verdict beside five or six of his recordings: where the questions begin differs from channel to channel.
+
+## What it costs
+
+Measured on 2026-11-29/30 with Sonnet scouts and Opus leads: a lecture's ending 20-50K scout tokens, a whole Q&A recording about 60K, an episode of Vrajendra's show about 100K for answers alone; a lead uses about 300K Opus tokens for 40-70 recordings and then hands over. Captions arrive at about 170 an hour for all channels together. Tell the owner the projected total before a campaign over a whole channel.
+
+## Rules that were learned the hard way
+
+- An answer line states his point and nothing he did not say. What is about himself (what he knows, has seen, practises, believes) stays his, in the third person without a pronoun; never turn «не знаю» into «неизвестно», an opinion into a fact, a joke into a rule.
+- A question is the asker's words. Drop a row whose question was reconstructed from the answer, and a row where nothing shows that he is the one answering (panels, co-presenters, hosts).
+- No personal names from one recognizer alone. No em-dash in new text; the ` — ` after a time label is the row format.
+- Never improve the owner's wording. A plain data error (a duplicated row, a link that disagrees with its label) may be fixed and reported.
+- YouTube: on 2026-11-28, after about 90 caption downloads, 90 audio starts and 500 clip fetches inside an hour, it began answering with "Sign in to confirm you're not a bot". Hence one worker and its pace. The default audio track of recent videos is an automatic English dub: ask for the original (`-f 'worstaudio[language=ru]/worstaudio'`, as the `audio` job does). Captions from before about 2021 are lowercase, unpunctuated and garble names («она спрашивает» was «Анна спрашивает» about 30 times); row times in old episodes can be off by minutes, so match a row to the captions by its words first.
+- Whisper: `mlx-community/whisper-large-v3-turbo` with `mlx-whisper` in a Python 3.12 venv (`uv venv --python 3.12`, `uv pip install mlx-whisper`), Apple hardware only. It keeps the lecturer's words but loses or garbles many askers' turns.
+- A cloud session could not reach `youtube.com` at all on 2026-11-29 (the environment's proxy refused the host), so this work has only been run on the owner's machine.
+- The browser tool (Playwright MCP) hung twice for half an hour; the scripts in `.work/perf/` drive a headless browser directly.
+- Leads take batches in turn on separate files; at most 20 subagents at once in a session; every subagent gets its model named (`sonnet` scouts, `opus` leads), never lower.
