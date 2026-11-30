@@ -21,7 +21,7 @@ One page per lecturer, one `##` section per recording, one row per question, the
 | `lakshmi.md` | Лакшми Нараяна прабху | «Ведическое знание» (a followers' archive; only titles naming him) | `lec.py md lakshmi` |
 | `radha.md` | Радха Говинда дас | @radhagovindadasa108 | `lec.py md radha` |
 | `adi.md` (not yet written) | Ади Пуруша прабху | @iskcondnipro (the Dnipro temple's channel; only titles naming him; no captions, so audio and Whisper) | `lec.py md adi` |
-| `sarvagya.md` (not yet written) | Сарвагья дас | @sarvajnadasa6254 and his playlist on STUDIO ISKCON (@RadheKrishna) | `lec.py md sarvagya` |
+| `sarvagya.md` | Сарвагья дас | @sarvajnadasa6254 and his playlist on STUDIO ISKCON (@RadheKrishna) | `lec.py md sarvagya` |
 | `brijabasi.md` (not yet written) | Бриджабаси дас | his channel (UCyxGPiPBzhhuVZLvJRzDsqQ) and his playlist on STUDIO ISKCON | `lec.py md brijabasi` |
 | `prabhupada.md` | Шрила Прабхупада | books, not recordings | `.work/prabhupada/md.py`; `check.py` proves every answer is his words verbatim |
 
@@ -75,7 +75,7 @@ What the owner has decided, and where each channel stands. Update this list when
 The owner, 2026-11-30: commit and push intermediate progress as the leads produce it, not only at the end. So each time a lead reports or a page has grown: run its checker, and when it prints `problems: 0`, regenerate `top.md` if rows were judged, stage the page and its `.work/<slug>/` by name, commit, push.
 
 - **Бхакти Расаяна Сагара Свами**: the whole channel (about 2,500 lectures; three in four end with questions; about 49K scout tokens each). 112 recordings on the page.
-- **Даяван Свами**: 106 recordings on the page (the owner's 100 met), now the rest of the channel; run his tail.py with `--turns`. **Мадана-мохан дас**: at least 100, then the rest; 50 on the page, his captions are first in the queue.
+- **Даяван Свами**: 106 recordings on the page (the owner's 100 met), now the rest of the channel; run his tail.py with `--turns`. **Мадана-мохан дас**: 104 recordings on the page (the owner's 100 met at 14:25), now the rest of the channel; a third lead continues from the runbook's «Next».
 - **Ватсала дас**: at least 100 recordings, then the rest; 17 on the page (the recordings titled as Q&A), his lecture captions are in the queue.
 - **Лакшми Нараяна прабху**: a pilot. Recordings of 1999-2005 on a followers' archive channel, the hall had no microphone, so most questions are missing from the captions; 3 recordings on the page, which is not published (`lakshmi.md` is not committed) until the pilot shows it can reach about 30 sound rows; when it is, add it to `PAGES` in `.work/top.py` (its rows are already judged).
 - **Радха Говинда дас**: asked for by the owner on 2026-11-30 (Враджендра Кумар recommends him in выпуски 67 and 111); second line on the main page. 161 recordings of 20 minutes or more, captions queued, a first lead started 12:55.
