@@ -1,0 +1,19 @@
+{
+ "id": "YkXiGRRAFWc",
+ "rows": [
+  {
+   "sec": 4102,
+   "label": "1:08:22",
+   "q": "Как нам в наших условиях, строя близкие вечные отношения, дарить подарки, говорящие о чувствах, если со стороны ничего не привлечь и самим почти нечего дарить?",
+   "ctx": null,
+   "tags": [
+    "Любовь",
+    "Этикет"
+   ],
+   "a": "Подарок нужен, чтобы человек почувствовал, что до него есть дело. Старших радует следование, равных честное сотрудничество без игры, родителей послушание и совет.",
+   "a_at": 4166,
+   "source": "asker"
+  }
+ ],
+ "format": "The asker's turn begins mid-line right after his handover, so the greeting and the host's words share one line, and his answer drifts into a long digression on friendship."
+}

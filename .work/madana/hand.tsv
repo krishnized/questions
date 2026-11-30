@@ -1,5 +1,4 @@
 # id	verdict	reason   (verdict: a start second | skip | dup:<id>); applied by hand.py after every `lec.py plan madana`
-O88syYuv-ns	keep	title date «2023-15-01» crashes heading(); heading set by hand (upload: hand); set its date from subs/meta.tsv when captions come
 vcj1YwF8Grs	dup:yjzyQZk62Nw	«Вопрос 1», a clip of the 22.11.2020 session
 iyJDJSeh9-U	dup:yjzyQZk62Nw	«Вопрос 3», a clip of the 22.11.2020 session
 xux01tkf-7o	keep	«Вопрос 2» clip; its one question is kept here, not in yjzyQZk62Nw
@@ -15,3 +14,8 @@ jP3M8gVUKvQ	skip	dialogue lecture to the end; `turns` start false
 JFBaZ72cmqg	skip	initiation vows; `turns` start false
 5NJGRL747NU	3570	«Всё, какие-то вопросы или дополнения?» at 59:42 of 66; tail.py said none
 9bSU9-Bg2QE	3720	a hall question at 62:16 of 66 («хотел спросить»); tail.py said none
+TYcZhZ4mPuE	skip	`turns` start at 13 min false: his questions to the hall, then sankirtana awards; no audience question
+nPY4D6HYRkw	skip	`turns` start at 23 min false: verse call-and-response; Janmashtami talk to the end
+VY-OjXPaJ1o	skip	`turns` start at 53 min false: his questions to the hall on cooking; «На вопрос у нас уже нет» at the end
+8AIg_zmMauo	skip	day 1: «вопросы… задайте, пожалуйста, завтра» at 49:54; hall discussion of the verse, a question put off to day 2 (6Ox6EptvY8s)
+23RwxpEJXZY	4800	`turns` start at 23 min false (hall laughter, one-word replies); «Какие-то вопросы, может быть, есть, или дополнения кому-то?» at 81:00

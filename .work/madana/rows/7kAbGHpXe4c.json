@@ -1,0 +1,32 @@
+{
+ "id": "7kAbGHpXe4c",
+ "rows": [
+  {
+   "sec": 4064,
+   "label": "1:07:44",
+   "q": "Сколько вы служили Махараджу и с какого времени?",
+   "ctx": null,
+   "tags": [
+    "Лекции",
+    "Гуру"
+   ],
+   "a": null,
+   "a_at": null,
+   "source": "asker"
+  },
+  {
+   "sec": 4285,
+   "label": "1:11:25",
+   "q": "У Махараджа сейчас нет никаких сроков инициации. Прокомментируйте, пожалуйста, как к этому относиться?",
+   "ctx": null,
+   "tags": [
+    "Дикша",
+    "Садхана"
+   ],
+   "a": "Прогресс не с инициации начинается: в 90-е первые из учеников ждали её пять лет, другие дольше. Дело не в инициации, а в готовности принять прибежище наставлений учителя.",
+   "a_at": 4306,
+   "source": "asker"
+  }
+ ],
+ "format": "Almost the whole text is a monologue and the questions are few, one of them deflected into a story instead of an answer, while a disciple's long comment after the last question reads like a question but is not."
+}

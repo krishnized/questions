@@ -146,3 +146,17 @@ hHFHWAon9us 2:04:22 scout: Cut off after two words, question cannot be made out
 note: j9lqaYLbrXU: skipped by its scout (MISSING RECORDING); set back to tail.
 note: FKNyy8_oT28: a podcast interview; the host's questions kept as rows (as FwH9uXBQUpE, sadhu.md interviews).
 note: trCz 4479, K_JC 5068, 7XL7 4258: his addition after the co-presenter, which refers back to that answer: kept.
+## batch 7
+Koj5zkuhSZE 1:18:49 lead: question rebuilt from three garbled attempts (scout note) :: Мне в начале сказали, что карма причина смерти. Не смерть ли причина кармы? Разве карма причина смерти, а не естественное завершение цикла рождений и смертей?
+tbAavjyuzAY 1:27:16 lead: the asker states a problem and never asks; «Как тут быть?» is the scout's (scout note: implicit) :: Иногда гнев у преданных идёт от детских психических травм, но когда советуешь им обратиться к психологам, они обижаются. Как тут быть?
+tbAavjyuzAY 1:34:06 lead: the contradiction the asker sees is garbled («ножная эж ломает»); q filled it with «говорят иное» :: Если там, где страх и насилие, бхакти не развивается, то в обществе преданных нужна атмосфера без страха. Но с другой стороны говорят иное. Как держать середину?
+FYq7ADXV3RQ 1:23:14 lead: the asker never asks; «Как это понимать?» inferred from his reply (scout note) :: В одном писании жизнь Кришны заканчивается счастливо: Он возвращается и встречается с матерью. А «Бхагаватам» заканчивается иначе. Как это понимать?
+zkm-z5ujSWQ 1:02:42 lead: he says at 4080 he did not answer it; the second part is garbled (scout note) :: Кришна рассеивает тьму неведения светом знания: это откровение, через преданных или напрямую от Кришны? И как понять эту тьму как неведение о разлуке с Кришной, как преданный получает это знание?
+zkm-z5ujSWQ 1:08:08 lead: badly garbled; the link to «предыдущий стих» comes from his reply (scout note: the least that is certain) :: В десятом стихе говорится о преданном служении с любовью, прити. Как это связано с предыдущим стихом?
+7kAbGHpXe4c 59:27 scout: Introduced as a question from a named disciple, but its text is never read out; only Prabhupada purports follow, inside his own talk, so it cannot be told whether this is an audience question to him.
+note: vdRQ1Lp7RPs (with Даяван Свами): the scout had 6094 backwards. The voice at 6718 says «как вы сейчас, Махарадж, сказал», so his answer is 6472-6718 (false renunciation) and the 6196 answer is Даяван Свами's; a replaced. 6757, 7585, 8215 keep his addition only, each on his «как Махарадж сейчас сказал» (7174, 8110, 8545).
+note: imjig92KqDk: a one-on-one interview; the interviewer's questions kept as rows (as FKNyy8_oT28). 2544: his joke about a rush of applicants («Шучу») removed from the answer.
+note: 7kAbGHpXe4c 4285: the guru he names in the answer («Шрила Мукунда Махарадж», four times) is left out: one recognizer, and the page has no need of it.
+note: 7kAbGHpXe4c 4064: kept with a null answer (he thanked the asker and told a story).
+note: FYq7ADXV3RQ 6893 «Шрило Ранже» and 7522 «Шака упали»: kept as garbles of Шрила Ниранджана (garbled the same way three times in this recording) and Шрила Прабхупада (the flute story at 315 is his).
+note: Skipped before prep (hand.tsv): TYcZhZ4mPuE, nPY4D6HYRkw, VY-OjXPaJ1o (false `turns` starts), 8AIg_zmMauo (questions put off to day 2).
