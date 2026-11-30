@@ -1,0 +1,7 @@
+## batch 1
+8uKIAAEzZkE 16:06 scout: a follow-up starts ('Вот в продолжение') but he cuts in at once and no question is audible
+note: sosv-psiae4 = kzcnT8I2r18 (same Tiraspol session 02.12.2023 uploaded twice, 5-word shingles 53%): kzcnT8I2r18 kept (captions start 14 s earlier), sosv-psiae4 'duplicate'; kzcnT8I2r18's heading takes «Тирасполь» from the other copy's title.
+note: XUYu9PRj92k: captions heavily garbled; he reads pre-sent questions himself. Kept 424 (lesson for a preacher from the Dhruva story: the meeting's theme), 1488 (the two lilas named in his answer, «Прахлад» audible), 1634, 2406, 2718 (the question survives in his own reading at 2724), all on his reading aloud; answers cut to clauses in the captions.
+note: MlkIohaAhBg 0: the recording opens mid-sentence on a garbled question; q cut to its audible words.
+note: kzcnT8I2r18 4942: «всё начинается со смирения» was not in his answer (he says one may begin with any); replaced. 152: «длинные тени на закате» not found, cut.
+note: kzcnT8I2r18 6744, 8uKIAAEzZkE 1531: ctx not said in the row's stretch, set null.
