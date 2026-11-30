@@ -1,0 +1,19 @@
+{
+ "id": "l3HhG3OTP9o",
+ "rows": [
+  {
+   "sec": 4807,
+   "label": "1:20:07",
+   "q": "Вы перечислили эти девять качеств, но для женщины это же невозможно?",
+   "ctx": null,
+   "tags": [
+    "Пол",
+    "Брак"
+   ],
+   "a": "Кажется невозможным, потому что человек живёт представлениями прошлых, животных тел; в человеческом теле уже есть волевой фактор, чтобы прекратить греховную деятельность.",
+   "a_at": 4877,
+   "source": "paraphrase"
+  }
+ ],
+ "format": "The question exists only as his quotation of an objection from the day before, and the transcript ends mid-answer."
+}

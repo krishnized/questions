@@ -1,0 +1,20 @@
+{
+ "id": "pDLILmC2rNs",
+ "rows": [
+  {
+   "sec": 492,
+   "label": "8:12",
+   "q": "Говорится: не бросайся на работу, занимайся лишь тем, что тебе нравится или что у тебя лучше всего получается. Как это сделать?",
+   "ctx": null,
+   "tags": [
+    "Карма",
+    "Гита",
+    "Служение"
+   ],
+   "a": "Оскверняет не сама деятельность, а её результаты: плоды нужно использовать в служении.",
+   "a_at": 506,
+   "source": "asker"
+  }
+ ],
+ "format": "The room picked up few asker voices and most answers come without their question, so only three of about nine exchanges could be written as rows."
+}
