@@ -31,7 +31,7 @@
 
     h2 { margin: 3.25rem 0 .9rem; font: 400 2.1rem/1.2 var(--serif); }
     li a.q { grid-template-columns: minmax(0, 1fr) auto; padding: .85rem 0; }
-    /* Opens the rest of the list in place: a quiet control, like a sidebar item, with the arrow saying which way it goes */
+    /* To the page of all the frequent questions: a quiet link, like a sidebar item */
     .all { display: inline-block; margin-top: .9rem; color: var(--mute); font-size: .95rem; text-decoration: none; }
     .all:hover { color: var(--ink); }
     .q .name { font-size: 1.35rem; }
@@ -59,17 +59,6 @@
     .hits mark { background: #fff1a8; color: inherit; }
     .hits .more { display: block; padding: .9rem 0 0; color: var(--blue); text-decoration: none; }
     .hits .more:hover { text-decoration: underline; }
-    /* A frequent question unfolds in place: its rows are read from the questions' own page on the first click */
-    .faq:not(.full) .rest { display: none; }
-    .faq li.open > .q .name { text-decoration-line: none; color: var(--ink); }
-    .faq li.open { border-bottom-color: #c8c8c8; }
-    .faq .rows li:last-child { border-bottom: 0; }
-    .faq .rows { padding: 0 0 .6rem; }
-    .faq blockquote { margin: .2rem 0 .4rem; padding-left: 1.1rem; border-left: 2px solid var(--line); }
-    .faq blockquote p { margin: 0; font: 1.2rem/1.45 var(--serif); text-wrap: pretty; }
-    .faq blockquote p + p { margin-top: .3rem; font: .95rem/1.4 var(--sans); color: var(--mute); }
-    .faq blockquote a { display: inline; padding: 0; color: var(--blue); }
-    .faq .note { margin: 0 0 1rem; }
     .note { margin: 1.5rem 0 0; color: var(--mute); font-size: 1.05rem; }
 
     .om { position: fixed; right: 1.25rem; bottom: 1rem; font: 1.4rem/1 "Devanagari MT", Mangal, "Noto Serif Devanagari", var(--serif); color: var(--ink); opacity: .25; text-decoration-line: none; transition: opacity .2s; }
@@ -91,8 +80,6 @@
       .search svg { width: 1.3rem; height: 1.3rem; }
       .search input { font-size: 1rem; }
       .hits h3 { font-size: 1.3rem; }
-      .faq blockquote p { font-size: 1.05rem; }
-      .faq blockquote p + p { font-size: .85rem; }
       .rows li { display: block; padding: .65rem 0; }
       .rows .time { margin-bottom: .1rem; font: .9rem/1.3 var(--sans); }
       .rows .text { font-size: 1.05rem; }
@@ -161,13 +148,13 @@
     {%- if top %}
     <h2>{{ top.title }}</h2>
     {%- assign src = top.url | remove_first: '/' | remove: '.html' %}
-    <ol class="faq" data-src="{{ src }}">
-    {%- for q in top.questions %}
-      <li{% if forloop.index > 12 %} class="rest"{% endif %}><a class="q" href="{{ src }}#{{ q.id }}" data-id="{{ q.id }}"><span class="name">{{ q.q }}</span><span class="count">{{ q.n }}</span></a></li>
+    <ol>
+    {%- for q in top.questions limit: 12 %}
+      <li><a class="q" href="{{ src }}#{{ q.id }}"><span class="name">{{ q.q }}</span><span class="count">{{ q.n }}</span></a></li>
     {%- endfor %}
     </ol>
     {%- if top.questions.size > 12 %}
-    <a class="all" href="{{ src }}">Все вопросы: {{ top.questions.size }} ↓</a>
+    <a class="all" href="{{ src }}">Все вопросы: {{ top.questions.size }} →</a>
     {%- endif %}
     {%- endif %}
   </main>
@@ -250,31 +237,6 @@
       if (pending) hits.append(el('p', 'note', 'Загружаю страницы авторов…'));
       else if (!total) hits.append(el('p', 'note', 'Ничего не найдено'));
     };
-    // Frequent questions: a click unfolds one in place. Their page holds the rows; it is fetched on the first click
-    const faq = main.querySelector('.faq');
-    let page;
-    const unfold = async li => {
-      const body = li.appendChild(el('div', 'unfolded')); body.append(el('p', 'note', 'Загружаю…'));
-      try {
-        page ??= fetch(faq.dataset.src + '.html').then(r => r.ok ? r.text() : Promise.reject(r.status)).then(t => new DOMParser().parseFromString(t, 'text/html'));
-        const h = (await page).getElementById(li.firstElementChild.dataset.id), ol = el('ol', 'rows'), quotes = [];
-        for (let n = h?.nextElementSibling; n && n.tagName !== 'H2'; n = n.nextElementSibling) {
-          if (n.tagName === 'BLOCKQUOTE') quotes.push(document.importNode(n, true));
-          else if (n.tagName === 'UL' || n.tagName === 'OL') for (const x of n.children) { const r = row(x, ''); if (r) ol.append(item(r)); }
-        }
-        if (!ol.children.length) throw 0;
-        body.replaceChildren(...quotes, ol);
-      } catch { page = null; body.replaceChildren(el('p', 'note', 'Не удалось загрузить ответы.')); li.dataset.failed = 1; }
-    };
-    faq?.addEventListener('click', e => {
-      const a = e.target.closest('a.q');
-      if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
-      e.preventDefault();
-      const li = a.parentElement, body = li.querySelector('.unfolded');
-      if (li.classList.toggle('open')) { if (!body || li.dataset.failed) { body?.remove(); delete li.dataset.failed; unfold(li); } else body.hidden = false; }
-      else if (body) body.hidden = true;
-    });
-    main.querySelector('.all')?.addEventListener('click', e => { e.preventDefault(); faq.classList.add('full'); e.currentTarget.hidden = true; });
     let timer;
     input.addEventListener('input', () => { ready(); clearTimeout(timer); timer = setTimeout(show, 150); });
     input.addEventListener('focus', ready, { once: true });
