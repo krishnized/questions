@@ -82,6 +82,7 @@
     .q { grid-column: 2; }
     .text { font: 1.3rem/1.4 var(--serif); text-wrap: pretty; overflow-wrap: break-word; }
     .who { margin: .3rem 0 0; color: var(--mute); }
+    .ans { margin: .4rem 0 0; font: italic 1.1rem/1.45 var(--serif); color: #4a4a4a; text-wrap: pretty; }
     .ref { display: inline-block; margin-top: .35rem; text-decoration-line: none; }
     .ref:hover { text-decoration-line: underline; }
     .ref::after {
@@ -125,6 +126,7 @@
       .content blockquote p { font-size: 1.05rem; }
       .content blockquote p + p { font-size: .85rem; }
       .who, .tags, .ref { font-size: .85rem; }
+      .ans { font-size: .95rem; }
       .tags { margin-top: .15rem; }
       .empty { font-size: 1.05rem; }
       .top { left: 1rem; }
@@ -225,6 +227,8 @@
       }
       const name = nodes[0]?.tagName === 'EM' ? nodes.shift().textContent.trim() : null;
       if (name && nodes[0]?.nodeType === 3) nodes[0].data = nodes[0].data.replace(/^\s*:\s*/, '');
+      // An italic line of its own under the question is the answer in brief
+      const ans = nodes.at(-1)?.tagName === 'EM' && nodes.at(-2)?.nodeType === 3 && /\n\s*$/.test(nodes.at(-2).data) ? nodes.pop() : null;
       const tags = nodes.filter(isTag);
       let ref = null;
       for (const n of nodes) {
@@ -239,6 +243,7 @@
       text.append(...nodes.filter(n => !isTag(n)));
       q.append(text);
       if (name) q.append(el('p', 'who', `— ${name}`));
+      if (ans) q.appendChild(el('p', 'ans')).append(...ans.childNodes);
       if (ref) {
         const a = el('a', 'ref', `Ответ — в выпуске ${ref}`);
         a.href = '#выпуск-' + ref;
