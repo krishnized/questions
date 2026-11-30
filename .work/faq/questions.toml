@@ -1,0 +1,656 @@
+# The frequently asked questions on top.md, most asked first (the generator orders them by rows; this order is for reading).
+#
+# id     anchor on the page; keep it once published, links point to it
+# q      the question as a visitor would ask it
+# means  what a row must ask to belong: the test a reader applies, and the definition the patterns approximate
+# any    a row not in judged.tsv joins when its question text (lower case, е for ё) matches one of these patterns...
+# all    ...and every one of these...
+# not    ...and none of these. Only patterns that proved precise on judged rows are kept here; a question may have none.
+# wide   a broader net: `python3 .work/top.py new` lists unjudged rows it or the rule catches, for a reader to judge
+# quotes references into .work/quotes.json whose verse answers this very question
+
+
+[[q]]
+id = "will"
+q = "Как понять волю Кришны и предаться Ему?"
+means = "Asks how to trust Krishna and accept His will: how to see His will or plan in events, how to know what He wants in a decision, what surrender to Him means in practice, or how to tell His will from one’s own desires."
+wide = ['вол\w+ (кришн|бог|господ)', 'предани\w*|предаться']
+
+[[q]]
+id = "offenses"
+q = "Что считается оскорблением и как его избежать или исправить?"
+means = "Asks about offenses (aparadha) to Vaishnavas or the holy name: what counts as one, how to avoid them, their consequences, how to atone or be forgiven after offending."
+wide = ['критик\w+ (преданн|вайшнав)', 'обидел\w* (преданн|вайшнав)']
+quotes = ["«Чайтанья-чаритамрита», Мадхья-лила 19.156"]
+
+[[q]]
+id = "preaching"
+q = "Как правильно проповедовать?"
+means = "Asks how to start preaching or sharing Krishna consciousness with strangers, how to overcome fear or lack of qualification for it, or how to preach effectively (not to family: preach-family)."
+wide = ['проповед\w*']
+
+[[q]]
+id = "freewill"
+q = "Есть ли свобода воли, если всё предопределено?"
+means = "Asks whether a person has free will or everything is predestined (by karma, fate, God), whether fate can be changed, or how free will fits with God controlling everything."
+any = ['предначертан\w+']
+not = ['свобод\w+ выбора .{0,20}(партнер|супруг)']
+wide = ['судьб\w+', 'свобод\w+ (действ|воля)', 'независим\w+ (от бога|от кришны)']
+
+[[q]]
+id = "fear"
+q = "Как избавиться от страха?"
+means = "Asks how to overcome fear or anxiety (of death, of the future, of people, panic), or where fear comes from."
+wide = ['страх\w*|тревог\w*|бою\w*']
+
+[[q]]
+id = "taste"
+q = "Как обрести вкус к практике и что делать, если он пропал?"
+means = "Asks how to get taste (ruchi) for chanting, hearing, reading or practice, or what to do when the taste or inspiration is gone and practice is dry."
+wide = ['вкус\w*', 'вдохновени\w*', 'энтузиазм\w*']
+
+[[q]]
+id = "rounds"
+q = "Сколько кругов повторять и что делать, если не успеваю?"
+means = "Asks how many rounds of japa to chant (16 or fewer, a beginner’s number), what to do when one cannot finish them, whether to make up missed rounds, or how fast to chant."
+wide = ['круг\w*']
+
+[[q]]
+id = "japa"
+q = "Как повторять мантру внимательно?"
+means = "Asks how to chant japa (the Hare Krishna mantra on beads) with attention: the mind wanders, chanting is mechanical, how to concentrate and hear the holy name, how to improve the quality of japa."
+wide = ['джап\w*']
+
+[[q]]
+id = "death"
+q = "Что происходит с душой после смерти?"
+means = "Asks what happens to the soul at or after death: where it goes, what it feels, how long until the next body, how the next birth is decided. Not: suicide, abortion, helping the dead, preparing for death."
+any = ['(что|куда|где|как) .{0,40}(душ\w*|человек\w*) .{0,40}(после смерти|после ухода|после оставления тела|в момент смерти)']
+not = ['самоубий|суицид|аборт|животн']
+wide = ['после смерти|момент смерти|смерть\b|умира']
+quotes = ["«Бхагавад-гита как она есть» 8.6", "«Бхагавад-гита как она есть» 2.22"]
+
+[[q]]
+id = "ekadashi"
+q = "Как соблюдать экадаши и другие посты?"
+means = "Asks how to observe Ekadashi (fasting, what to eat, when to break the fast) or other Vaishnava fasts, why fast, what to do if one broke the fast."
+any = ['(держать|соблюдать|соблюдени\w*|нарушил\w*|нарушить) пост\w*']
+wide = ['пост(ы|ов|а|ах)?\b']
+
+[[q]]
+id = "feel-krishna"
+q = "Как увидеть, почувствовать Кришну и общаться с Ним?"
+means = "Asks how to feel, perceive or see Krishna (God, Paramatma) personally, sense His presence or guidance, or have a relationship with Him that feels real."
+wide = ['сверхдуш\w*|параматм\w*']
+
+[[q]]
+id = "patience"
+q = "Что такое терпение и всё ли нужно терпеть?"
+means = "Asks how to develop patience or tolerance, or what real patience means."
+wide = ['терп\w*']
+
+[[q]]
+id = "children"
+q = "Как воспитывать детей в сознании Кришны?"
+means = "Asks how to raise children in Krishna consciousness: how to involve them in practice, what to do when a child refuses, schooling, how strict to be."
+wide = ['дет\w*|ребен\w*|ребенк\w*']
+
+[[q]]
+id = "work"
+q = "Как совмещать работу и духовную жизнь?"
+means = "Asks how to combine a job, career or business with spiritual practice, whether to change or leave a job for service, how to work in Krishna consciousness."
+wide = ['работ\w*|карьер\w*|бизнес\w*']
+
+[[q]]
+id = "pride"
+q = "Как избавиться от гордыни и ложного эго?"
+means = "Asks how to get rid of pride, arrogance, vanity or false ego in oneself, or how to tell healthy self-respect from pride."
+any = ['(гордын\w*|гордост\w*|ложн\w+ эго|тщеслав\w*|высокомер\w*) .{0,40}(избав\w*|побед\w*|преодол\w*|что делать|как быть|отличить|распознать)']
+wide = ['гордын\w*|гордост\w*|ложн\w+ эго|тщеслав\w*']
+
+[[q]]
+id = "hell"
+q = "Что такое ад: за что туда попадают и как там страдают?"
+means = "Asks whether hell (naraka) exists, who goes there and for what, what Yamaraja and hellish punishments are, whether hell is eternal."
+wide = ['наказан\w+ (за грех|после смерти)']
+
+[[q]]
+id = "material-prayer"
+q = "Можно ли просить у Кришны о чём-то для себя?"
+means = "Asks whether one may ask Krishna for something for oneself: money, health, a job, a spouse, help in problems, even a holy death; whether such prayers are wrong, and why He fulfils some and not others."
+wide = ['просить|прошу|просьб\w*']
+
+[[q]]
+id = "diksha"
+q = "Нужно ли получать посвящение и когда я готов?"
+means = "Asks whether initiation (diksha) is necessary, what it gives, when and how one is ready for it, what vows it requires, first vs. second initiation; or whether one can progress without it."
+wide = ['посвящени\w*|инициаци\w*|дикш\w*|инициир\w*']
+quotes = ["«Шримад-Бхагаватам» 11.3.21"]
+
+[[q]]
+id = "guru"
+q = "Нужен ли духовный учитель и как его выбрать?"
+means = "Asks how to find, choose or recognize one’s spiritual master, the signs of a genuine guru, or whether and when one must accept a guru."
+wide = ['гуру|духовн\w+ учител\w*']
+quotes = ["«Бхагавад-гита как она есть» 4.34", "«Шримад-Бхагаватам» 11.3.21"]
+
+[[q]]
+id = "reading"
+q = "Что читать и как изучать книги Прабхупады?"
+means = "Asks which scriptures or books to read, in what order, where a beginner should start, or how to study them (how much daily, how to remember)."
+any = ['(читать|изучать|чтени\w*) .{0,30}(в каком порядке|по порядку|сначала|с чего начать|начинающ\w*)']
+all = ['книг|читать|чтени|изуча|шастр|бхагаватам|гит|литератур']
+not = ['какой стих|что значит|что означает|что имеется в виду|в каком (стихе|месте)']
+wide = ['книг\w*', 'читать|чтени\w*']
+
+[[q]]
+id = "attachment"
+q = "Как избавиться от привязанностей?"
+means = "Asks how to become free of material attachments (to people, things, results), or how to love family without attachment."
+wide = ['привязан\w*']
+
+[[q]]
+id = "women"
+q = "Каково место женщины в сознании Кришны?"
+means = "Asks about a woman’s role or position in Krishna consciousness and Vedic culture: obedience to the husband, whether a woman can be a guru, take initiation or sannyasa, lead, work. Not: practice during menstruation."
+wide = ['женщин\w*']
+
+[[q]]
+id = "other-teachers"
+q = "Как относиться к другим учителям и духовным школам?"
+means = "Asks about a named teacher, guru or school outside ISKCON (Osho, Sai Baba, Sadhguru, Ramakrishna, Gaudiya Math, Narayana Maharaja, Torsunov...) or whether one may hear them."
+any = ['блаватск\w*', 'зеланд\w*']
+wide = ['сампрадай\w*|сампрадая']
+
+[[q]]
+id = "anger"
+q = "Как справиться с гневом?"
+means = "Asks how to overcome anger, irritation or aggression in oneself, or whether anger can ever be used rightly."
+any = ['гнев\w* .{0,30}(в служени|для кришн|оправдан|праведн)']
+wide = ['гнев\w*|злост\w*|раздраж\w*']
+
+[[q]]
+id = "dreams"
+q = "Что означают сны?"
+means = "Asks about dreams: what dreams mean, whether to trust them, why one dreams of Krishna, the guru, the dead or sins, whether a dream can be a message."
+wide = ['видени\w+']
+
+[[q]]
+id = "humility"
+q = "Что такое настоящее смирение и как его развить?"
+means = "Asks what humility is and how to develop it, how to tell real humility from false, or how to be humble yet firm."
+any = ['(смирени\w*|смиренн\w*) .{0,40}(развить|развива\w*|обрести|отличить|настоящ\w*|истинн\w*|ложн\w*|как быть|что значит|означает)']
+wide = ['смирени\w*|смиренн\w*']
+
+[[q]]
+id = "golden-age"
+q = "Когда наступит золотой век и чем кончится Кали-юга?"
+means = "Asks about the future of Kali-yuga: the golden age of 10,000 years within it, when and how Kali-yuga ends, Kalki’s coming, the end of the world. Not: why those Kalki kills are liberated."
+wide = ['кали-?юг\w*']
+
+[[q]]
+id = "depression"
+q = "Что делать с унынием, апатией и выгоранием?"
+means = "Asks how to deal with despondency, depression, apathy, hopelessness or burnout (in life or in practice)."
+wide = ['тоск\w*|грусть|печаль', 'нет сил']
+
+[[q]]
+id = "varnashrama"
+q = "Как применить варнашраму сегодня?"
+means = "Asks how varnashrama-dharma can be applied in modern society, whether varna is by birth or quality, or how to live by it in the city."
+wide = ['варн\w*']
+
+[[q]]
+id = "serve-guru"
+q = "Как строить отношения с духовным учителем и радовать его?"
+means = "Asks how to serve, please or keep a relationship with one’s spiritual master (especially from far away or without personal contact), what he expects of a disciple."
+wide = ['гуру|духовн\w+ учител\w*']
+
+[[q]]
+id = "determination"
+q = "Как развить решимость в духовной практике?"
+means = "Asks how to develop determination, steadiness or willpower to follow the practice, how not to give up or fall back."
+wide = ['решител\w*|воля\b']
+
+[[q]]
+id = "purpose"
+q = "Как понять своё предназначение и варну?"
+means = "Asks how to find one’s calling, vocation, nature or varna (and dharma based on it), or how to know what one is meant to do in life."
+wide = ['варн\w*|дхарм\w*']
+
+[[q]]
+id = "envy"
+q = "Как избавиться от зависти и как быть, когда завидуют тебе?"
+means = "Asks how to get rid of envy or jealousy (of devotees, of others’ success), or how to deal with being envied."
+any = ['(избав\w*|побед\w*|преодол\w*|бороть\w*|справ\w*|искорен\w*|очист\w*|не завидовать|перестать завидовать|что делать с|освобод\w*) .{0,30}(завист\w*|ревност\w*)']
+not = ['завист\w* к (кришн|бог)']
+wide = ['завист\w*|завид\w*|ревност\w*']
+
+[[q]]
+id = "pure-service"
+q = "Как понять, чисто ли моё служение, и очистить мотивы?"
+means = "Asks how to know whether one’s service is pure devotion or mixed with selfish motives (fame, results), and how to purify the motive."
+any = ['(служени\w*|служу|служить) .{0,40}(ради (признани|славы|похвал|результат)|корыст\w*|из корысти)']
+wide = ['мотив\w*|корыст\w*']
+
+[[q]]
+id = "fall"
+q = "Откуда душа попала в материальный мир?"
+means = "Asks how or why the soul (jiva) came or fell into the material world, whether we were once with Krishna in the spiritual world, or whether a soul can fall from the spiritual world (again). Not: rows that only presuppose the fall while asking something else."
+wide = ['(пал|упал|паден|попал|оказал|пришл|отверн).{0,60}(материальн\w+ мир|духовного мира|от кришны)', 'изначальн\w+ положени', 'татастх|пограничн\w+ энерги', 'зависть к (кришн|бог)']
+quotes = ["«Бхагавад-гита как она есть» 7.27"]
+
+[[q]]
+id = "jesus"
+q = "Кто такой Иисус Христос и как понимать его учение?"
+means = "Asks who Jesus Christ is in the Vaishnava view (son of God, empowered incarnation, guru), how to understand his life, teaching, crucifixion or resurrection."
+wide = ['христиан\w*', 'евангел\w*', 'апостол\w*']
+quotes = ["Шрила Прабхупада, комментарий к «Бхагавад-гите» 11.55"]
+
+[[q]]
+id = "lust"
+q = "Как справиться с вожделением?"
+means = "Asks how to overcome lust or sexual desire, masturbation or pornography, how to keep celibacy, or how strong sexual urges fit with spiritual life."
+wide = ['секс\w*|интимн\w*', 'брахмачар\w*']
+
+[[q]]
+id = "mind"
+q = "Как совладать с умом?"
+means = "Asks how to control, calm or discipline the mind, stop it from wandering or attacking, or not identify with its thoughts."
+wide = ['\bум\b|\bума\b|\bумом\b']
+
+[[q]]
+id = "sex-marriage"
+q = "Как соблюдать четвёртый принцип в браке?"
+means = "Asks how to keep the fourth regulative principle in marriage: whether sex is only for conceiving children, what to do when the spouse wants more or is not a devotee, garbhadhana, contraception."
+any = ['зачати\w+ (детей|ребенка)']
+wide = ['секс\w*|интимн\w*|полов\w+ жизн']
+
+[[q]]
+id = "compassion"
+q = "Что такое истинное сострадание и как его проявлять?"
+means = "Asks how to develop compassion, or how to show it rightly (without drowning in others’ suffering or indulging them)."
+wide = ['жалост\w*']
+
+[[q]]
+id = "level"
+q = "Как понять, что я продвигаюсь духовно?"
+means = "Asks how to know one’s spiritual level or progress, the signs of advancement, or whether one is progressing or degrading."
+wide = ['прогресс\w*|продвижени\w*']
+
+[[q]]
+id = "spouse"
+q = "Муж или жена не разделяет мою практику: как быть?"
+means = "Asks how to live with a husband or wife who is not a devotee, opposes or forbids the practice, mocks it, or does not share the faith; how to keep peace and practise."
+wide = ['\bмуж\w*.{0,40}(практик|сознани|преданн)', 'супруг\w*']
+
+[[q]]
+id = "past-lives"
+q = "Почему мы не помним прошлых жизней и можно ли их узнать?"
+means = "Asks why we do not remember past lives, whether one can or should learn who one was in past lives (regression, astrology), or what such memories mean."
+wide = ['прошл\w+ жизн\w*', 'регресс\w*']
+
+[[q]]
+id = "offering"
+q = "Как и что предлагать Кришне?"
+means = "Asks how to offer food to Krishna at home (bhoga): the procedure, prayers, what may be offered, offering without an altar or initiation, what to do with offered food."
+wide = ['прасад\w*', 'предлага\w*']
+
+[[q]]
+id = "devotee-relations"
+q = "Как общаться с преданными, чтобы не обижать и не обижаться?"
+means = "Asks how to build good relationships with devotees: how to speak without hurting, how to care without imposing, how to handle conflicts, criticism or being hurt by devotees."
+wide = ['преданн\w+ .{0,30}(отношени|общени)']
+
+[[q]]
+id = "shiva"
+q = "Кто такой Шива и можно ли ему поклоняться?"
+means = "Asks who Lord Shiva is (God, demigod, Vaishnava), his position relative to Krishna or Vishnu, or whether and how to worship or pray to him."
+wide = ['рудр\w*|шамбху']
+quotes = ["«Шримад-Бхагаватам» 12.13.16", "«Бхагавад-гита как она есть» 7.23"]
+
+[[q]]
+id = "self-soul"
+q = "Как осознать себя душой, а не телом?"
+means = "Asks how to realize or feel oneself as the soul rather than the body or mind, whether this is possible in practice, what it feels like."
+wide = ['душ(ой|у)\b.{0,20}(осозн|почувств|ощущ)']
+
+[[q]]
+id = "desires"
+q = "Как избавиться от материальных желаний?"
+means = "Asks how to deal with material desires: whether to suppress, fulfil or purify them, how to get rid of them, how to tell spiritual from material desire."
+wide = ['желани\w*']
+
+[[q]]
+id = "deities"
+q = "Как поклоняться Божествам дома?"
+means = "Asks how to keep and worship Deities or a home altar: standards, installing Deities, picture vs. Deity, shalagrama, Gaura-Nitai, Jagannatha at home, what to do when one cannot serve them."
+wide = ['божеств\w*|алтар\w*|джаганнатх\w*']
+
+[[q]]
+id = "sleep"
+q = "Сколько спать и как справиться с сонливостью и бессонницей?"
+means = "Asks how much a devotee should sleep, how to overcome sleepiness (especially during japa or lectures), or how to regulate sleep."
+wide = ['\bспать\b|\bсплю\b|\bсон\b']
+
+[[q]]
+id = "donation"
+q = "Как, сколько и кому жертвовать?"
+means = "Asks how much and to whom to donate (tithe, 50%), whether charity to non-devotees or beggars is good, or how to give money in the right mode."
+wide = ['деньг\w*']
+
+[[q]]
+id = "enjoy-service"
+q = "Можно ли наслаждаться служением?"
+means = "Asks whether it is right to enjoy devotional service or feel pleasure in it, or how to turn the enjoyer’s mood into serving Krishna’s pleasure."
+any = ['(служени\w*) .{0,20}(наслажд\w*|удовольстви\w*)']
+wide = ['наслажд\w*']
+
+[[q]]
+id = "meat"
+q = "Почему нельзя мясо и рыбу и не вредно ли без них?"
+means = "Asks why eating meat or fish is forbidden or sinful, whether plants also have souls so eating them is the same, whether meat-eating in a cold climate or for health is allowed, or about vegetarianism in general. Not: cooking meat for others (meat-family)."
+wide = ['\bмяс\w*', 'рыб\w*']
+quotes = ["«Бхагавад-гита как она есть» 9.26", "Шрила Прабхупада, комментарий к «Бхагавад-гите» 9.26"]
+
+[[q]]
+id = "intoxication"
+q = "Как бросить пить и курить или помочь близкому, который пьёт?"
+means = "Asks how to give up smoking, alcohol or drugs, whether a little alcohol or smoking is allowed, how to deal with a relative who drinks, or what the karma of intoxication is."
+wide = ['интоксикац\w*', 'зависимост\w*']
+
+[[q]]
+id = "forgive"
+q = "Как простить обидчика и нужно ли прощать всё?"
+means = "Asks how to forgive someone, let go of resentment or a grudge, stop taking offense, or whether one must forgive everything."
+any = ['(избав\w*|отпустить|справ\w*|преодол\w*|перестать|не держать|освобод\w*|что делать с) .{0,30}(обид\w*|обижаться|обижа\w*|злопамятн\w*)']
+not = ['оскорб|апарадх', 'простить себя']
+wide = ['обид\w*|прост\w*|прощ\w*']
+
+[[q]]
+id = "early"
+q = "Как вставать рано и когда начинается брахма-мухурта?"
+means = "Asks how to rise early (brahma-muhurta, 4 am), why it matters, or what to do when one cannot."
+wide = ['утр\w+ .{0,20}(практик|програм)', 'сон\b|спать']
+
+[[q]]
+id = "laziness"
+q = "Как победить лень?"
+means = "Asks how to overcome laziness, procrastination or lack of willpower in practice or duties."
+any = ['прокрастин\w*']
+wide = ['тамас\w*|гун\w+ невежеств']
+
+[[q]]
+id = "mercy-effort"
+q = "Как получить милость и что зависит от моих усилий?"
+means = "Asks how one’s own effort relates to Krishna’s or the guru’s mercy: whether progress comes from endeavour or grace, whether mercy must be earned."
+any = ['(усили\w*|старани\w*|заслуж\w*).{0,40}(милост\w*)']
+wide = ['милост\w*']
+
+[[q]]
+id = "individuality"
+q = "Сохраняет ли душа индивидуальность?"
+means = "Asks whether the soul keeps its individuality or personality (after liberation, in the spiritual world) or merges with God / Brahman, or whether souls are the same or different."
+wide = ['индивидуальн\w*', 'имперсонал\w*|безличн\w*|майявад\w*']
+
+[[q]]
+id = "occult"
+q = "Существуют ли духи, порча и гадания и как к ним относиться?"
+means = "Asks about black magic, curses, the evil eye, ghosts or spirits, possession, fortune-telling or psychics: whether they are real, how to protect oneself."
+any = ['сглаз\w*', 'экстрасенс\w*', 'гадани\w*|гадалк\w*|таро\b']
+wide = ['маги\w*\b', 'дух[иов]?\b']
+
+[[q]]
+id = "marriage"
+q = "Жениться ли и как найти спутника жизни?"
+means = "Asks how to find or choose a spouse, whether to marry a non-devotee, how to know the right person, astrological compatibility, or whether to marry at all."
+wide = ['замуж|жениться|брак\w*']
+
+[[q]]
+id = "ancestors"
+q = "Как помочь умершим близким?"
+means = "Asks how to help departed relatives or ancestors: prayers, chanting, offering prasadam, shraddha, memorial customs, or whether such help reaches them."
+any = ['(помочь|помощь|молиться|молитв\w*|поминать|прасад) .{0,40}(умерш|усопш|покойн|ушедш|предк)']
+wide = ['умерш\w*|усопш\w*|покойн\w*|предк\w*']
+
+[[q]]
+id = "renunciation"
+q = "Что такое отречение и как его развить?"
+means = "Asks what renunciation (vairagya) means for a devotee, how to develop it, or how to tell real renunciation from false or dry renunciation."
+wide = ['аскез\w*']
+
+[[q]]
+id = "astro"
+q = "Можно ли преданному доверять астрологии?"
+means = "Asks whether a devotee should believe in, use or consult astrology (jyotish), whether it contradicts surrender to Krishna or His mercy, whether a horoscope binds a devotee, or whether to choose dates, partners or careers by it. Not: questions about a specific chart, planet or period of one’s own."
+wide = ['астролог\w*|джйотиш\w*|джотиш\w*|гороскоп\w*']
+quotes = ["Шрила Прабхупада, комментарий к «Шримад-Бхагаватам» 1.12.12"]
+
+[[q]]
+id = "parents"
+q = "Родные против моей практики: как быть?"
+means = "Asks what to do when parents or relatives oppose one’s Krishna consciousness, call it a sect, quarrel or demand one leave it; how to keep good relations with them."
+wide = ['родител\w*|родственник\w*']
+
+[[q]]
+id = "seniors"
+q = "Как относиться к старшим преданным, которые ведут себя плохо?"
+means = "Asks how to relate to senior devotees, leaders or temple authorities who behave badly, make mistakes, quarrel or split; whether to follow or criticize them."
+wide = ['старш\w+ преданн\w*', 'лидер\w*|руководител\w*']
+
+[[q]]
+id = "chant-anywhere"
+q = "Можно ли повторять мантру про себя, без чёток, в любом месте?"
+means = "Asks where, when and how one may chant the maha-mantra: silently or in the mind, without beads, while walking or driving, in the toilet or unclean places, during menstruation, or without initiation."
+wide = ['четк\w*', 'вслух']
+
+[[q]]
+id = "forgive-self"
+q = "Как простить себя и избавиться от чувства вины?"
+means = "Asks how to forgive oneself for past sins or mistakes, get rid of guilt or shame about the past."
+wide = ['вин[аыу]\b|виноват\w*|стыд\w*']
+
+[[q]]
+id = "love-krishna"
+q = "Что значит любить Кришну и как полюбить Его?"
+means = "Asks how to develop love for Krishna, what loving Krishna means, or how love for Him can become real rather than abstract."
+wide = ['любов\w+ к (кришн|бог|господ)']
+
+[[q]]
+id = "moon"
+q = "Были ли люди на Луне и как устроена вселенная по Ведам?"
+means = "Asks about the Moon (did people land on it, is it farther than the Sun), flat or round Earth, Bhu-mandala, or how Vedic cosmology fits modern astronomy."
+any = ['бху-?мандал\w*', 'гор[аеуы] меру|сумеру']
+wide = ['вселенн\w+ .{0,20}(устро|строени|модел)', 'астроном\w*']
+
+[[q]]
+id = "vishnu"
+q = "Кришна и Вишну: кто изначальный и чем они различаются?"
+means = "Asks whether Krishna or Vishnu (Narayana) is the original God, which is the source of which, or how they differ."
+wide = ['вишну|нараян']
+
+[[q]]
+id = "pray-others"
+q = "Как молиться за других?"
+means = "Asks whether and how to pray for other people (relatives, the sick, non-devotees, the whole world), and whether such prayers help."
+any = ['(молить\w*|молиться|молитв\w*|просить|повторять круги|читать мантру) (за|о|для) (других|родн\w*|близк\w*|родител\w*|дет\w*|муж\w*|жен\w*|друг\w*|людей|человека|всех|больн\w*|непреданн\w*|мам\w*|сын\w*|доч\w*)']
+wide = ['молит\w* за']
+
+[[q]]
+id = "entertainment"
+q = "Можно ли смотреть фильмы и слушать обычную музыку?"
+means = "Asks whether a devotee may watch films, TV or series, listen to ordinary music, play games, use social media, or enjoy art and literature not about Krishna."
+wide = ['музык\w*|развлечени\w*|интернет\w*']
+
+[[q]]
+id = "science"
+q = "Как Веды смотрят на эволюцию и динозавров?"
+means = "Asks how the Vedic view meets Darwinian evolution, the origin of man or life, dinosaurs, fossils, or the age of the Earth given by science."
+any = ['динозавр\w*']
+wide = ['учен\w+ .{0,30}(доказ|утвержда|говорят)']
+quotes = ["«Бхагавад-гита как она есть» 9.10"]
+
+[[q]]
+id = "suicide"
+q = "Самоубийство: что ждёт душу и что им считается?"
+means = "Asks about suicide: what happens to the soul of someone who killed themselves, how to help them, whether it is a sin, or how to deal with suicidal thoughts."
+wide = ['не хочу жить|жить не хочется']
+
+[[q]]
+id = "yoga"
+q = "Можно ли заниматься хатха-йогой и другими практиками?"
+means = "Asks whether a devotee may practise hatha-yoga, asanas, pranayama, meditation techniques, vipassana, qigong, reiki, chakra work, or how these relate to bhakti."
+any = ['хатха\w*']
+not = ['бхакти-?йог', 'чакра-?вьюх', 'сударшан']
+wide = ['йог[аиуе]\b|йогой', 'медитаци\w*']
+
+[[q]]
+id = "soul-mind"
+q = "Где находится душа, как она выглядит и чем отличается от ума?"
+means = "Asks how the soul differs from the mind, intelligence, false ego or consciousness, or where the soul is located and what it is made of."
+any = ['сознани\w+ .{0,10}(признак|свойств)\w* души']
+wide = ['тонк\w+ тел\w*']
+
+[[q]]
+id = "gunas"
+q = "Как подняться из невежества в благость?"
+means = "Asks how to rise from the modes of ignorance or passion to goodness, how to live in goodness, or how to tell which mode one acts in."
+wide = ['гун\w*|благост\w*']
+
+[[q]]
+id = "dying"
+q = "Как помочь умирающему и подготовиться к смерти?"
+means = "Asks how to help a dying person (relative, devotee), what to do or chant at their deathbed, or how to prepare oneself for death and remember Krishna at the end."
+any = ['(подготов\w*|готовиться) .{0,20}(к смерти|к уходу)']
+wide = ['перед смертью|при смерти|на смертном']
+
+[[q]]
+id = "meaning"
+q = "В чём смысл жизни?"
+means = "Asks what the meaning, purpose or goal of human life is, why we live at all."
+wide = ['цель жизни', 'смысл .{0,20}существовани']
+
+[[q]]
+id = "islam"
+q = "Как вайшнавы смотрят на ислам и пророка Мухаммеда?"
+means = "Asks about Islam, the Prophet Muhammad, the Quran or Allah from the Vaishnava view, or about Muslims (their practices, sacrifice of animals, attitude to Krishna)."
+wide = ['пророк\w*']
+
+[[q]]
+id = "other-mantras"
+q = "Можно ли повторять другие мантры, кроме маха-мантры?"
+means = "Asks whether to chant mantras other than the Hare Krishna maha-mantra: Gayatri, Narasimha prayers, mantras to demigods, mantras for wealth, health or protection, Om."
+wide = ['мантр\w*']
+
+[[q]]
+id = "devotee-suffer"
+q = "Почему преданные болеют и страдают?"
+means = "Asks why devotees (or pure devotees, gurus) fall ill, suffer, meet misfortune or die painfully if Krishna protects them; whether a devotee’s suffering is karma or mercy."
+wide = ['преданн\w+ .{0,40}(страда|боле|рак\b|несчаст)']
+
+[[q]]
+id = "vrindavan"
+q = "Жить ли во Вриндаване или Маяпуре и как вести себя в дхаме?"
+means = "Asks whether to move to or live in a holy place (Vrindavan, Mayapur, India), or how to behave and what offenses to avoid there."
+wide = ['вриндаван\w*|маяпур\w*|дхам\w*']
+
+[[q]]
+id = "many-gurus"
+q = "Кто такой шикша-гуру и можно ли иметь нескольких наставников?"
+means = "Asks about shiksha-guru vs. diksha-guru: whether one may have several instructing gurus, how to relate to them, what to do when their instructions differ."
+wide = ['наставник\w*']
+
+[[q]]
+id = "medicine"
+q = "Как лечиться, не нарушая принципов, и полагаться ли на врачей?"
+means = "Asks whether a devotee should treat illness with doctors, medicine, surgery or ayurveda, or rely on Krishna and chanting; whether medicines (animal-derived, intoxicating) or operations are allowed."
+wide = ['болезн\w*|болею|болеет|здоровь\w*', 'исцел\w*|лечить\w*|лечени\w*']
+
+[[q]]
+id = "preach-family"
+q = "Как рассказать о Кришне родным и близким?"
+means = "Asks how to share Krishna consciousness with family, friends or a spouse: how to explain it, interest them, or whether to try at all."
+wide = ['проповед\w*.{0,40}(родн|близк|семь)']
+
+[[q]]
+id = "church"
+q = "Можно ли совмещать христианство и сознание Кришны?"
+means = "Asks whether a devotee may go to church, take part in Christian rites (baptism, communion, icons, Easter, Christmas), or keep a Christian faith alongside chanting."
+wide = ['христиан\w*']
+
+[[q]]
+id = "animal-soul"
+q = "Есть ли душа у животных и как она переходит из вида в вид?"
+means = "Asks whether animals, plants or insects have a soul, how an animal soul differs from a human one, or how the soul passes from species to species (animal to human and back)."
+wide = ['видов жизни|форм жизни', 'животн\w+ .{0,20}душ']
+
+[[q]]
+id = "food"
+q = "Почему нельзя лук, чеснок, грибы и яйца?"
+means = "Asks why devotees do not eat onion, garlic, mushrooms, eggs (or other foods excluded beyond meat), or whether one may eat them."
+any = ['чеснок\w*|чеснока']
+not = ['лук(а|ом)? (и стрел|стрелы)']
+wide = ['гун\w+ (невежеств|страст)\w* .{0,30}(ед|пищ|продукт)', 'запрещенн\w+ (продукт|пищ)']
+
+[[q]]
+id = "buddha"
+q = "Будда и буддизм: как к ним относиться вайшнаву?"
+means = "Asks who the Buddha is (an avatar of Krishna?), why he rejected the Vedas, or how Buddhism relates to Vaishnavism."
+wide = ['нирван\w*']
+
+[[q]]
+id = "aliens"
+q = "Есть ли жизнь на других планетах?"
+means = "Asks whether there is life on other planets, aliens or UFOs, or who lives on the Moon, Sun and higher planets according to the Vedas."
+any = ['\bнло\b', '(жизнь|живут|обитаем\w*|жители).{0,30}(на других планетах|на марсе|на луне|на солнце|во вселенн\w+|на планетах)']
+wide = ['других планет']
+
+[[q]]
+id = "pets"
+q = "Домашние животные: можно ли их держать и как им помочь?"
+means = "Asks about keeping pets (cats, dogs...): whether a devotee may keep them, how to feed them (meat?), give them prasadam, help their souls, or what happens to them after death; also putting a sick pet to sleep."
+wide = ['животн\w+ .{0,20}(дома|в доме|держать)']
+
+[[q]]
+id = "abrahamic"
+q = "Один ли Бог у всех религий и ведут ли они к Кришне?"
+means = "Asks whether Krishna is the same God as the God of the Bible, the Quran or another religion (Jehovah, Allah, Christ as God), why religions name and describe Him differently, or whether other religions and paths lead to the same God and the spiritual world. Not: why God’s name is Krishna rather than another name."
+wide = ['иегов|яхве|аллах|ветх\w+ завет|библи', 'авраам', 'религи\w+']
+
+[[q]]
+id = "sannyas"
+q = "Когда и как принимать ванапрастху или санньясу?"
+means = "Asks when and how to take vanaprastha or sannyasa, how to live in them today, or whether one may leave family duties for spiritual life."
+wide = ['отречени\w*']
+
+[[q]]
+id = "suffering"
+q = "Почему Бог допускает зло и страдания?"
+means = "Asks why God (Krishna), if He is good and almighty, allows evil, suffering, wars, violence or injustice, why innocent people, children or animals suffer, or why He does not stop it. Not: why a devotee personally suffers (devotee-suffer), or how to bear one’s own suffering."
+wide = ['(зачем|почему) .{0,40}(страдани|зло\b|зла\b)', '(бог|кришн).{0,40}(жесток|несправедлив)', 'зло\b.{0,30}(от бога|от кришны|в мире)']
+quotes = ["«Бхагавад-гита как она есть» 5.15", "«Бхагавад-гита как она есть» 9.29"]
+
+[[q]]
+id = "karma-kids"
+q = "Чья карма у детей: их собственная или родителей?"
+means = "Asks how karma works between parents and children: whether children suffer for their parents’ sins or vice versa, whether a child’s karma is its own, whether parents take on karma for their children."
+any = ['(дет\w*|ребен\w*|ребенк\w*|сын\w*|доч\w+).{0,50}(карм\w+|грех\w*).{0,40}(родител\w*)', '(карм\w+) (дет\w+|ребенк\w*|родител\w*)']
+wide = ['карм\w+.{0,40}(дет|ребен|родител|семь)']
+
+[[q]]
+id = "service"
+q = "Как найти своё служение?"
+means = "Asks how to find or choose one’s own service, what service suits one’s nature, or what to do when one does not know how to serve."
+wide = ['служени\w*']
+
+[[q]]
+id = "gadgets"
+q = "Как избавиться от зависимости от телефона, игр и соцсетей?"
+means = "Asks how to overcome addiction to the phone, internet, social media, video games or gambling apps, or how to use them without harm."
+wide = ['гаджет\w*|смартфон\w*|соцсет\w*|телефон\w*']
+
+[[q]]
+id = "abortion"
+q = "Аборт и выкидыш: какая это карма и что с душой ребёнка?"
+means = "Asks about abortion or miscarriage: the karma or sin of it, how to atone, what happens to the child soul, when the soul enters the embryo."
+wide = ['беременн\w+', 'эко\b|искусствен\w+ оплодотвор']

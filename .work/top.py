@@ -1,79 +1,85 @@
-"""Build top.md: what people ask most often, with every time it was asked and what the books say.
+"""Build top.md: the questions people ask most often, each with every time it was asked and the answer in brief.
 
-    python3 .work/top.py          (run from the repository root; rerun after adding episodes)
+    python3 .work/top.py        rewrite top.md from the pages as they are now (Python 3.11+, nothing to install)
+    python3 .work/top.py new    list rows of recordings added since the last review that a question's patterns catch, to judge
+    python3 .work/top.py seen   record every recording now on the pages as reviewed (.work/faq/seen.txt), after judging
 
-A topic is a set of tags plus a text pattern, so new rows join it automatically once they are tagged
-(.work/tags.md is the tag vocabulary). Quotes come from .work/quotes.json: each was copied verbatim
-from vedabase.io/ru and carries its link. Add a quote there only after reading it on that page.
+The questions are in .work/faq/questions.toml. A row sits under a question when .work/faq/judged.tsv says Y for that pair
+(a reader decided it asks that question); a row the file does not list joins when it matches the question's patterns.
+The answer line is never read. Quotes come from .work/quotes.json by reference: each was copied verbatim from vedabase.io/ru.
 """
-import os, re, json
+import os, re, sys, json, tomllib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-AUTHORS = [('vrajendra.md', 'Враджендра Кумар'), ('cccp.md', 'Чайтанья Чандра Чаран')]      # file, name shown under a row
+FAQ = os.path.join(ROOT, '.work', 'faq')
+# page, name shown under a row, whether it is a book: its rows lead every question (Srila Prabhupada's own answers) and are
+# named by the book and chapter its heading gives after the first sentence. A missing page is skipped.
+PAGES = [('prabhupada.md', 'Шрила Прабхупада', True), ('vrajendra.md', 'Враджендра Кумар', False),
+         ('cccp.md', 'Чайтанья Чандра Чаран', False), ('sadhu.md', 'Бхактиведанта Садху Свами', False),
+         ('bvg.md', 'Бхакти Вигьяна Госвами', False), ('sagara.md', 'Бхакти Расаяна Сагара Свами', False),
+         ('madana.md', 'Мадана-мохан дас', False), ('dayavan.md', 'Даяван Свами', False)]
 MONTHS = 'января февраля марта апреля мая июня июля августа сентября октября ноября декабря'.split()
 
-SUICIDE = r'самоубий|суицид|эвтаназ|покончи\w+ с собой'
-THE_DEAD = r'умерш|усопш|покойн|ушедш\w+ (родствен|близк|человек)|предк|шраддх|поминк|пинд|кремац|похорон|прах'
-# id, heading, tags (any), pattern the text must match (None = the tag is enough), pattern it must not match
-TOPICS = [
-    # the first twelve came from what Vrajendra Kumar's viewers ask most; the seven after 'fall' from what Chaitanya Chandra
-    # Charan's listeners ask most (2026-11-29). The page lists topics by the number of questions, whatever their order here.
-    ('death', 'Смерть и что после неё', ['Смерть'], None, SUICIDE + '|' + THE_DEAD),
-    ('guru', 'Духовный учитель: как найти и зачем', ['Гуру'], None, None),
-    ('astro', 'Астрология: верить ли ей', ['Джйотиш'], None, None),
-    ('jesus', 'Иисус и христианство', ['Религии', 'Гита', 'Прабхупада', 'Писания', 'Проповедь', 'Семья', 'Вера'],
-     r'иисус|христ(?!е\b)|библи|православ|евангел|\bцеркв|\bцерков|католи|ветх\w+ завет|нов\w+ завет', None),
-    ('science', 'Веды и наука', ['Наука'], None, None),
-    ('food', 'Что можно и нельзя есть', ['Питание', 'РегулирующиеПринципы', 'Прасад', 'Грех', 'Животные'],
-     r'\bмяс|мясоед|вегетариан|веган|\bлук\b|чеснок|гриб|яйц|яиц|\bрыб[ауые]\b', None),
-    ('japa', 'Как повторять маха-мантру', ['Джапа'], None, None),
-    ('suffering', 'Почему Бог допускает зло', ['Страдание'], None, None),
-    ('offenses', 'Оскорбления и их последствия', ['Грех', 'Харинама', 'Этикет', 'ИСККОН', 'Гуру'], r'апарадх|оскорбл|оскорби|оскорбит', None),
-    ('shiva', 'Кто такой Шива', ['Полубоги', 'Поклонение', 'Аватары', 'Мантра', 'Религии'], r'\bшив[аеуыой]+\b|шиваит|махадев|шива-|рудр', None),
-    ('islam', 'Ислам и пророк Мухаммед', ['Религии', 'Прабхупада', 'Писания', 'Проповедь'], r'ислам|мусульман|коран|мухаммед|мухаммад|магомет|аллах', None),
-    ('fall', 'Откуда душа попала в этот мир', ['Душа', 'Духовныймир', 'Освобождение', 'Свобода-выбора', 'Майя'],
-     r'(пал[аи]?|упал[аи]?|паден\w+|пада[ею]т|попал[аи]?|попада\w+|оказал[аи]сь|пришл[аи]|уш[её]?л[аи]?|покину\w+).{0,70}(из духовного мира|в материальн\w+ мир)'
-     r'|из духовного мира|изначальн\w+ положени|джая и виджая|откуда (мы|душа|дживы?)|зависть к (кришн|бог)|захотел\w+ (наслажд|стать бог)|татастх|пограничн', None),
-    ('service', 'Преданное служение: чем и как служить', ['Служение'], None, None),
-    ('preaching', 'Проповедь: как рассказывать другим', ['Проповедь'], None, None),
-    ('marriage', 'Муж и жена: выбор, отношения, развод', ['Брак'], None, None),
-    ('work', 'Работа, деньги и духовная жизнь', ['Работа'], None, None),
-    ('children', 'Дети: рождение и воспитание', ['Дети'], None, None),
-    ('mind', 'Ум: как им управлять', ['Ум'], None, None),
-    ('diksha', 'Инициация: когда и зачем', ['Дикша'], None, None),
-]
-
 HEAD = re.compile(r'^## \[([^\]]+)\]\([^)]*\)(?: (\d{1,2}) ([а-я]+) (\d{4}))?')
+ROW = re.compile(r'^(\* \[[^\]]+\]\(([^)]+)\))\s*(?:[—–−-]\s*)?(?:_[^_]+_:\s*)?(.*)$')
 ANSWER = re.compile(r'^  _.+_$')
-ROW = re.compile(r'^(\* \[[\d:]+\]\([^)]+\))\s*(?:[—–−-]\s*)?(?:_[^_]+_:\s*)?(.*)$')
 TAG = re.compile(r'\s*\[#([^\]]+)\]\(#[^)]+\)')
 
 
-def plain(body):
-    """Question text as matched by the patterns: no tags, no link targets, one kind of space, е for ё."""
-    text = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', TAG.sub('', body))
-    return re.sub(r'\s+', ' ', text).lower().replace('ё', 'е')        # \s also folds the non-breaking spaces after short prepositions
+def plain(text):
+    """The question as patterns see it: no tags, no link targets, lower case, е for ё, one kind of space."""
+    text = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', TAG.sub('', text))
+    return re.sub(r'\s+', ' ', text).lower().replace('ё', 'е').strip()
 
 
 def rows():
-    """Every question row: (when, source label, time link, text, tags, answer line or None).
-    A numbered issue is named by its number, any other recording by its date. `when` orders rows across lecturers:
-    an undated section takes the date of the newer section above it."""
-    for file, who in AUTHORS:
+    """Every question row of every page, with its answer line. A numbered issue is named by its number, a book's chapter
+    by the book and chapter, any other recording by its date; an undated section takes the date of the newer section above it.
+    A row's key is its link without https://youtu.be/ (e.g. `uHdd1VuOEQo?t=3877s`)."""
+    out = []
+    for file, who, book in PAGES:
+        path = os.path.join(ROOT, file)
+        if not os.path.exists(path): continue
         when, unit, last = (0, 0, 0), None, None
-        for line in open(os.path.join(ROOT, file), encoding='utf-8'):
+        for line in open(path, encoding='utf-8'):
             line = line.rstrip('\n')
             head, row = HEAD.match(line), ROW.match(line)
             if head:
                 title, d, m, y = head.groups()
                 if d: when = (int(y), MONTHS.index(m) + 1, int(d))
-                unit = title.lower() if re.fullmatch(r'Выпуск \d+', title) else f'{d} {m} {y}' if d else title
+                unit = (title.split('. ', 1)[-1] if book else title.lower() if re.fullmatch(r'Выпуск \d+', title)
+                        else f'{d} {m} {y}' if d else title)
                 last = None
             elif row and unit:
-                last = [when, f'{who}, {unit}', row.group(1), row.group(2), set(TAG.findall(row.group(2))), None]
-                yield last
-            elif last and ANSWER.match(line): last[5] = line
+                last = {'first': book, 'when': when, 'src': f'{who}, {unit}', 'who': who, 'head': row.group(1),
+                        'key': row.group(2).replace('https://youtu.be/', ''), 'text': row.group(3), 'q': plain(row.group(3)), 'answer': None}
+                out.append(last)
+            elif last and ANSWER.match(line): last['answer'] = line
             elif line.strip(): last = None
+    return out
+
+
+def load():
+    """The questions with their patterns compiled, and the judged pairs. A bad pattern or an unknown id fails here."""
+    qs = tomllib.load(open(os.path.join(FAQ, 'questions.toml'), 'rb'))['q']
+    for q in qs:
+        try:
+            for f in ('any', 'all', 'not', 'wide'): q[f] = [re.compile(p) for p in q.get(f, [])]
+        except re.error as e: sys.exit(f'questions.toml: {q["id"]}: {e}')
+    ids = {q['id'] for q in qs}
+    if len(ids) != len(qs): sys.exit('questions.toml: an id is used twice')
+    judged = {}
+    for n, line in enumerate(open(os.path.join(FAQ, 'judged.tsv'), encoding='utf-8'), 1):
+        if not line.strip() or line.startswith('#'): continue
+        q, k, v = line.rstrip('\n').split('\t')
+        if q not in ids or v not in 'YN': sys.exit(f'judged.tsv:{n}: unknown question or verdict: {line.strip()}')
+        judged[q, k] = v == 'Y'
+    return qs, judged
+
+
+def ruled(q, r):
+    t = r['q']
+    return any(p.search(t) for p in q['any']) and all(p.search(t) for p in q['all']) and not any(p.search(t) for p in q['not'])
 
 
 def count(n, one='вопрос', few='вопроса', many='вопросов'):
@@ -81,24 +87,64 @@ def count(n, one='вопрос', few='вопроса', many='вопросов'):
     return f'{n} {one if d == 1 and h != 11 else few if 2 <= d <= 4 and not 12 <= h <= 14 else many}'
 
 
-quotes = json.load(open(os.path.join(ROOT, '.work', 'quotes.json'), encoding='utf-8'))
-every = list(rows())          # materialised first: an answer line is attached to its row while the file is read
-def hits(tags, must, never):
-    must, never = must and re.compile(must), never and re.compile(never)
-    hit = [r for r in every if r[4] & set(tags) and (not must or must.search(plain(r[3]))) and not (never and never.search(plain(r[3])))]
-    return sorted(hit, key=lambda r: r[0], reverse=True)               # newest recording first; the sort is stable, so rows inside one keep their order
+def build(qs, judged, every):
+    """Each question's rows, the book first, then newest recording first (the sort is stable: a recording keeps its order).
+    Questions most asked first, by the count the page shows; of two asked equally often, the one put to more lecturers."""
+    for q in qs:
+        take = [r for r in every if judged.get((q['id'], r['key']), ruled(q, r))]
+        q['rows'] = sorted(take, key=lambda r: (r['first'], r['when']), reverse=True)
+    return sorted(qs, key=lambda q: (-len(q['rows']), -len({r['who'] for r in q['rows']})))
 
 
-front, body = [], []
-for key, title, hit in sorted(((k, t, hits(*rest)) for k, t, *rest in TOPICS), key=lambda x: -len(x[2])):
-    front.append(f'  - {{ id: {key}, q: "{title}", n: "{count(len(hit))}" }}')
-    body.append(f'## {title} {{#{key}}}\n')
-    for q in quotes.get(key, []):
-        book, verse = q['ref'].rsplit(' ', 1)
-        body.append(f'> {q["text"]}\n>\n> {book} [{verse}]({q["url"]})\n')
-    for _, who, head, text, _, answer in hit: body += [f'{head} — _{who}_: {text}'] + ([answer] if answer else [])
-    body.append('\n')
-    print(f'{len(hit):4d}  {title}')
+def page(qs):
+    quotes = {x['ref']: x for v in json.load(open(os.path.join(ROOT, '.work', 'quotes.json'), encoding='utf-8')).values() for x in v}
+    front, body = [], []
+    for q in qs:
+        front.append(f'  - {{ id: {q["id"]}, q: "{q["q"]}", n: "{count(len(q["rows"]))}" }}')
+        body.append(f'## {q["q"]} {{#{q["id"]}}}\n')
+        for ref in q.get('quotes', []):
+            if ref not in quotes: sys.exit(f'questions.toml: {q["id"]}: no quote {ref!r} in .work/quotes.json')
+            book, verse = ref.rsplit(' ', 1)
+            body.append(f'> {quotes[ref]["text"]}\n>\n> {book} [{verse}]({quotes[ref]["url"]})\n')
+        for r in q['rows']: body += [f'{r["head"]} — _{r["src"]}_: {r["text"]}'] + ([r['answer']] if r['answer'] else [])
+        body.append('\n')
+    return '\n'.join(['---', 'title: Частые вопросы', 'fold: true', 'questions:', *front, '---', '', *body]).rstrip('\n') + '\n'
 
-page = ['---', 'title: Частые вопросы', 'questions:', *front, '---', '', *body]
-open(os.path.join(ROOT, 'top.md'), 'w', encoding='utf-8').write('\n'.join(page).rstrip('\n') + '\n')
+
+def recording(key):
+    """The recording a row belongs to: a YouTube id, or a page's address without its #fragment."""
+    return re.split(r'[?#]', key)[0]
+
+
+def new(qs, judged, every):
+    """Rows of recordings not yet reviewed (not in seen.txt) that a question's patterns or wide net catch and no one has judged,
+    in the form a reader judges: append `id<TAB>key<TAB>Y|N` to judged.tsv, then run `seen`."""
+    seen = set(open(os.path.join(FAQ, 'seen.txt'), encoding='utf-8').read().split())
+    fresh = [r for r in every if recording(r['key']) not in seen]
+    n = 0
+    for q in qs:
+        hit = [r for r in fresh if (q['id'], r['key']) not in judged and (ruled(q, r) or any(p.search(r['q']) for p in q['wide']))]
+        if not hit: continue
+        print(f'\n### {q["id"]} :: {q["q"]}\nDEFINITION: {q["means"]}')
+        for r in hit: print(f'{r["key"]} | {TAG.sub("", r["text"])}')
+        n += len(hit)
+    print(f'\n{n} rows to judge', file=sys.stderr)
+
+
+def main(args):
+    every, (qs, judged) = rows(), load()
+    if args == ['new']: return new(qs, judged, every)
+    if args == ['seen']:
+        seen = set(open(os.path.join(FAQ, 'seen.txt'), encoding='utf-8').read().split()) | {recording(r['key']) for r in every}
+        return open(os.path.join(FAQ, 'seen.txt'), 'w', encoding='utf-8').write('\n'.join(sorted(seen)) + '\n')
+    if args: sys.exit(__doc__)
+    qs = build(qs, judged, every)
+    open(os.path.join(ROOT, 'top.md'), 'w', encoding='utf-8').write(page(qs))
+    keys = {r['key'] for r in every}
+    lost = sum(1 for q, k in judged if k not in keys)
+    for q in qs: print(f'{len(q["rows"]):4d} {len({r["who"] for r in q["rows"]})}  {q["id"]:18} {q["q"]}')
+    print(f'{len(qs)} questions, {len({r["key"] for q in qs for r in q["rows"]})} of {len(every)} rows'
+          + (f'; {lost} judged keys no longer on the pages' if lost else ''))
+
+
+if __name__ == '__main__': main(sys.argv[1:])
