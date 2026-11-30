@@ -460,3 +460,5 @@ BrfdUtzrGGk 4:50 ?t=290s: the asker lists three parts of the income rule; the se
 No speech in the Whisper text before minute 81 of dPJET640xlo, 77 of 2cqwgtTaFmc, 39 of m5bg5KqAmmI, 32 of q-OcYuqdZyg, 22 of VbVv5T7N_EQ: only filler over music (credit lines, repeated words); taken as kirtan, not checked against audio
 
 m5bg5KqAmmI 1:00:04 dropped by the coordinator after the batch: Whisper text of the asker is garbled («как Шива был Бог, считается, а тут я считаю, что он… элемент разрушения, и тут я не знаю»); the row's question «Как мне к нему относиться?» was inferred, not said. Topic: Shiva as God and as destruction.
+
+k-fZRkcfvbc removed from the page on 2026-11-29: the same session as ZJJ340yPZxM (2 марта 2024, Маяпур), found by the answers lead.

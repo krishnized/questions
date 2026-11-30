@@ -1,0 +1,43 @@
+{
+ "id": "Y95YOLYNnvk",
+ "heading": "Явление Господа Варахи, Маяпур",
+ "date": "21 февраля 2024",
+ "rows": [
+  {
+   "sec": 3929,
+   "label": "1:05:29",
+   "q": "Земля лишь крошечная часть вселенной. Почему ей придают такое значение и как правильно понимать явление Нрисимхи именно на Земле?",
+   "name": null,
+   "tags": [
+    "Космология",
+    "Аватары"
+   ],
+   "source": "asker",
+   "ctx": null,
+   "a": "Земля мала, но значение огромно: за короткую жизнь здесь получают опыт всех миров и могут достичь совершенства, сюда нисходит Сам Кришна. Устройство вселенной сам полностью не понимает.",
+   "a_at": 4072
+  },
+  {
+   "sec": 4425,
+   "label": "1:13:45",
+   "q": "Вы сказали, что многое мы не успеем понять. Как успеть полюбить Кришну?",
+   "name": null,
+   "tags": [
+    "Бхакти",
+    "Садхана"
+   ],
+   "source": "asker",
+   "ctx": null,
+   "a": "Кришна поможет. В этот день помогает Господь Вараха: сегодня проси Его.",
+   "a_at": 4446
+  }
+ ],
+ "dropped": [
+  {
+   "t": 3723,
+   "why": "Question badly garbled: the subject is unrecognisable (apparently asks what form someone's consort took); his answer is about the Earth as an expansion of Radharani, so no q can be written without borrowing from the answer",
+   "by": "scout"
+  }
+ ],
+ "format": "Two askers' turns are badly garbled (3723, 4425), so one went to dropped and the other is a cautious reading."
+}

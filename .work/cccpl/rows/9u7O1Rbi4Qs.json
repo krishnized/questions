@@ -1,0 +1,19 @@
+{
+ "id": "9u7O1Rbi4Qs",
+ "rows": [
+  {
+   "sec": 3272,
+   "label": "54:32",
+   "q": "Вы сказали, что Джаганнатха пошёл в храм Гунди. Гунди тоже Кришна? И почему у него такое югославское имя?",
+   "ctx": null,
+   "tags": [
+    "Божества",
+    "Санскрит"
+   ],
+   "a": "Гундича это имя царицы, жены царя, который явил это Божество.",
+   "a_at": 3303,
+   "source": "asker"
+  }
+ ],
+ "format": "A single short question at the end of a lecture, where the asker's joke about a Yugoslav name is the only thing that makes it findable."
+}

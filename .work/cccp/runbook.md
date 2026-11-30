@@ -6,7 +6,7 @@ State: `.work/cccp/progress.json` (`next`: batch 6 = events 75-89 of `$C/events.
 
 ## One batch (N, first event index I, count 15)
 1. Backup: `cp $R/cccp.md $C/cccp.before-BN.md; cp $R/.work/cccp/progress.json $C/progress.before-BN.json`.
-2. Captions: the only YouTube worker is `rm -f $C/q/QUIT; nohup python3 -I $C/bin/fetchd.py $C &`. It works through events.json newest first, ru-orig only (stream, then its ЗАПИСЬ copy), writes `$C/subs/<id>.ru-orig.json3` and `subs/meta.tsv`, and logs to `subs/fetchd.log` (NOCAPS, 429, BOT-CHECK). Clip jobs in `$C/q/*.job` are served first. Stop it with `touch $C/q/QUIT`. If `q/STOP` exists (bot check), stop everything.
+2. Captions: queue `caps` jobs for the single YouTube worker into `$C/subs` (`.work/update.md`, "The YouTube worker"); it asks for `ru-orig` only and logs NOCAPS, 429 and a bot check in `$S/yt/log.txt`. If `$S/yt/STOP` exists (bot check), stop everything.
 3. Prepare: `python3 -I $C/bin/prep.py $C $R N I 15`. It picks captions (stream, else alt), skips NOCAPS and same-date duplicates (over 50% shared text) into `progress.skipped`, and builds `$C/scout/<id>.txt` (brief2.md + tags + compact transcript from tx2.py). It adds recordings to progress.json with status `scouting`, `batch` N and a drafted heading. Read the printed headings and fix bad ones in progress.json by hand.
 4. Scouts: one Agent per recording, parallel, `model: 'sonnet'`, `subagent_type: general-purpose`, prompt exactly: "Make exactly one Read call: file_path $C/scout/<id>.txt with allow_large: true. Follow the instructions at the top of that file. Then make exactly one Write call to $C/out2/<id>.json. No other tool calls. Reply with one line: rows, dropped." Copy each result's `subagent_tokens` into `$C/bedits/tokens-bN.json` ({id: n}) at once.
 5. Validate: `python3 -I $C/bin/check2.py $C $R N` writes `$C/checked2/<id>.json` and prints flags (t, q length, ?, em-dash, tags, ctx against the captions, name near name_t, low key words, "answer words").
@@ -24,7 +24,7 @@ State: `.work/cccp/progress.json` (`next`: batch 6 = events 75-89 of `$C/events.
 - `bin/j3.py` is a library, not a step.
 
 ## Pitfalls
-- A video without ru-orig has only a machine-translated `ru`, and YouTube answers it with HTTP 429. fetchd.py never asks for `ru`, and on any 429 it pauses 10 min and widens the gap to 30-40 s. These videos are skipped and listed.
+- A video without ru-orig has only a machine-translated `ru`, and YouTube answers it with HTTP 429. The worker never asks for `ru`, and on any 429 it pauses 10 min and widens the gap to 30-40 s. These videos are skipped and listed.
 - ЗАПИСЬ copies: events.json pairs each with the longest same-date stream as `alt`. The progress `id` is whichever one had captions (13/04/2024 used the ЗАПИСЬ copy). "ЧАСТЬ N" parts are separate recordings.
 - Some recordings have no audience question (a mid-answer fragment, a farewell, a lecture). finalize marks them `empty` and md.py writes no section.
 - Headings I set by hand: «Служение садху и святым местам»; "Вриндаван Парк, Казахстан, часть 1"; "день N" lowercase; "Вриндаван парк" becomes "Вриндаван Парк". VkMhEPUS4EA has no date in its title (prep uses its upload date from meta.tsv) and needs a heading by hand.

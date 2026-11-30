@@ -1,0 +1,49 @@
+{
+ "id": "YLTefJ2o8Xw",
+ "heading": "Чайтанья-Чаритамрита, Ади-лила 7.20, Уфа",
+ "date": "15 апреля 2026",
+ "rows": [
+  {
+   "sec": 7616,
+   "label": "2:06:56",
+   "q": "Что такое буддизм?",
+   "name": null,
+   "tags": [
+    "Религии",
+    "Аватары"
+   ],
+   "source": "asker",
+   "ctx": null,
+   "a": "Это ересь, нужная людям в определённых обстоятельствах: Будда, аватара Господа, дал её, призывая к ненасилию. Но отрицая личность и отношения с Богом, она атеистична, для преданных не настоящая.",
+   "a_at": 7627
+  }
+ ],
+ "dropped": [
+  {
+   "t": 6054,
+   "why": "asker audible only as 'как это души?'; he says he does not know how and why, then goes on about love, so the question cannot be stated",
+   "by": "scout"
+  },
+  {
+   "t": 6332,
+   "why": "asker's turn falls in an uncaptioned gap (6332 to 6360); his answer says love has no cause",
+   "by": "scout"
+  },
+  {
+   "t": 6434,
+   "why": "asker's words garbled; he replies that love is already there and guru and disciple only provide conditions",
+   "by": "scout"
+  },
+  {
+   "t": 7075,
+   "why": "asker's question not captioned; only 'А тяжело будет петь?' is audible after he says you already sing; he answers that constant singing becomes natural",
+   "by": "scout"
+  },
+  {
+   "t": 7380,
+   "why": "asker's question lies in an uncaptioned gap (7380 to 7405); he answers: meditate on the love of devotees, not on your own",
+   "by": "scout"
+  }
+ ],
+ "format": "Five of the eight question turns have no captions or only garbled words, so most of the audience side is lost and those turns could only be listed as dropped."
+}

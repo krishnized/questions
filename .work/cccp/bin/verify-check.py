@@ -9,7 +9,7 @@ def secs(label):
     p = [int(x) for x in label.split(':')]
     return p[0] * 3600 + p[1] * 60 + p[2] if len(p) == 3 else p[0] * 60 + p[1]
 def caps(vid):
-    f = (glob.glob(f'{S}/cccp/subs/{vid}*.json3') or [None])[0]
+    f = (glob.glob(f'{S}/cccp/subs/{vid}*.json3') + glob.glob(f'{S}/cccp/lsubs/{vid}*.json3') or [None])[0]
     if not f: return None
     out = []
     for e in json.load(open(f, encoding='utf-8'))['events']:
@@ -18,7 +18,7 @@ def caps(vid):
     return out
 norm = lambda s: re.sub(r'[^а-яa-z0-9 ]', ' ', s.lower().replace('ё', 'е'))
 stem = lambda w: w[:5]
-start = next(i for i, l in enumerate(lines) if '9dtnjwUMPa8' in l and l.startswith('## '))
+start = next(i for i, l in enumerate(lines) if l.startswith('## '))
 vid, cap, n, bad, low, prev = None, None, 0, [], [], -1
 OWN = {'NTBed78dqdc'}   # the owner's own section: his answer wording is kept as he wrote it
 ANS = re.compile(r'^  _(.+)_$')

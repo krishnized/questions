@@ -1,0 +1,23 @@
+{
+ "id": "9u7O1Rbi4Qs",
+ "heading": "Чайтанья-Чаритамрита, Мадхья-лила, глава 13",
+ "date": "13 марта 2024",
+ "rows": [
+  {
+   "sec": 3272,
+   "label": "54:32",
+   "q": "Вы сказали, что Джаганнатха пошёл в храм Гунди. Гунди тоже Кришна? И почему у него такое югославское имя?",
+   "name": null,
+   "tags": [
+    "Божества",
+    "Санскрит"
+   ],
+   "source": "asker",
+   "ctx": null,
+   "a": "Гундича это имя царицы, жены царя, который явил это Божество.",
+   "a_at": 3303
+  }
+ ],
+ "dropped": [],
+ "format": "A single short question at the end of a lecture, where the asker's joke about a Yugoslav name is the only thing that makes it findable."
+}

@@ -1,0 +1,110 @@
+{
+ "id": "zre8cDFqMDI",
+ "heading": "Гита-джаянти, начало марафона Шрилы Прабхупады",
+ "date": "1 декабря 2025",
+ "rows": [
+  {
+   "sec": 2898,
+   "label": "48:18",
+   "q": "В нашем городе нельзя проводить харинаму и распространять книги, а через интернет можно. Порадует ли это Шрилу Прабхупаду?",
+   "name": null,
+   "tags": [
+    "Проповедь",
+    "Харинама"
+   ],
+   "source": "read",
+   "ctx": "Из эфира",
+   "a": "Конечно: где распространение запрещено, одна книга стоит тысяч книг там, где оно свободно. Но нужно учитывать время, место и обстоятельства и выбирать уместные формы; важны разум и смирение.",
+   "a_at": 2909
+  },
+  {
+   "sec": 4401,
+   "label": "1:13:21",
+   "q": "Люди стали очень образованными. Что «Бхагавад-гита» может дать разумным людям, которым нужны анализ, философия, логика?",
+   "name": null,
+   "tags": [
+    "Гита",
+    "Философия"
+   ],
+   "source": "asker",
+   "ctx": null,
+   "a": "Главное в «Бхагавад-гите» это «Шри Бхагаван увача», то есть Господь Сам говорит. Остальное люди поймут.",
+   "a_at": 4434
+  },
+  {
+   "sec": 4441,
+   "label": "1:14:01",
+   "q": "Чем сказанное в «Бхагавад-гите» отличается от того, что сказано в других священных писаниях?",
+   "name": null,
+   "tags": [
+    "Писания",
+    "Гита"
+   ],
+   "source": "asker",
+   "ctx": null,
+   "a": "Ничем не отличается: раз Он сказал, это истина, но объяснить это может только преданный. Прабхупада прокомментировал, а многие комментаторы эту строчку не комментируют или искажают.",
+   "a_at": 4434
+  },
+  {
+   "sec": 5064,
+   "label": "1:24:24",
+   "q": "Откуда у преданных зарождается сострадание, как оно развивается и можно ли его развивать? Прабхупада плакал о материалистах: как преданные заводят в себе это качество?",
+   "name": null,
+   "tags": [
+    "Бхакти",
+    "Прабхупада"
+   ],
+   "source": "asker",
+   "ctx": null,
+   "a": "Сострадание глубокое, как у хирурга или спасателя, а не поверхностное «всё будет хорошо». Распространять знание Кришны непросто: это как отмыть поросёнка, спасти утопающего, вырезать фурункул.",
+   "a_at": 5086
+  },
+  {
+   "sec": 5515,
+   "label": "1:31:55",
+   "q": "Недавно анартху сравнивали с фурункулом, на который просто смотрят. Сегодня приходит врач и вырезает. Значит, без квалификации врача нужно просто дуть и не давить?",
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Бхакти"
+   ],
+   "source": "asker",
+   "ctx": null,
+   "a": "Пример с фурункулом о собственной анартхе, а не о чужих. Выбирайте, какое сострадание: сострадание нормально, ошибка в привязанности.",
+   "a_at": 5556
+  }
+ ],
+ "dropped": [
+  {
+   "t": 1525,
+   "why": "question was asked before the excerpt begins; only his reply on sankirtana as a deep inner process is visible",
+   "by": "scout"
+  },
+  {
+   "t": 1912,
+   "why": "host or co-presenter asks about alternative programs for new people; unclear it is put to him, the reply about an online Gita reading may be his or another speaker's",
+   "by": "scout"
+  },
+  {
+   "t": 2244,
+   "why": "co-presenter banter asking about the astrological year; unclear who asks and who says 'не знаю'",
+   "by": "scout"
+  },
+  {
+   "t": 2409,
+   "why": "hosts relay a request for sankirtana stories, not a question; he answers with stories",
+   "by": "scout"
+  },
+  {
+   "t": 4596,
+   "why": "garbled question apparently about why Arjuna addresses Krishna in different ways; his remark on intonations follows, then he drifts into other stories",
+   "by": "scout"
+  },
+  {
+   "t": 5319,
+   "why": "his answer on writing letters to Krishna and getting replies has no audible prompting question",
+   "by": "scout"
+  }
+ ],
+ "format": "A multi-speaker panel with a host, a co-presenter and banter makes it hard to tell who asks and who answers, and several questions are read out by the host or lost in garbled captions."
+}
