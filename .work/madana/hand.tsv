@@ -1,0 +1,17 @@
+# id	verdict	reason   (verdict: a start second | skip | dup:<id>); applied by hand.py after every `lec.py plan madana`
+O88syYuv-ns	keep	title date «2023-15-01» crashes heading(); heading set by hand (upload: hand); set its date from subs/meta.tsv when captions come
+vcj1YwF8Grs	dup:yjzyQZk62Nw	«Вопрос 1», a clip of the 22.11.2020 session
+iyJDJSeh9-U	dup:yjzyQZk62Nw	«Вопрос 3», a clip of the 22.11.2020 session
+xux01tkf-7o	keep	«Вопрос 2» clip; its one question is kept here, not in yjzyQZk62Nw
+ZTt2ZwdWMyc	dup:UG38aHRP6Is	live copy, 37% shared 5-word shingles
+aTKolDT9zjE	dup:NIa689rUQy8	live copy, 27% shared shingles
+ETUh2Sk5cy0	dup:bB-c7HWyYzg	the «улучшенный звук» re-upload is kept
+QghYn3dPfnE	0	answers to doubts sent in advance from minute 9; tail.py said 58
+gDiSCl60n0Y	3360	«Если какие-то вопросы или дополнения?» at 56:56 of 76; tail.py said none
+oOhJh_-GWvo	2550	«осталось полчаса… может, у вас трудные вопросы» at 42:38; tail.py said none
+HPm1BY7_oZo	5100	dialogue lecture; `turns` start at 18 min is false; «дополнение или вопросы» at 85:35
+Iw5E7wJI5Ec	skip	talk to the end; `turns` start at 13 min is false
+jP3M8gVUKvQ	skip	dialogue lecture to the end; `turns` start false
+JFBaZ72cmqg	skip	initiation vows; `turns` start false
+5NJGRL747NU	3570	«Всё, какие-то вопросы или дополнения?» at 59:42 of 66; tail.py said none
+9bSU9-Bg2QE	3720	a hall question at 62:16 of 66 («хотел спросить»); tail.py said none

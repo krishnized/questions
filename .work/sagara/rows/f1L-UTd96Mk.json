@@ -1,0 +1,31 @@
+{
+ "id": "f1L-UTd96Mk",
+ "rows": [
+  {
+   "sec": 4083,
+   "label": "1:08:03",
+   "q": "Где можно узнать, какие блюда и продукты нравятся Кришне? Есть ли где-то упоминание?",
+   "ctx": null,
+   "tags": [
+    "Прасад",
+    "Питание"
+   ],
+   "a": "Из жизнеописания Кришны видно, что больше всего Ему нравится молочное, особенно сливочное масло (Он вор масла), поэтому для Кришны надо готовить на сливочном масле.",
+   "a_at": 4105,
+   "source": "asker"
+  },
+  {
+   "sec": 4445,
+   "label": "1:14:05",
+   "q": "Как выглядит пустота?",
+   "ctx": null,
+   "tags": [
+    "Философия"
+   ],
+   "a": null,
+   "a_at": 0,
+   "source": "asker"
+  }
+ ],
+ "format": "A short Q&A sits between a long Gita recitation and kirtan, one answer is a quip, and one possible question may be his own aside."
+}
