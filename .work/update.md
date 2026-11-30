@@ -19,6 +19,8 @@ One page per lecturer, one `##` section per recording, one row per question, the
 | `dayavan.md` | Даяван Свами | @Dayavan_Swami | `lec.py md dayavan` |
 | `vatsala.md` | Ватсала дас | @Vatsaladas | `lec.py md vatsala` |
 | `lakshmi.md` | Лакшми Нараяна прабху | «Ведическое знание» (a followers' archive; only titles naming him) | `lec.py md lakshmi` |
+| `radha.md` (not yet written) | Радха Говинда дас | @radhagovindadasa108 | `lec.py md radha` |
+| `adi.md` (not yet written) | Ади Пуруша прабху | @iskcondnipro (the Dnipro temple's channel; only titles naming him; no captions, so audio and Whisper) | `lec.py md adi` |
 | `prabhupada.md` | Шрила Прабхупада | books, not recordings | `.work/prabhupada/md.py`; `check.py` proves every answer is his words verbatim |
 
 The main page's search across lecturers reads the pages themselves when the visitor types, so there is no index to rebuild; a new page joins it, and the list of lecturers, by having `author:` in its front matter.
@@ -64,18 +66,20 @@ A campaign over a channel runs for days and is handed from lead to lead. Its sta
 - `.work/lectures/runbook.md`: one section per lecturer, written by the leads; its last «Next» or «Hand-over» line says where to go on, and the section lists the recordings to leave out and what is particular to the channel.
 - The caption queue is in the scratch folder and does not survive it: `update.py caps <slug>` queues again whatever has no captions on disk.
 
-## Campaigns under way (2026-11-30, 11:40)
+## Campaigns under way (2026-11-30, 12:55)
 
 What the owner has decided, and where each channel stands. Update this list when a campaign ends or a decision changes.
 
 - **Бхакти Расаяна Сагара Свами**: the whole channel (about 2,500 lectures; three in four end with questions; about 49K scout tokens each). 112 recordings on the page.
 - **Даяван Свами**: 106 recordings on the page (the owner's 100 met), now the rest of the channel; run his tail.py with `--turns`. **Мадана-мохан дас**: at least 100, then the rest; 50 on the page, his captions are first in the queue.
-- **Ватсала дас, Лакшми Нараяна прабху**: started 2026-11-30 at the owner's request; at least 100 recordings each, then the rest. Lakshmi Narayana's are recordings of 1999-2005 on a followers' archive channel: the first lead judges whether the captions are usable.
+- **Ватсала дас**: at least 100 recordings, then the rest; 17 on the page (the recordings titled as Q&A), his lecture captions are in the queue.
+- **Лакшми Нараяна прабху**: a pilot. Recordings of 1999-2005 on a followers' archive channel, the hall had no microphone, so most questions are missing from the captions; 3 recordings on the page, which is not published (`lakshmi.md` is not committed) until the pilot shows it can reach about 30 sound rows.
+- **Радха Говинда дас, Ади Пуруша прабху**: asked for by the owner on 2026-11-30 (Враджендра Кумар recommends both in выпуск 67); second line on the main page. Radha Govinda's channel has 161 recordings of 20 minutes or more (9 titled as Q&A), captions queued, no lead yet. Adi Purusha has 57 on the Dnipro temple's channel, none with captions (six probed, of 2020 and 2021): twelve go through audio and Whisper as a pilot before the rest.
 - **Бхакти Вигьяна Госвами**: the whole channel, newest first; done back to mid-2020 (149 recordings). About one lecture in three ends with questions.
 - **Чайтанья Чандра Чаран прабху's lectures**: the whole channel; done back to early 2025 (350 lectures). Five lectures lost their first question to a late start (listed in the runbook's cccpl section).
-- **Шрила Прабхупада**: one book done; the owner asked for the other four on ahakimov.com («Наука самоосознания», «Жизнь происходит из жизни», «Путешествие вглубь себя», «В поисках просветления»), a lead started 2026-11-30 12:20.
+- **Шрила Прабхупада**: finished 2026-11-30. All five of his books of conversations that ahakimov.com has in Russian are on the page (37 бесед, 531 rows): «Совершенные вопросы, совершенные ответы», «Наука самоосознания», «Жизнь происходит из жизни», «Путешествие вглубь себя», «В поисках просветления». Chapters that are lectures or essays carry no rows. `python3 -I .work/prabhupada/check.py <src> [book]` proves each book; the pages are fetched once into `<src>/<book>/<n>.html` (`text.py`).
 - **FAQ**: built for precision; about 10,000 candidate pairs are unread, so counts are lower bounds (`python3 .work/top.py new` lists candidates).
-- Captions for all five channels are queued in the scratch folder, about 6,000 recordings, days of fetching. If the folder is gone: `update.py list`, the worker, `update.py caps <slug>`.
+- Captions for all the channels are queued in the scratch folder, about 7,900 recordings at about 170 an hour: two days of fetching. If the folder is gone: `update.py list`, the worker, `update.py caps <slug>`.
 
 ## The YouTube worker
 

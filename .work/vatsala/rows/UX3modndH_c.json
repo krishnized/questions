@@ -1,0 +1,19 @@
+{
+ "id": "UX3modndH_c",
+ "rows": [
+  {
+   "sec": 2795,
+   "label": "46:35",
+   "q": "Вы рассказали о духовном сотрудничестве. Чем отличается то, что все слушаются Кришну, от того, когда все делают так, как хочу я?",
+   "ctx": null,
+   "tags": [
+    "Философия",
+    "Кришна"
+   ],
+   "a": "Делать, как хочет Кришна, лучше, потому что человек ограничен и не знает всего, а Кришна знает обо всём, учитывает все обстоятельства, и сердце у Него больше всех.",
+   "a_at": 2982,
+   "source": "asker"
+  }
+ ],
+ "format": "Two speakers alternate answers and captions garble names, so who answers is inferred from content, and several asker turns are missing entirely."
+}

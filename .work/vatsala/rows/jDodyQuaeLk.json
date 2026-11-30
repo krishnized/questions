@@ -1,0 +1,32 @@
+{
+ "id": "jDodyQuaeLk",
+ "rows": [
+  {
+   "sec": 1965,
+   "label": "32:45",
+   "q": "Мысль оценить другого приходит так быстро, что не успеваешь её остановить. Как поймать этот момент?",
+   "ctx": null,
+   "tags": [
+    "Ум",
+    "Психология"
+   ],
+   "a": "Пока человек не признаёт проблему, она не решается. Слушая духовного учителя, получаем представление об этих вещах и начинаем замечать их в жизни, в своём сознании и окружении.",
+   "a_at": 2044,
+   "source": "asker"
+  },
+  {
+   "sec": 2325,
+   "label": "38:45",
+   "q": "Подскажите, есть ли какой-то путь любви и милости без страданий?",
+   "ctx": null,
+   "tags": [
+    "Страдание",
+    "Садхана"
+   ],
+   "a": "Да, конечно, путь без страданий есть.",
+   "a_at": 2326,
+   "source": "asker"
+  }
+ ],
+ "format": "One speaker throughout, but the captions lose most asker turns, so questions are reconstructed from his restatements or from thin garbled lines and the 2825-2921 stretch could not be classed as question or talk."
+}

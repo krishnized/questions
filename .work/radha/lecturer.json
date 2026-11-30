@@ -1,0 +1,21 @@
+{
+ "who": "Радха Говинда дас (Радха Говинда даса Ваначари)",
+ "address": "Радха Говинда прабху, прабху, Гурудев",
+ "listing": "yt/lists/radha.tsv",
+ "strip": [
+  [
+   "^\\s*\\d+\\.\\s*",
+   ""
+  ],
+  [
+   "\\s*[|]\\s*",
+   ", "
+  ]
+ ],
+ "front": [
+  "title: Ответы на вопросы",
+  "author: Радха Говинда дас",
+  "avatar: radha.jpg",
+  "youtube: https://www.youtube.com/@radhagovindadasa108"
+ ]
+}
