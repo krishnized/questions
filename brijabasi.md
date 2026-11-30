@@ -4,6 +4,7 @@ author: Бриджабаси дас
 aka: Константин Перун
 avatar: brijabasi.jpg
 youtube: https://www.youtube.com/channel/UCyxGPiPBzhhuVZLvJRzDsqQ
+since: 2004
 ---
 
 ## [№ 4. Лекции по Шримад Бхагаватам и Бхагавад Гите, Храм «Новая Навадвипа»](https://youtu.be/nA3vuC-ovBk) 5 апреля 2023

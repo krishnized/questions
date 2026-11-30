@@ -5,6 +5,7 @@ aka: Улисс Юмангулов
 avatar: sagara.jpg
 youtube: https://www.youtube.com/@sagara_maharaj
 support: https://www.youtube.com/@sagara_maharaj/about
+since: 1991
 ---
 
 ## [Явление Господа Ваманадева. ШБ 8.18.5. Лермонтово](https://youtu.be/4osaKeSTvvE) 23 сентября 2026

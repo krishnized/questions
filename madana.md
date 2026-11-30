@@ -6,6 +6,7 @@ avatar: madana.jpg
 youtube: https://www.youtube.com/@madanamohan
 site: https://tapid.pro/mmdas_links
 support: https://tapid.pro/mmdas_donate
+since: 1996
 ---
 
 ## [Приманка милости. ШБ 11.14.5-7, Маяпур](https://youtu.be/xg2ndCPj2N4) 27 ноября 2026

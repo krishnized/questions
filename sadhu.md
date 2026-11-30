@@ -4,6 +4,7 @@ author: Бхактиведанта Садху Свами
 aka: Энвер Измайлов
 avatar: sadhu.jpg
 youtube: https://www.youtube.com/@bvsadhuswami
+since: 1991
 ---
 
 ## [Вопросы-ответы, Томск](https://youtu.be/qGScP26604A) 12 сентября 2024

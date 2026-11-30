@@ -5,6 +5,7 @@ aka: Олег Сунцов
 avatar: vatsala.jpg
 youtube: https://www.youtube.com/@Vatsaladas
 support: https://www.youtube.com/@Vatsaladas/about
+since: 1994
 ---
 
 ## [Как правильно учиться у гуру, Москва](https://youtu.be/aBCVNaDGSy0) 7 июня 2026

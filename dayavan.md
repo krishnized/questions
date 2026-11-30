@@ -5,6 +5,7 @@ aka: Данияр Усенов
 avatar: dayavan.jpg
 youtube: https://www.youtube.com/@Dayavan_Swami
 support: https://www.youtube.com/@Dayavan_Swami/about
+since: 1994
 ---
 
 ## [Настоящий разворот к Кришне, ШБ 11.14.10. Индия](https://youtu.be/9nAKJ1NcFTg) 30 ноября 2026

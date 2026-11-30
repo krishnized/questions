@@ -19,8 +19,8 @@ PAGES = [('prabhupada.md', 'Шрила Прабхупада', True), ('vrajendra
          ('bvg.md', 'Бхакти Вигьяна Госвами', False), ('sagara.md', 'Бхакти Расаяна Сагара Свами', False),
          ('madana.md', 'Мадана-мохан дас', False), ('dayavan.md', 'Даяван Свами', False),
          ('vatsala.md', 'Ватсала дас', False), ('radha.md', 'Радха Говинда дас', False), ('sarvagya.md', 'Сарвагья дас', False),
-         ('lakshmi.md', 'Лакшми Нараяна', False), ('adi.md', 'Ади Пуруша дас', False)]
-# A page joins when it is published: a question must not cite a page the site does not have (brijabasi.md waits)
+         ('lakshmi.md', 'Лакшми Нараяна', False), ('adi.md', 'Ади Пуруша дас', False), ('brijabasi.md', 'Бриджабаси дас', False)]
+# A page joins when it is published: a question must not cite a page the site does not have
 MONTHS = 'января февраля марта апреля мая июня июля августа сентября октября ноября декабря'.split()
 
 HEAD = re.compile(r'^## \[([^\]]+)\]\([^)]*\)(?: (\d{1,2}) ([а-я]+) (\d{4}))?')

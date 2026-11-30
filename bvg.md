@@ -9,6 +9,7 @@ youtube: https://www.youtube.com/@bhaktivijnana
 site: https://goswami.ru
 support: https://goswami.ru/support
 lead: true
+since: 1983
 ---
 
 ## [Как увидеть настоящий Вриндаван, Говардхан](https://youtu.be/QRjvrz_SFGU) 26 октября 2026

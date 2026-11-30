@@ -3,6 +3,7 @@ title: Ответы на вопросы
 author: Радха Говинда дас
 avatar: radha.jpg
 youtube: https://www.youtube.com/@radhagovindadasa108
+since: 1993
 ---
 
 ## [Уроки преданности из Кена Упанишад](https://youtu.be/qCc_b9Dx4fI) 22 августа 2026

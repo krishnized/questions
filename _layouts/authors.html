@@ -111,13 +111,15 @@
 {% endcapture -%}
     {%- assign h2 = nl | append: "## " -%}
     {%- assign authors = site.pages | where_exp: "p", "p.author" | sort: "author" -%}
-    {%- comment -%} Order: a page with `pin: true` first, then by the number of questions. A key is "pin, count, index". {%- endcomment -%}
+    {%- comment -%} Order: a page with `pin: true` first, then by seniority (`since`, the year of his initiation: the earliest first), then by the number of questions. A key is "pin, 3000 − since, count, index". {%- endcomment -%}
     {%- assign keys = "" | split: "" -%}
     {%- for p in authors -%}
       {%- assign body = p.content | prepend: nl -%}
       {%- assign md = body | split: "* [" | size | minus: 1 -%}
       {%- assign n = body | split: '<li><a href="http' | size | minus: 1 | plus: md -%}
       {%- assign key = n | prepend: "0000000" | slice: -7, 7 -%}
+      {%- assign senior = "0000" -%}{%- if p.since -%}{%- assign senior = 3000 | minus: p.since | prepend: "0000" | slice: -4, 4 -%}{%- endif -%}
+      {%- assign key = key | prepend: senior -%}
       {%- if p.pin -%}{%- assign key = key | prepend: "1" -%}{%- else -%}{%- assign key = key | prepend: "0" -%}{%- endif -%}
       {%- assign key = key | append: "|" | append: forloop.index0 -%}
       {%- assign keys = keys | push: key -%}
