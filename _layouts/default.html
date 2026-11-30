@@ -28,6 +28,8 @@
     aside nav::-webkit-scrollbar { display: none; }
     aside a { position: relative; display: block; padding: .4rem 1rem .4rem 2.5rem; color: var(--mute); line-height: 1.3; text-decoration-line: none; text-wrap: balance; }
     aside a:hover { color: var(--ink); }
+    aside time { display: block; white-space: nowrap; }
+    aside time:empty { display: none; }
     aside a.active { color: var(--ink); font-weight: 600; }
     aside a.active::before { content: ""; position: absolute; left: 1.6rem; top: .55rem; bottom: .55rem; width: 3px; background: var(--blue); }
     .top { position: fixed; left: 13.25rem; bottom: 1rem; padding: .45rem .9rem; border: 1px solid var(--line); border-radius: 2rem; background: #fff; color: var(--mute); font-size: .95rem; text-decoration-line: none; }
@@ -60,10 +62,10 @@
     .search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: inherit; font-size: 1.05rem; color: var(--ink); }
     .search input::placeholder { color: #767676; }
 
-    .content h2 { position: sticky; top: 0; z-index: 1; margin: 0; padding: 1.1rem 0 .55rem; background: #fff; border-bottom: 1px solid var(--line); font: 400 2.1rem/1.2 var(--serif); }
+    .content h2 { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .75rem; margin: 0; padding: 1.1rem 0 .55rem; background: #fff; border-bottom: 1px solid var(--line); font: 400 2.1rem/1.2 var(--serif); }
     .content h2 a { text-decoration-line: none; }
     .content h2 a:hover { text-decoration-line: underline; }
-    .content h2 time { margin-left: .5rem; font: .95rem var(--sans); color: var(--mute); white-space: nowrap; }
+    .content h2 time { margin-left: auto; font: .95rem var(--sans); color: var(--mute); white-space: nowrap; }
     .content h3 { margin: 1.5rem 0 .5rem; font-size: 1.15rem; }
     .content ul { list-style: none; margin: 0; padding: 0; }
     .content img { max-width: 100%; height: auto; }
@@ -134,7 +136,7 @@
 </head>
 <body>
   <aside :onscroll.window.passive="track()" :fx="track(lit)">
-    <nav :fx="center(active, this)"><a :each="s in sections" :href="'#' + s.id" :text="s.title" :title="s.date" :hidden="!lit.has(s.el)" :class="{ active: active === s.el }"></a></nav>
+    <nav :fx="center(active, this)"><a :each="s in sections" :href="'#' + s.id" :title="s.date" :hidden="!lit.has(s.el)" :class="{ active: active === s.el }"><time :text="s.lead"></time><span :text="s.title"></span></a></nav>
   </aside>
   <a class="top" href="#" :hidden="!away" :onclick.prevent="scrollTo({ top: 0 })">В начало ↑</a>
   <main :onclick="play">
@@ -161,7 +163,7 @@
         <output class="found" :hidden="!q.trim() || !shown.size"><span :text="shown.size"></span> <span :text="noun"></span></output>
       </label>
       <select class="jump" aria-label="Перейти к разделу" :hidden="sections.length < 2" :value="active?.id" :onchange="location.hash = this.value">
-        <option :each="s in open" :value="s.id" :text="s.title"></option>
+        <option :each="s in open" :value="s.id" :text="s.lead ? s.lead + ' · ' + s.title : s.title"></option>
       </select>
     </div>
     <div class="content" :onclick="pick" :fx="highlight(q)">
@@ -183,12 +185,17 @@
 
     // Wrap each h2 with what follows it into a section; the section takes over the heading id
     // "## [Выпуск 212](url) 27 ноября 2026": text after the link is the date. It leaves the section id, so #выпуск-212 keeps working
+    // On a page where recordings share titles, the date is what identifies one: it stays in every id and heads the sidebar entry
     const slug = s => s.toLowerCase().replace(/[^\p{L}\p{N} -]/gu, '').trim().replace(/ +/g, '-');
-    const sections = [...content.querySelectorAll('h2[id]')].map(h => {
-      const s = document.createElement('section'), tail = h.querySelector('a')?.nextSibling;
-      const date = tail?.nodeType === 3 ? tail.data.trim() : '';
+    const heads = [...content.querySelectorAll('h2[id]')].map(h => {
+      const tail = h.querySelector('a')?.nextSibling, date = tail?.nodeType === 3 ? tail.data.trim() : '';
       if (date) tail.replaceWith(el('time', '', date));
-      s.id = date && h.id.endsWith('-' + slug(date)) ? h.id.slice(0, -slug(date).length - 1) : h.id;
+      return { h, id: date && h.id.endsWith('-' + slug(date)) ? h.id.slice(0, -slug(date).length - 1) : h.id };
+    });
+    const dated = new Set(heads.map(x => x.id)).size < heads.length;
+    const sections = heads.map(({ h, id }) => {
+      const s = document.createElement('section');
+      s.id = dated ? h.id : id;
       h.removeAttribute('id');
       h.replaceWith(s);
       s.append(h);
@@ -280,7 +287,7 @@
       away: false,
       video: '',
       player: null,
-      sections: sections.map(s => ({ id: s.id, title: title(s), date: date(s), el: s })),
+      sections: sections.map(s => ({ id: s.id, title: title(s), date: date(s), lead: dated ? date(s) : '', el: s })),
       get shown() { return new Set(rows.filter(matcher(this.q)).map(r => r.li)); },
       get lit() { return new Set(rows.filter(r => this.shown.has(r.li)).map(r => r.s)); },
       get open() { return this.sections.filter(s => this.lit.has(s.el)); },
