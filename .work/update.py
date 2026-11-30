@@ -76,6 +76,10 @@ elif cmd == 'list':
                 name = f"{s['slug']}-{k}-{tab}"
                 json.dump({'kind': 'list', 'url': f'{ch}/{tab}', 'out': f'{LISTS}/{name}.tsv'}, open(f'{Y}/queue/06-list-{name}.job', 'w'))
                 print('queued', name)
+        for k, pl in enumerate(s.get('playlists', [])):                # his playlist on someone else's channel, taken whole
+            name = f"{s['slug']}-p{k}"
+            json.dump({'kind': 'list', 'url': pl, 'out': f'{LISTS}/{name}.tsv'}, open(f'{Y}/queue/06-list-{name}.job', 'w'))
+            print('queued', name)
 elif cmd == 'new':
     for s in SRC:
         if args and s['slug'] not in args: continue

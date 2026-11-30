@@ -19,8 +19,10 @@ One page per lecturer, one `##` section per recording, one row per question, the
 | `dayavan.md` | Даяван Свами | @Dayavan_Swami | `lec.py md dayavan` |
 | `vatsala.md` | Ватсала дас | @Vatsaladas | `lec.py md vatsala` |
 | `lakshmi.md` | Лакшми Нараяна прабху | «Ведическое знание» (a followers' archive; only titles naming him) | `lec.py md lakshmi` |
-| `radha.md` (not yet written) | Радха Говинда дас | @radhagovindadasa108 | `lec.py md radha` |
+| `radha.md` | Радха Говинда дас | @radhagovindadasa108 | `lec.py md radha` |
 | `adi.md` (not yet written) | Ади Пуруша прабху | @iskcondnipro (the Dnipro temple's channel; only titles naming him; no captions, so audio and Whisper) | `lec.py md adi` |
+| `sarvagya.md` (not yet written) | Сарвагья дас | @sarvajnadasa6254 and his playlist on STUDIO ISKCON (@RadheKrishna) | `lec.py md sarvagya` |
+| `brijabasi.md` (not yet written) | Бриджабаси дас | his channel (UCyxGPiPBzhhuVZLvJRzDsqQ) and his playlist on STUDIO ISKCON | `lec.py md brijabasi` |
 | `prabhupada.md` | Шрила Прабхупада | books, not recordings | `.work/prabhupada/md.py`; `check.py` proves every answer is his words verbatim |
 
 The main page's search across lecturers reads the pages themselves when the visitor types, so there is no index to rebuild; a new page joins it, and the list of lecturers, by having `author:` in its front matter.
@@ -70,11 +72,14 @@ A campaign over a channel runs for days and is handed from lead to lead. Its sta
 
 What the owner has decided, and where each channel stands. Update this list when a campaign ends or a decision changes.
 
+The owner, 2026-11-30: commit and push intermediate progress as the leads produce it, not only at the end. So each time a lead reports or a page has grown: run its checker, and when it prints `problems: 0`, regenerate `top.md` if rows were judged, stage the page and its `.work/<slug>/` by name, commit, push.
+
 - **Бхакти Расаяна Сагара Свами**: the whole channel (about 2,500 lectures; three in four end with questions; about 49K scout tokens each). 112 recordings on the page.
 - **Даяван Свами**: 106 recordings on the page (the owner's 100 met), now the rest of the channel; run his tail.py with `--turns`. **Мадана-мохан дас**: at least 100, then the rest; 50 on the page, his captions are first in the queue.
 - **Ватсала дас**: at least 100 recordings, then the rest; 17 on the page (the recordings titled as Q&A), his lecture captions are in the queue.
 - **Лакшми Нараяна прабху**: a pilot. Recordings of 1999-2005 on a followers' archive channel, the hall had no microphone, so most questions are missing from the captions; 3 recordings on the page, which is not published (`lakshmi.md` is not committed) until the pilot shows it can reach about 30 sound rows; when it is, add it to `PAGES` in `.work/top.py` (its rows are already judged).
 - **Радха Говинда дас**: asked for by the owner on 2026-11-30 (Враджендра Кумар recommends him in выпуски 67 and 111); second line on the main page. 161 recordings of 20 minutes or more, captions queued, a first lead started 12:55.
+- **Сарвагья дас, Бриджабаси дас**: asked for by the owner on 2026-11-30 13:05 (Враджендра Кумар names both in выпуск 111); second line on the main page. Registered with a channel and a playlist each (`"playlists"` in `sources.json`: `update.py list` queues them); listings being fetched, no lecturer.json, captions or lead yet.
 - **Ади Пуруша прабху**: asked for the same day. 57 lectures on the Dnipro temple's channel, none with captions, so audio and Whisper (`ASR_LANG=auto`: each recording in the language spoken). His 2021 lectures are in Ukrainian; the owner decided his rows are written in Russian, translated. Audio is in the queue, a loop transcribes it as it arrives (`$S/adi/asr-loop.sh`); no lead yet. tail.py knows only Russian cues for where questions begin.
 - **Бхакти Вигьяна Госвами**: the whole channel, newest first; done back to mid-2020 (149 recordings). About one lecture in three ends with questions.
 - **Чайтанья Чандра Чаран прабху's lectures**: the whole channel; done back to early 2025 (350 lectures). Five lectures lost their first question to a late start (listed in the runbook's cccpl section).
