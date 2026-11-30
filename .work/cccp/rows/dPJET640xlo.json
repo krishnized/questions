@@ -1,0 +1,33 @@
+{
+ "id": "dPJET640xlo",
+ "heading": "Шымкент",
+ "date": "11 июля 2021",
+ "rows": [
+  {
+   "sec": 5206,
+   "label": "1:26:46",
+   "q": "В духовном мире семь ворот. Зачем они нужны?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Духовныймир"
+   ],
+   "source": "paraphrase"
+  },
+  {
+   "sec": 6072,
+   "label": "1:41:12",
+   "q": "Во время воспевания святых имён приходят покой и желание обнять всех, но потом я возвращаюсь в прежнее состояние. Как сохранить эти чувства и решимость практиковать регулярно, не боясь осуждения близких?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Харинама",
+    "Психология"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [],
+ "format": "Almost the whole recording is kirtan and Whisper noise with no speaker marks, and the first question is garbled so only his restatement of it could be used."
+}

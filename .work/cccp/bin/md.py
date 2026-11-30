@@ -1,8 +1,9 @@
 """Write cccp.md sections from .work/cccp/rows/<id>.json, in place.
 usage: md.py <repo>
 Every recording in progress.json with status 'written' gets its section: an existing section keeps its heading
-line exactly and has its row lines replaced; a missing one is inserted before the first older section (the
-2024 interview at the top is never moved). Slot after the separator: the name if it passed, else the context."""
+line exactly and has its row lines replaced; a missing one is inserted before the first older section. A section
+that is not in progress.json (the 2024 interview) keeps its lines as they are. Slot after the separator: the name
+if it passed, else the context. A row with an answer in brief ('a') gets it as an indented italic line below."""
 import json, re, sys
 R = sys.argv[1]
 W = f'{R}/.work/cccp'
@@ -16,14 +17,15 @@ def iso(d, m, y): return f'{int(y):04d}-{MON.index(m) + 1:02d}-{int(d):02d}'
 def row_md(vid, r):
     slot = r.get('name') or r.get('ctx')
     tags = ' '.join(f'[#{t}](#{t})' for t in r['tags'])
-    return f"* [{r['label']}](https://youtu.be/{vid}?t={r['sec']}s) — {'_' + slot + '_: ' if slot else ''}{r['q']} {tags}"
+    row = f"* [{r['label']}](https://youtu.be/{vid}?t={r['sec']}s) — {'_' + slot + '_: ' if slot else ''}{r['q']} {tags}"
+    return [row, f"  _{r['a']}_"] if r.get('a') else [row]
 
 
 lines = open(f'{R}/cccp.md', encoding='utf-8').read().split('\n')
-# split into preamble (front matter + first section) and sections [heading, body...]
+# split into the front matter and sections [heading, body...]
 idx = [i for i, l in enumerate(lines) if l.startswith('## ')]
-pre, secs = lines[:idx[1]], []
-for a, b in zip(idx[1:], idx[2:] + [len(lines)]):
+pre, secs = lines[:idx[0]], []
+for a, b in zip(idx, idx[1:] + [len(lines)]):
     m = HEAD.match(lines[a])
     if not m: sys.exit(f'unparsed heading at line {a + 1}: {lines[a]}')
     secs.append({'vid': m[1], 'date': iso(m[2], m[3], m[4]) if m[2] else '', 'lines': lines[a:b]})
@@ -33,7 +35,7 @@ for rec in plan:
     if rec.get('status') != 'written': continue
     vid = rec['id']
     d = json.load(open(f'{W}/rows/{vid}.json', encoding='utf-8'))
-    body = [row_md(vid, r) for r in sorted(d['rows'], key=lambda r: r['sec'])]
+    body = [l for r in sorted(d['rows'], key=lambda r: r['sec']) for l in row_md(vid, r)]
     if vid in have:
         s = have[vid]
         s['lines'] = [s['lines'][0], ''] + body + ['']

@@ -428,3 +428,35 @@ EPR_5BNE1lE 1:34:02 ?t=5642s: name rejected: «Женя»: not confirmed by a se
 Rzl8v3mpN2U 33:35 ?t=2015s: name accepted: reader «ещё вопрос от Александра» in both
 VkMhEPUS4EA (Слушатели курса Vegalife): no date in the title; the heading uses the upload date, 2 ноября 2020, which may differ from the recording date
 EPR_5BNE1lE (14/08/2020) and S8n3AzHiWtQ (04/01/2021): panel sessions; 7 and 4 rows answered by others were dropped (speaker marks only, not checked against audio)
+
+Batch 11:
+2cqwgtTaFmc 1:39:17 ?t=5957s: dropped (scout): fragmentary and speaker unclear; seems to ask whether Paramatma leaves the heart once Krishna/the holy name enters life
+2cqwgtTaFmc 1:41:26 ?t=6086s: dropped (scout): 'Он нейтральный, да?' referent unclear (Paramatma or Krishna), speaker unclear
+2cqwgtTaFmc 1:43:10 ?t=6190s: dropped (scout): speaker unclear; talk on the plane crash, fate and astrologers, the asker's question itself is not audible
+2cqwgtTaFmc 1:45:35 ?t=6335s: dropped (scout): question not audible, only his answer that the means (mantra) and the goal are both Krishna
+2cqwgtTaFmc 1:55:08 ?t=6908s: dropped (scout): only the fragment 'какой бог' audible; his following answer is about global conflicts, the question is not recoverable
+2cqwgtTaFmc 1:37:40 ?t=5860s: dropped (lead): follow-up about «она»; the asker's first question (who she is) is not in the Whisper text, only his reply | was: Может быть такое, что она в прошлом просто была христианкой?
+q-OcYuqdZyg 33:56 ?t=2036s: dropped (scout): asker's words reduced to fragments ("на", "если"); his answer shows a question about whether a shiksha guru must match the diksha guru's mood, but it is not audible and not restated
+q-OcYuqdZyg 39:16 ?t=2356s: dropped (scout): asker's follow-up on the same shiksha/diksha topic is garbled and has no clear question, likely a clarification of the earlier one
+q-OcYuqdZyg: no audience question found; no section written (ЧАСТЬ 1. 23/08/2022 Ответы на вопросы. Е.М. Чайтанья Чандра Чаран прабху. п. Ильский)
+m5bg5KqAmmI 47:55 ?t=2875s: dropped (scout): question about sleep and dreams not transcribed; only his answer is audible
+m5bg5KqAmmI 52:48 ?t=3168s: dropped (scout): question about dreaming of ancestors not transcribed; only his reply is audible
+m5bg5KqAmmI 53:15 ?t=3195s: dropped (scout): question about ahankara and the true self not transcribed; only 'хороший вопрос' and his answer heard
+m5bg5KqAmmI 56:58 ?t=3418s: dropped (scout): speaker unclear: 'Как растворить ложное эго?' may be an audience follow-up or his own restatement
+m5bg5KqAmmI 1:07:33 ?t=4053s: dropped (scout): speaker unclear: 'Что делать?' then his reply about service, question content not audible
+m5bg5KqAmmI 1:08:20 ?t=4100s: dropped (scout): question about commemorating deceased relatives not transcribed; only his answer heard
+m5bg5KqAmmI 1:09:17 ?t=4157s: dropped (scout): asker's words garbled, no clear question; his reply is about not needing an astrologer
+m5bg5KqAmmI 1:20:25 ?t=4825s: dropped (scout): question about initiation not transcribed; only his answer heard
+m5bg5KqAmmI 45:42 ?t=2742s: dropped (lead): the asker's ask is garbled («когда ты читаешь…»); «можно ли читать об этом» came from his answer «читать что хотите можете» | was: Мы говорили, как наши действия влияют на будущее и что не нужно подробно разбираться в карме. Можно ли читать об этом?
+0qt9xT6z0bI 0:00 ?t=0s: dropped (scout): recording opens mid-answer about criticism of devotees; the question was asked before the recording starts
+0qt9xT6z0bI 9:59 ?t=599s: dropped (scout): he answers about names of God and kinds of liberation (Brahman, Brahma's role); the asker's question is not audible
+BrfdUtzrGGk 0:02 ?t=2s: dropped (scout): recording opens on the tail of an answer (atmaha, merging into Brahman); the question was asked before the recording starts
+BrfdUtzrGGk 1:34 ?t=94s: name rejected: «Алена»: Whisper only; no captions, so no second recognizer (batch 11 accepts no names)
+BrfdUtzrGGk 4:50 ?t=290s: name rejected: «Нина Машкинцева»: Whisper only; no captions, so no second recognizer (batch 11 accepts no names)
+BrfdUtzrGGk 6:24 ?t=384s: name rejected: «Татьяна Корнаухова»: Whisper only; no captions, so no second recognizer (batch 11 accepts no names)
+Batch 11 = the seven recordings without Russian captions (2cqwgtTaFmc, VbVv5T7N_EQ, q-OcYuqdZyg, m5bg5KqAmmI, 0qt9xT6z0bI, dPJET640xlo, BrfdUtzrGGk): transcripts are mlx-whisper large-v3-turbo, not captions. No speaker marks: who asks was judged from content; rows where that was unclear were dropped. One recognizer only, so no names accepted; ctx and words were checked against the Whisper text only, not against audio.
+m5bg5KqAmmI 1:10:28 ?t=4228s: «тема снов» reads Whisper «тема сутненных слов» as «снов» (dreams were asked about at 2875 and 3168); inferred
+BrfdUtzrGGk 4:50 ?t=290s: the asker lists three parts of the income rule; the second («25 на сближение») is garbled, so the row names only the 50% to Krishna
+No speech in the Whisper text before minute 81 of dPJET640xlo, 77 of 2cqwgtTaFmc, 39 of m5bg5KqAmmI, 32 of q-OcYuqdZyg, 22 of VbVv5T7N_EQ: only filler over music (credit lines, repeated words); taken as kirtan, not checked against audio
+
+m5bg5KqAmmI 1:00:04 dropped by the coordinator after the batch: Whisper text of the asker is garbled («как Шива был Бог, считается, а тут я считаю, что он… элемент разрушения, и тут я не знаю»); the row's question «Как мне к нему относиться?» was inferred, not said. Topic: Shiva as God and as destruction.

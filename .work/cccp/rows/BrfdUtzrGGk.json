@@ -1,0 +1,65 @@
+{
+ "id": "BrfdUtzrGGk",
+ "heading": "Алматы",
+ "date": "11 августа 2020",
+ "rows": [
+  {
+   "sec": 94,
+   "label": "1:34",
+   "q": "Почему Абсолютная Истина есть сам Кришна, личность, а не какой-то закон или правда, которую Он утверждает?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Кришна",
+    "Философия"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 198,
+   "label": "3:18",
+   "q": "Как подниматься из гуны страсти в гуну благости, а не скатываться обратно в гуну невежества?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Гуны",
+    "Садхана"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 290,
+   "label": "4:50",
+   "q": "Как на практике применять наставление Шрилы Прабхупады о делении дохода, где 50% идёт Кришне?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Прабхупада",
+    "Работа",
+    "Благочестие"
+   ],
+   "source": "read"
+  },
+  {
+   "sec": 384,
+   "label": "6:24",
+   "q": "Правильно ли я понимаю, что у преданного не должно быть желания освобождения, только желание служить Кришне? От чего оно зависит: от практики, от общения с преданными?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Бхакти",
+    "Освобождение",
+    "Желания"
+   ],
+   "source": "read"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 2,
+   "why": "recording opens on the tail of an answer (atmaha, merging into Brahman); the question was asked before the recording starts",
+   "by": "scout"
+  }
+ ],
+ "format": "Whisper gives no speaker marks and the four questions are all notes read out by him, so the askers' wording is only as he reads it and a hall follow-up merges into the same note."
+}

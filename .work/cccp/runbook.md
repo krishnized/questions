@@ -36,3 +36,17 @@ State: `.work/cccp/progress.json` (`next`: batch 6 = events 75-89 of `$C/events.
 - 15 Agent calls per batch plus 15 hand-back messages. Ask for one-line replies only.
 - Printing whole checked files or full Whisper output. Pipe through `cut -c1-200` and print flagged rows only.
 - Reading long transcript windows. Keep them to 40-60 s, at 260 characters per line.
+
+## Recordings without captions (Whisper)
+Batch 11 (2026-11-29) ran the 7 recordings that had no `ru-orig`: 26 rows from 6 recordings, 20 drops, q-OcYuqdZyg empty, 461K scout tokens.
+- Input: the owner's mlx-whisper large-v3-turbo transcripts as `$C/subs/<id>.ru-orig.json3` in the caption shape, with a top-level `"source"` naming Whisper. tx2.py, check2.py, win2.py and verify/check.py read them unchanged.
+- Prepare: remove the ids from `progress.skipped` (prep skips known ids), write the events to `$C/events-bN.json` in events.json order, copy `bin/whisper.md` to `$C/whisper.md`, then `prep.py $C $R N 0 <count> $C/events-bN.json` (the optional sixth argument; events.json stays untouched). prep sees the `source` key, marks the recording `"source": "whisper"` and puts whisper.md after the scout file's header: no speaker marks, judge the speaker from content, drop as "speaker unclear" when in doubt, Whisper's invented filler is noise.
+- Skip steps 2 and 7. Names: one recognizer only, so `"accept": []`; after autoedit, replace the name reasons in `bN.json` (autoedit's text assumes captions plus a clip).
+- Review every row beside the transcript, not a sample: check2 tests ctx and words against the Whisper text only, and without `>>` its flags do not catch his words in a row.
+
+What went wrong:
+- Whisper keeps his words but loses or garbles many askers' turns: 18 of the 20 drops are such a turn or an unclear speaker, the other 2 are recordings that open mid-answer. Expect fewer rows per hour than from captions.
+- Scouts still put his words into rows: an opening question that was his (m5bg5KqAmmI 3720), an ask taken from his answer (m5bg5KqAmmI 2742), and a continuation that may be his (m5bg5KqAmmI 4553). The lead rewrote or dropped 8 of 28 rows.
+- tx2.py's kirtan collapse misses Whisper's spellings («Рамы», «Ари», «Аре Krishna») and its credit lines («Субтитры создавал DimaTorzok», «Редактор субтитров А. Семкин»): by a rough count 13-30% of the characters in six of the seven transcripts is filler, left in and covered by whisper.md. Five recordings have no speech before minute 22 to 81, taken as kirtan without listening.
+
+After the batch the coordinator read seven rows beside the Whisper text and dropped one more (m5bg5KqAmmI 1:00:04, its question was inferred from garbled words): 25 rows remain, 21 drops.

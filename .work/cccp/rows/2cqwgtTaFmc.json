@@ -1,0 +1,89 @@
+{
+ "id": "2cqwgtTaFmc",
+ "heading": "Вриндаван Парк",
+ "date": "13 июня 2025",
+ "rows": [
+  {
+   "sec": 4642,
+   "label": "1:17:22",
+   "q": "В «Ишопанишад» сказано: пусть тело сгорит дотла и «вспомни все мои жертвы». О чём здесь речь?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Упанишады",
+    "Смерть"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 5098,
+   "label": "1:24:58",
+   "q": "Как вы начинаете джапа-медитацию? Одни советуют настроиться, другие просить об успокоении ума.",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Джапа",
+    "Ум"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 5874,
+   "label": "1:37:54",
+   "q": "Перед джапой мы читаем мантру. Вы читаете её один раз или после каждого круга?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Джапа",
+    "Мантра"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 6401,
+   "label": "1:46:41",
+   "q": "Можем ли мы пребывать в сердце с Кришной, выполняя при этом внешние материальные обязанности?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Дхарма"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 5957,
+   "why": "fragmentary and speaker unclear; seems to ask whether Paramatma leaves the heart once Krishna/the holy name enters life",
+   "by": "scout"
+  },
+  {
+   "t": 6086,
+   "why": "'Он нейтральный, да?' referent unclear (Paramatma or Krishna), speaker unclear",
+   "by": "scout"
+  },
+  {
+   "t": 6190,
+   "why": "speaker unclear; talk on the plane crash, fate and astrologers, the asker's question itself is not audible",
+   "by": "scout"
+  },
+  {
+   "t": 6335,
+   "why": "question not audible, only his answer that the means (mantra) and the goal are both Krishna",
+   "by": "scout"
+  },
+  {
+   "t": 6908,
+   "why": "only the fragment 'какой бог' audible; his following answer is about global conflicts, the question is not recoverable",
+   "by": "scout"
+  },
+  {
+   "t": 5860,
+   "why": "follow-up about «она»; the asker's first question (who she is) is not in the Whisper text, only his reply",
+   "by": "lead",
+   "q": "Может быть такое, что она в прошлом просто была христианкой?"
+  }
+ ],
+ "format": "Whisper text has no speaker marks and the session is rapid back-and-forth chat with several women, so asker turns, his restatements and commentary on the plane crash are hard to separate, and some questions survive only as his answers."
+}

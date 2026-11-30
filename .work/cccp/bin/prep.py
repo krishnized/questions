@@ -1,16 +1,18 @@
 """Prepare one batch of Task B: scout files and progress entries.
-usage: prep.py <cccp dir> <repo> <batch no> <first event index> <count>
+usage: prep.py <cccp dir> <repo> <batch no> <first event index> <count> [<events file, default <cccp>/events.json>]
 For each event (events.json order): take the stream's captions, else the ЗАПИСЬ copy's; skip (and record) when
 neither has captions or when it duplicates a recording already planned (same date, >50% shared 8-word shingles).
 Writes scout/<id>.txt = brief2.md + tags + header + compact transcript (tx2.py), and adds the recording to
-progress.json with a drafted heading (rule 3) and status 'scouting'."""
+progress.json with a drafted heading (rule 3) and status 'scouting'. A transcript whose json3 names a Whisper
+'source' (audio transcribed locally, no captions) gets whisper.md after the header and 'source': 'whisper'."""
 import json, os, re, subprocess, sys, glob
 sys.path.insert(0, os.path.dirname(__file__))
 from j3 import words
 C, R, B, a, n = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), int(sys.argv[5])
+EV = sys.argv[6] if len(sys.argv) > 6 else f'{C}/events.json'
 W = f'{R}/.work/cccp'
 MON = 'января февраля марта апреля мая июня июля августа сентября октября ноября декабря'.split()
-ev = json.load(open(f'{C}/events.json', encoding='utf-8'))[a:a + n]
+ev = json.load(open(EV, encoding='utf-8'))[a:a + n]
 prog = json.load(open(f'{W}/progress.json', encoding='utf-8'))
 known = {r['id'] for r in prog['recordings']} | {x['id'] for x in prog.get('skipped', [])}
 meta = {l.split('\t')[0]: l.rstrip('\n').split('\t') for l in open(f'{C}/subs/meta.tsv', encoding='utf-8')}
@@ -57,14 +59,17 @@ for e in ev:
     tx = subprocess.run([sys.executable, '-I', f'{C}/bin/tx2.py', C, vid], capture_output=True, text=True, check=True).stdout
     body = open(f'{C}/tx2/{vid}.txt', encoding='utf-8').read()
     nl = body.count('\n')
+    asr = 'whisper' in json.load(open(caps(vid), encoding='utf-8')).get('source', '').lower()
     os.makedirs(f'{C}/scout', exist_ok=True)
-    head = f"Video {vid}. Title: {e['title']}. Length {secs // 3600}:{secs % 3600 // 60:02d}:{secs % 60:02d}.\n\n## Transcript\n\n"
+    head = (f"Video {vid}. Title: {e['title']}. Length {secs // 3600}:{secs % 3600 // 60:02d}:{secs % 60:02d}.\n\n"
+            + (open(f'{C}/whisper.md', encoding='utf-8').read().strip() + '\n\n' if asr else '') + "## Transcript\n\n")
     open(f'{C}/scout/{vid}.txt', 'w', encoding='utf-8').write(brief + head + body)
     rec = {'id': vid, 'secs': secs, 'title': e['title'], 'heading': heading(e['title']), 'date': f'{int(dd)} {MON[int(m) - 1]} {y}',
            'iso': d, 'alt': e['alt'] if vid == e['id'] else e['id'], 'caps': os.path.basename(caps(vid)), 'status': 'scouting', 'batch': B,
-           'tx_lines': nl, 'tx_chars': len(body)}
+           'tx_lines': nl, 'tx_chars': len(body), **({'source': 'whisper'} if asr else {})}
     new.append(rec)
-    print(f"{vid} {rec['date']:>18} {secs // 60:4d} min {nl:4d} lines {len(body):6d} ch | {rec['heading']}" + ('  !! >2000 lines' if nl >= 2000 else ''))
+    print(f"{vid} {rec['date']:>18} {secs // 60:4d} min {nl:4d} lines {len(body):6d} ch | {rec['heading']}" + (' | whisper' if asr else '')
+          + ('  !! >2000 lines' if nl >= 2000 else ''))
 prog['recordings'] += new
 json.dump(prog, open(f'{W}/progress.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('batch', B, 'recordings', len(new), 'skipped so far', len(prog.get('skipped', [])))

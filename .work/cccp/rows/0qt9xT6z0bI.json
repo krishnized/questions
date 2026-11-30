@@ -1,0 +1,55 @@
+{
+ "id": "0qt9xT6z0bI",
+ "heading": "«Критика», Алматы",
+ "date": "17 ноября 2021",
+ "rows": [
+  {
+   "sec": 223,
+   "label": "3:43",
+   "q": "Чего нам избегать в дальнейшем, чтобы не покинуть ИСККОН?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "ИСККОН",
+    "Садхана"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 445,
+   "label": "7:25",
+   "q": "Сказано, что поклоняющиеся предкам будут предками, а Господь говорит: поклоняйся Мне, и будешь со Мной. Как правильно понимать нашу зависимость от предков?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Смерть",
+    "Семья"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 823,
+   "label": "13:43",
+   "q": "О каком достоинстве идёт речь, что это за достоинство?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Философия"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 0,
+   "why": "recording opens mid-answer about criticism of devotees; the question was asked before the recording starts",
+   "by": "scout"
+  },
+  {
+   "t": 599,
+   "why": "he answers about names of God and kinds of liberation (Brahman, Brahma's role); the asker's question is not audible",
+   "by": "scout"
+  }
+ ],
+ "format": "Whisper output has no speaker marks and the asker's lines run together with his answers, so the middle of the first question and the source passage of the third were guessed around rather than heard, and about two thirds of the recording is kirtan noise."
+}

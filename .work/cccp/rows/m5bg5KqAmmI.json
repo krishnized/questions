@@ -1,0 +1,145 @@
+{
+ "id": "m5bg5KqAmmI",
+ "heading": "«Духовные технологии», Алматы",
+ "date": "10 декабря 2021",
+ "rows": [
+  {
+   "sec": 2429,
+   "label": "40:29",
+   "q": "Некоторые занимаются йогой, асанами и другими техниками и называют это духовной практикой. Так ли это?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Религии"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3440,
+   "label": "57:20",
+   "q": "Почему трудно предаться гуру? Я как будто всё в жизни знаю сама и не могу предаться, хотя ваши лекции мне по душе.",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Гуру",
+    "Майя"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3548,
+   "label": "59:08",
+   "q": "Раньше я воспринимала свой ум как нечто божественное, а сейчас чувствую постоянное недовольство. Почему так?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Ум",
+    "Психология"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3720,
+   "label": "1:02:00",
+   "q": "Тот, кто приходит во сне, сам принимает решение прийти? Гуру ходит по ночам по ученикам?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Гуру",
+    "Сны"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 3801,
+   "label": "1:03:21",
+   "q": "Вы говорили, что на определённой стадии познания человеку помогает астрология. Многие учителя с последователями практикуют энергетические знания: как это соотносится со стадиями познания?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Мистицизм",
+    "Религии"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 4228,
+   "label": "1:10:28",
+   "q": "Мне интересна тема снов. Это реальность?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Сны",
+    "Тонкое-тело"
+   ],
+   "source": "asker"
+  },
+  {
+   "sec": 4553,
+   "label": "1:15:53",
+   "q": "Люди приходят в практику со своим эго, многие в ней не уверены, и можно кого-то обидеть. Как сохранить этот баланс в духовной практике?",
+   "ctx": null,
+   "name": null,
+   "tags": [
+    "Садхана",
+    "Этикет"
+   ],
+   "source": "asker"
+  }
+ ],
+ "dropped": [
+  {
+   "t": 2875,
+   "why": "question about sleep and dreams not transcribed; only his answer is audible",
+   "by": "scout"
+  },
+  {
+   "t": 3168,
+   "why": "question about dreaming of ancestors not transcribed; only his reply is audible",
+   "by": "scout"
+  },
+  {
+   "t": 3195,
+   "why": "question about ahankara and the true self not transcribed; only 'хороший вопрос' and his answer heard",
+   "by": "scout"
+  },
+  {
+   "t": 3418,
+   "why": "speaker unclear: 'Как растворить ложное эго?' may be an audience follow-up or his own restatement",
+   "by": "scout"
+  },
+  {
+   "t": 4053,
+   "why": "speaker unclear: 'Что делать?' then his reply about service, question content not audible",
+   "by": "scout"
+  },
+  {
+   "t": 4100,
+   "why": "question about commemorating deceased relatives not transcribed; only his answer heard",
+   "by": "scout"
+  },
+  {
+   "t": 4157,
+   "why": "asker's words garbled, no clear question; his reply is about not needing an astrologer",
+   "by": "scout"
+  },
+  {
+   "t": 4825,
+   "why": "question about initiation not transcribed; only his answer heard",
+   "by": "scout"
+  },
+  {
+   "t": 2742,
+   "why": "the asker's ask is garbled («когда ты читаешь…»); «можно ли читать об этом» came from his answer «читать что хотите можете»",
+   "by": "lead",
+   "q": "Мы говорили, как наши действия влияют на будущее и что не нужно подробно разбираться в карме. Можно ли читать об этом?"
+  },
+  {
+   "t": 3604,
+   "why": "Whisper text of the asker is garbled («как Шива был Бог, считается, а тут я считаю, что он… элемент разрушения, и тут я не знаю»); the row's question «Как мне к нему относиться?» was inferred, not said. Topic: Shiva as God and as destruction.",
+   "by": "coordinator"
+  }
+ ],
+ "format": "Whisper gives no speaker marks and several askers' voices are missing or garbled, so some rows are cautious readings of implicit questions and several questions are only known from his replies."
+}

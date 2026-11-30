@@ -20,20 +20,41 @@ norm = lambda s: re.sub(r'[^а-яa-z0-9 ]', ' ', s.lower().replace('ё', 'е'))
 stem = lambda w: w[:5]
 start = next(i for i, l in enumerate(lines) if '9dtnjwUMPa8' in l and l.startswith('## '))
 vid, cap, n, bad, low, prev = None, None, 0, [], [], -1
+OWN = {'NTBed78dqdc'}   # the owner's own section: his answer wording is kept as he wrote it
+ANS = re.compile(r'^  _(.+)_$')
+pend, na, alow = None, 0, []
+def answer(until):
+    # the answer in brief must rest on the captions between its question and the next one
+    global pend
+    if pend and cap:
+        i, a, t = pend
+        win = norm(' '.join(x for s, x in cap if t - 15 <= s <= (until + 10 if until else t + 900)))
+        ws = {stem(w) for w in norm(a).split() if len(w) >= 5}
+        if ws and sum(1 for w in ws if w in win) / len(ws) < 0.6: alow.append((i, vid, a[:80]))
+    pend = None
 names, tagc, sent = [], {}, {}
 for i, l in enumerate(lines[start:], start + 1):
     if l.startswith('## '):
+        answer(None)
         h = HEAD.match(l)
         if not h: bad.append((i, 'heading', l[:80])); continue
         vid, cap, prev = h.group(2), caps(h.group(2)), -1
         if cap is None: bad.append((i, 'no captions on disk', vid))
         continue
     if not l.strip(): continue
+    a = ANS.match(l)
+    if a:
+        na += 1
+        if prev < 0 or pend: bad.append((i, 'answer line without its question', l[:60]))
+        if vid not in OWN and '—' in a[1]: bad.append((i, 'em-dash in answer', a[1][:60]))
+        if len(a[1]) > 260 or '_' in a[1]: bad.append((i, 'answer length or emphasis', len(a[1])))
+        pend = (i, a[1], prev); continue
     r = ROW.match(l)
     if not r: bad.append((i, 'row format', l[:90])); continue
     n += 1
     label, rid, t, name, text, tags = r.groups()
     t = int(t)
+    answer(t)
     if rid != vid: bad.append((i, 'video id differs from heading', rid))
     if secs(label) != t: bad.append((i, 'label and t differ', f'{label} {t}'))
     if t <= prev: bad.append((i, 'not ascending', label))
@@ -56,7 +77,9 @@ for i, l in enumerate(lines[start:], start + 1):
         ratio = hit / max(1, len(ws))
         if ratio < 0.5: low.append((round(ratio, 2), vid, label, text[:70]))
         if cap[-1][0] < t: bad.append((i, 'time after end of captions', label))
-print(n, 'rows;', len(vocab), 'tags in vocabulary')
+answer(None)
+print(n, 'rows;', na, 'answers;', len(vocab), 'tags in vocabulary')
+print('answers resting on under 60% of their word stems:', len(alow)); [print('  ', b) for b in alow]
 print('problems:', len(bad)); [print('  ', b) for b in bad]
 print('sentences per row:', dict(sorted(sent.items())))
 print('names:', names)

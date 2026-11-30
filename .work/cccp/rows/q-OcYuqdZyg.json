@@ -1,0 +1,19 @@
+{
+ "id": "q-OcYuqdZyg",
+ "heading": "Ильский, часть 1",
+ "date": "23 августа 2022",
+ "rows": [],
+ "dropped": [
+  {
+   "t": 2036,
+   "why": "asker's words reduced to fragments (\"на\", \"если\"); his answer shows a question about whether a shiksha guru must match the diksha guru's mood, but it is not audible and not restated",
+   "by": "scout"
+  },
+  {
+   "t": 2356,
+   "why": "asker's follow-up on the same shiksha/diksha topic is garbled and has no clear question, likely a clarification of the earlier one",
+   "by": "scout"
+  }
+ ],
+ "format": "The first 32 minutes are kirtan with Whisper filler, and the only speech (host intro, then his answer on shiksha vs diksha gurus) has the asker's question lost in the recording's first seconds of speech."
+}
