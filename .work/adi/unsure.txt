@@ -1,0 +1,36 @@
+## batch 1
+NpsDR1KyQKY 1:13:47 scout: asker inaudible: only a follow-up report on the Ukrainian Bhagavatam translation work is heard, the question itself is in a gap before it
+NpsDR1KyQKY 1:00:15 lead: who says «на Ютубе? Наверное» and «как он называется? Не помню» is unclear without speaker marks; a practical aside (where to watch a cartoon) :: Один преданный сделал мультфильм о Кришне, название я не помню. Где его можно посмотреть?
+note: Ukrainian transcripts (Whisper, lang uk): rows translated into Russian by the scout, every row read by the lead beside the transcript and corrected where the translation drifted (q of 3205, 3207, 3689; a of 3205, 3660, 3207, 3689, 3498, 3519).
+note: 90A7AW0VkZY 3660: q keeps the asker's «он» (Дакша is named only in his answer and the verse).
+note: OkUeL8xXorA 3498 and 3519: one asker, two unrelated questions in one turn, answered in order: kept as two rows.
+## batch 2
+hnvvbc_Ynhg 49:49 scout: asker inaudible: host calls for questions at 2973, silence in the text, then his reply on the mind and intelligence starts at 2989
+hnvvbc_Ynhg 51:46 scout: asker inaudible: his reply on expectations as an obstacle to contentment starts mid-conversation after a 35-second gap
+23bKLZiMWOs 52:17 scout: asker inaudible: host calls for questions at 3098, his reply on the danger of the Vedas starts at 3137 with a garbled opening phrase
+23bKLZiMWOs 52:47 scout: asker inaudible: reply about bhakti in all religions may answer a new question about other religions or may simply continue the previous answer
+23bKLZiMWOs 58:07 scout: asker inaudible: only the fragment 'Тонкое тело.' is audible, his reply about the brain and consciousness starts at 3508
+ooOYXiX3pV4 58:09 scout: asker inaudible: only the fragment 'В чем? Погланяться и склоняться.' survives, likely a garbled question about worship (upasana), his reply follows at once
+ooOYXiX3pV4 1:02:14 scout: speaker unclear: a comment quoting a purport to Gita 11 about the plan of Krishna, possibly a listener, no question to him audible, 'Да.' at 3800 looks like his confirmation
+ooOYXiX3pV4 1:04:20 scout: asker inaudible: his reply starts mid-sentence about mercy in the Damodarashtaka after a 60-second gap with only a stray caption line
+9IAWQfOCSxw 1:22:49 scout: asker inaudible: his 'Можно сказать, да.' answers something unheard after a 44-second gap, then he moves on to a personal story
+note: Russian 2016/2018 hall recordings: Whisper lost the askers. Of 8 questions the scouts saw asked, 7 are dropped because only his answer is in the transcript (gaps of 16-60 s, or a fragment such as «Тонкое тело.»): read by the lead at hnvvbc_Ynhg 2973/3106, 23bKLZiMWOs 3098/3487, ooOYXiX3pV4 3460.
+## batch 3
+EaWncjAfpNE 46:35 scout: asker inaudible: only his answer is heard (sambandha, abhidheya, prayojana and a remark by another prabhu)
+EaWncjAfpNE 58:07 scout: asker inaudible: only a journalist's Russian preface is heard (she put him a question the day before); the question itself is missing
+EaWncjAfpNE 1:12:15 scout: speaker unclear: 'do you chant and the mind runs away?' may be his own rhetorical question inside the answer
+EaWncjAfpNE 1:24:50 scout: follow-up saying his advice is too abstract and asking for concrete actions and hours; asker unknown, same point pressed, then turns into a group exercise
+elsQaMA_9B0 31:50 scout: asker inaudible: possibly a question on the story's origin; only his remark (folk tale from Vrindavan, no known source) is heard
+elsQaMA_9B0 32:55 scout: asker inaudible: only garbled fragments at 1975 and 2002; his answer starts at 2039
+elsQaMA_9B0 55:39 scout: asker inaudible: only a stray word; his answer (clench teeth, slow thinking) follows at 3348
+note: Ukrainian rows read by the lead beside the transcript: EaWncjAfpNE 3072, 3282, 4298 (his 1993 crisis with Niranjana Swami confirmed at 4709-4818), elsQaMA_9B0 2898 (question half garbled; the audible half kept). Answers of 3072, 3282, 2898 rewritten closer to his words.
+## batch 4
+gr-I4wAISbE 26:30 scout: asker inaudible: only his answer 'Для кого плохо?' and a story about a critic show that something was asked
+gr-I4wAISbE 41:11 scout: asker inaudible: after a host handover only 'спасибо' is audible, then his answer about an expensive car and duties
+gr-I4wAISbE 47:26 scout: asker inaudible: only his answer about stability and a bicycle shows that something was asked
+gr-I4wAISbE 22:58 lead: asker inaudible: 25 s gap after his «Вопросы, комментарии, дополнения?»; the line read as the question is his own narration («в своё время … выискивал, кто же гопи Баларамы») running into his answer :: Кто гопи Баларамы? Есть описания, где Баларама приезжает во Вриндаван и танцует с гопи, переживающими разлуку с Кришной, будто с теми же самыми?
+uf3t1Bm2QoE 1:00:24 scout: asker inaudible: the question at 3624 is garbled; the mixed-language line at 3665 may be his restatement but the actual question cannot be read
+Mb9sMeO7k9k 1:03:41 scout: asker inaudible: the question after the handover to the last asker is garbled; only his Gopi Parananda story about loving one's son as a part of Krishna is clear
+Mb9sMeO7k9k 55:54 lead: the etymology of the Ukrainian word «невігластво», answered from a dictionary; cannot be written in Russian without the Ukrainian word, and the answer read from the dictionary is half garbled :: Что значит слово «невежество»? Какова его этимология?
+note: Russian rows read by the lead beside the transcript: all 8 of batch 4. ZEg1Xi8U2rw 3266 folds the asker's follow-up at 3517 into the row (same point pressed).
+note: ZEg1Xi8U2rw 3964 answer set to null: who answers is unclear: after the question, his voice and a listener's comment on «женщина майя для мужчин» run together without speaker marks

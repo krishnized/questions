@@ -1,0 +1,18 @@
+{
+ "id": "Mb9sMeO7k9k",
+ "rows": [
+  {
+   "sec": 3491,
+   "label": "58:11",
+   "q": "Как практиковать сострадание к тараканам и мышам?",
+   "ctx": null,
+   "tags": [
+    "Животные"
+   ],
+   "a": "Уважение и сострадание к ним нужно проявлять заранее: поддерживать чистоту, всё сухим и вытертым, без остатков пищи, и обрабатывать лекарством щели и отверстия, через которые они лезут.",
+   "a_at": 3780,
+   "source": "asker"
+  }
+ ],
+ "format": "The etymology answer is read from a dictionary in half Ukrainian with broken captions, and the last question is too garbled to read."
+}

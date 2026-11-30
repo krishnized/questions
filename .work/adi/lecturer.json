@@ -4,12 +4,52 @@
  "listing": "yt/lists/adi.tsv",
  "strip": [
   [
-   "^\\s*Ади[- ]?Пуруша\\s+прабху\\s*[-–.]?\\s*",
+   "(?i)\\s*\\.?\\s*(?:Е\\.\\s?М\\.\\s*)?Ади[- ]?Пуруша?м?\\s+(?:прабху|пр)\\b\\.?\\s*[-–]?\\s*",
+   " "
+  ],
+  [
+   "\\s*\\b\\d{1,2} \\d{2} \\d{4}\\s*$",
    ""
   ],
   [
-   "\\.\\s*Днепр\\b",
+   "\\bШБ (\\d+) (\\d+) (\\d+)",
+   "ШБ \\1.\\2.\\3"
+  ],
+  [
+   "\\bШБ\\b",
+   "Шримад-Бхагаватам"
+  ],
+  [
+   "Шрима[дт] Бхагаватам",
+   "Шримад-Бхагаватам"
+  ],
+  [
+   "Бхагавад Гита",
+   "Бхагавад-гита"
+  ],
+  [
+   "Чайтанья Чаритамрита",
+   "Чайтанья-чаритамрита"
+  ],
+  [
+   "\\s*\\(\\s*часть (\\d+)\\s*\\)\\s*",
+   ", часть \\1, "
+  ],
+  [
+   "\\s*\\bЧасть (\\d+)\\.?",
+   ", часть \\1"
+  ],
+  [
+   "(\\d)\\.(?=[\\s,]|$)",
+   "\\1"
+  ],
+  [
+   "\\s*\\.?\\s+Днепр\\b",
    ", Днепр"
+  ],
+  [
+   "^\\s*,?\\s*Днепр\\s*$",
+   "Лекция, Днепр"
   ]
  ],
  "front": [
@@ -17,5 +57,6 @@
   "author: Ади Пуруша Прабху",
   "youtube: https://www.youtube.com/@iskcondnipro"
  ],
- "note": "His 2021 lectures are in Ukrainian (each transcript says its language in `lang`). Rows are written in Russian: the question and his answer translated, in the Russian Vaishnava vocabulary of the other pages."
+ "note": "His 2021 lectures are in Ukrainian (each transcript says its language in `lang`). Rows are written in Russian: the question and his answer translated, in the Russian Vaishnava vocabulary of the other pages. Titles carry the date (heading() reads it) or none: no upload dates are known (audio jobs write no meta.tsv), so \"undated\": true; .work/adi/hand.py dates the one title heading() cannot read («23 07 2016»).",
+ "undated": true
 }

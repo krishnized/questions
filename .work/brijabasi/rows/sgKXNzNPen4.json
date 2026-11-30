@@ -1,0 +1,19 @@
+{
+ "id": "sgKXNzNPen4",
+ "rows": [
+  {
+   "sec": 3166,
+   "label": "52:46",
+   "q": "Почему Драупади не захотела стать женой Кришны?",
+   "ctx": null,
+   "tags": [
+    "Махабхарата",
+    "Духовныймир"
+   ],
+   "a": "Предысторию не знает, но Драупади вечная спутница Пандавов, и желания стать женой Кришны у неё не возникает: она полностью удовлетворена своим положением, как Рукмини.",
+   "a_at": 3176,
+   "source": "asker"
+  }
+ ],
+ "format": "A single short question whose answer runs on into a general point about eternal spouses, so the cut between answer and farewell is a judgement."
+}

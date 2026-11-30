@@ -1,0 +1,6 @@
+## This channel: Whisper transcripts, two languages
+
+The transcripts below are made by Whisper from the audio, not YouTube captions. They have no speaker marks at all. His words come through well; the listeners' words are often garbled or missing. A row needs the asker's question audible in the transcript. When only his answer shows that something was asked (the question itself is missing or too garbled to read), write no row: put it in `dropped` with a why that begins «asker inaudible». Never rebuild a question from his answer. `first` stays exactly as in the transcript, in its language.
+
+Часть расшифровок на украинском языке. Вопрос и ответ пишите по-русски, в переводе: точно по смыслу, без добавлений, в той вайшнавской лексике, которая принята в русских изданиях (преданное служение, преданный, Верховная Личность Бога, духовный учитель, святое имя). Украинские слова в строке не оставляйте.
+
