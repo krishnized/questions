@@ -6,6 +6,7 @@ avatar: cccp.jpg
 youtube: https://www.youtube.com/@ahakimovlive
 site: https://www.ahakimov.com
 support: https://www.ahakimov.com/donation.html
+lead: true
 ---
 
 ## [Шримад-Бхагаватам 1.3.28, Вриндаван Парк](https://youtu.be/TtOxWDoOquc) 28 ноября 2026

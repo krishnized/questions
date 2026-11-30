@@ -17,6 +17,7 @@
   "photo_url: https://commons.wikimedia.org/wiki/File:Бхакти_Вигьяна_Госвами.jpg",
   "youtube: https://www.youtube.com/@bhaktivijnana",
   "site: https://goswami.ru",
-  "support: https://goswami.ru/support"
+  "support: https://goswami.ru/support",
+  "lead: true"
  ]
 }

@@ -31,6 +31,13 @@
 
     h2 { margin: 3.25rem 0 .9rem; font: 400 2.1rem/1.2 var(--serif); }
     li a.q { grid-template-columns: minmax(0, 1fr) auto; padding: .85rem 0; }
+    /* The second line of lecturers opens in place: a quiet control, like a sidebar item, its arrow saying which way it goes */
+    .more > summary { display: inline-block; margin-top: .9rem; color: var(--mute); font-size: .95rem; cursor: pointer; list-style: none; }
+    .more > summary::-webkit-details-marker { display: none; }
+    .more > summary::after { content: " ↓"; }
+    .more[open] > summary::after { content: " ↑"; }
+    .more > summary:hover { color: var(--ink); }
+    .more > ul { margin-top: .9rem; }
     /* To the page of all the frequent questions: a quiet link, like a sidebar item */
     .all { display: inline-block; margin-top: .9rem; color: var(--mute); font-size: .95rem; text-decoration: none; }
     .all:hover { color: var(--ink); }
@@ -44,7 +51,7 @@
     .search input::placeholder { color: #767676; }
     .search output { flex: none; color: var(--mute); font-size: .95rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
     [hidden] { display: none !important; }
-    .searching > ul, .searching > ol, .searching > h2, .searching > .all { display: none; }
+    .searching > ul, .searching > ol, .searching > h2, .searching > .all, .searching > .more { display: none; }
     .hits h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 2rem 0 0; padding-bottom: .5rem; border-bottom: 1px solid var(--line); font: 400 1.75rem/1.2 var(--serif); }
     .hits h3 a { color: var(--blue); text-decoration: none; }
     .hits h3 a:hover { text-decoration: underline; text-underline-offset: .22em; text-decoration-thickness: 1px; }
@@ -98,7 +105,8 @@
       <output></output>
     </label>
     <div class="hits" hidden></div>
-    <ul>
+    {%- comment -%} The first line: pages with `lead: true` and the pinned one. The others open under «Другие авторы». {%- endcomment -%}
+    {%- assign line1 = "" -%}{%- assign line2 = "" -%}{%- assign n2 = 0 -%}
     {%- capture nl %}
 {% endcapture -%}
     {%- assign h2 = nl | append: "## " -%}
@@ -136,13 +144,25 @@
         {%- assign rest = n | modulo: 1000 | prepend: "00" | slice: -3, 3 -%}
         {%- capture n %}{{ n | divided_by: 1000 }}&#8239;{{ rest }}{% endcapture -%}
       {%- endif %}
+      {%- capture item %}
       <li><a href="{{ p.url | remove_first: '/' | remove: '.html' }}">
         {% if p.avatar %}<img class="avatar" src="{{ p.avatar }}" alt="">{% else %}<span class="avatar" aria-hidden="true">{{ p.author | slice: 0 }}</span>{% endif %}
         <span><span class="name">{{ p.author }}</span>{% if p.aka %}<span class="aka">{{ p.aka }}</span>{% endif %}</span>
         <span class="count">{{ videos }} {{ p.units | default: "видео" }}, {{ n }} {{ word }}</span>
       </a></li>
+      {%- endcapture -%}
+      {%- if p.lead or p.pin -%}{%- assign line1 = line1 | append: item -%}
+      {%- else -%}{%- assign line2 = line2 | append: item -%}{%- assign n2 = n2 | plus: 1 -%}{%- endif -%}
     {%- endfor %}
+    <ul>{{ line1 }}
     </ul>
+    {%- if n2 > 0 %}
+    <details class="more">
+      <summary>Другие авторы: {{ n2 }}</summary>
+      <ul>{{ line2 }}
+      </ul>
+    </details>
+    {%- endif %}
     {%- comment -%} The page that lists `questions` in its front matter is the list of frequent questions. {%- endcomment -%}
     {%- assign top = site.pages | where_exp: "p", "p.questions" | first -%}
     {%- if top %}
@@ -165,7 +185,7 @@
     const el = (tag, cls, text = '') => Object.assign(document.createElement(tag), { className: cls, textContent: text });
     const plural = n => { const d = n % 10, h = n % 100; return d === 1 && h !== 11 ? 'вопрос' : d >= 2 && d <= 4 && (h < 12 || h > 14) ? 'вопроса' : 'вопросов'; };
     const PER = 5;        // rows shown per lecturer; the rest are one click away on his own page
-    const authors = [...main.querySelectorAll(':scope > ul a')].map(a => ({ href: a.getAttribute('href'), name: a.querySelector('.name').textContent, rows: null }));
+    const authors = [...main.querySelectorAll(':scope > ul a, :scope > .more > ul a')].map(a => ({ href: a.getAttribute('href'), name: a.querySelector('.name').textContent, rows: null }));
     box.hidden = false;
 
     // One row of a lecturer's page as text: time link, question, asker, answer in brief, tags (the same reading as the page's own script)

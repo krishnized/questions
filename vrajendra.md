@@ -7,6 +7,7 @@ youtube: https://www.youtube.com/@vrajendraru
 site: http://vrajendra.ru/
 ask: http://vrajendra.ru/vopros/
 support: http://vrajendra.ru/contacts/#donate
+lead: true
 ---
 
 ## [Выпуск 212](https://youtu.be/uHdd1VuOEQo) 27 ноября 2026
