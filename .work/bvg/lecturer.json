@@ -1,0 +1,22 @@
+{
+ "who": "Бхакти Вигьяна Госвами",
+ "address": "Махарадж, Гуру Махарадж, Гурудев, Госвами Махарадж",
+ "listing": "yt/lists/bvg-videos-all.tsv",
+ "strip": [
+  "^[_.]\\d+\\b",
+  "(?:\\s*[-.]\\s*(?:Шрила\\s+)?(?:Бхакти\\s+Вигьяна\\s+Госвами|БВ\\s+Госвами|БВГ|Bhakti\\s+Vijnana\\s+Goswami))+\\s*$",
+  "(?<=- )(?:Шрила\\s+)?(?:Бхакти\\s+Вигьяна\\s+Госвами|БВ\\s+Госвами|БВГ|Bhakti\\s+Vijnana\\s+Goswami),\\s*",
+  "(?:,|\\s+и)\\s+(?:Шрила\\s+)?(?:Бхакти\\s+Вигьяна\\s+Госвами|БВ\\s+Госвами|БВГ|Bhakti\\s+Vijnana\\s+Goswami)\\s*$"
+ ],
+ "front": [
+  "title: Ответы на вопросы",
+  "author: Бхакти Вигьяна Госвами",
+  "aka: Вадим Тунеев",
+  "avatar: bvg.jpg",
+  "photo: Ananda Govinda Dasa, CC BY-SA 3.0",
+  "photo_url: https://commons.wikimedia.org/wiki/File:Бхакти_Вигьяна_Госвами.jpg",
+  "youtube: https://www.youtube.com/@bhaktivijnana",
+  "site: https://goswami.ru",
+  "support: https://goswami.ru/support"
+ ]
+}

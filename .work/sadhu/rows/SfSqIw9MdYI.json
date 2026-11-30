@@ -1,0 +1,19 @@
+{
+ "id": "SfSqIw9MdYI",
+ "rows": [
+  {
+   "sec": 1253,
+   "label": "20:53",
+   "q": "Как психолог замечаю: у нас в Дагестане не говорят на равных, только назидательно, как взрослый с ребёнком. Что вы об этом скажете?",
+   "ctx": "Психолог из Дагестана",
+   "tags": [
+    "Психология",
+    "Общество"
+   ],
+   "a": "Назидательность идёт от зависти и комплекса неполноценности, а ещё от формализма: люди не обсуждают смысл общих дел, а обсуждая его, становятся равными, как соратники.",
+   "a_at": 1279,
+   "source": "asker"
+  }
+ ],
+ "format": "A host interview: the host's own questions mostly fall into caption gaps, and the one turn that reads as an asker states a problem without a stated question."
+}

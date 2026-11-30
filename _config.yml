@@ -14,8 +14,8 @@ defaults:
 exclude:
   - objections.md
   - todo.md
-  - bvg.md
   - readme.md
+  - CLAUDE.md
   - package.json
   - Gemfile
   - Gemfile.lock

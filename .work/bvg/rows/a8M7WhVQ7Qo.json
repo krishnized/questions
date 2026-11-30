@@ -1,0 +1,19 @@
+{
+ "id": "a8M7WhVQ7Qo",
+ "rows": [
+  {
+   "sec": 5040,
+   "label": "1:24:00",
+   "q": "Всё сказанное верно, но до этого надо дорасти. Я пытался вдохновить других, никто не вдохновился: мы слушаем, а потом живём, как жили?",
+   "ctx": null,
+   "tags": [
+    "Садхана",
+    "Проповедь"
+   ],
+   "a": "Не совсем так: услышанное как следует оставляет отпечаток, который потихоньку меняет жизнь изнутри. Духовные самскары со временем уничтожают все остальные, надо дать им поработать.",
+   "a_at": 5082,
+   "source": "asker"
+  }
+ ],
+ "format": "The asker only complains and the question is implied, so q is rebuilt from his words plus the lecturer's restatement, and a detail about a past lecture is too garbled to keep."
+}
