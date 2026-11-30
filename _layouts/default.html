@@ -40,6 +40,8 @@
     /* A long title is cut at two lines; the link's tooltip has it whole */
     aside span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; text-wrap: pretty; }
     aside a.active { color: var(--ink); font-weight: 600; }
+    /* A group of sections (a book): its name above them, leading to its heading in the text */
+    aside .group { margin-top: 1.1rem; color: var(--ink); font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; }
     aside a.active::before { content: ""; position: absolute; left: .8rem; top: .55rem; bottom: .55rem; width: 3px; background: var(--blue); }
     /* Shown once the header is out of sight. Above the sections: each is a stacking context of its own while off-screen ones are skipped */
     .top { position: fixed; z-index: 2; left: calc(var(--side) + 1.25rem); bottom: 1rem; display: flex; gap: .5rem; }
@@ -84,6 +86,8 @@
     .content h2 a { text-decoration-line: none; }
     .content h2 a:hover { text-decoration-line: underline; }
     .content h2 time { margin-left: auto; font: .95rem var(--sans); color: var(--mute); white-space: nowrap; }
+    .content h1 { margin: 3.5rem 0 .2rem; font-size: 2.7rem; line-height: 1.05; }
+    .content h1:first-child { margin-top: 2.5rem; }
     .content h3 { margin: 1.5rem 0 .5rem; font-size: 1.15rem; }
     .content ul { list-style: none; margin: 0; padding: 0; }
     .content img { max-width: 100%; height: auto; }
@@ -138,6 +142,7 @@
       .actions { margin-left: 0; width: 100%; gap: 1rem; }
       .icon { display: none; }
       .links:not(:has(a:not(.icon))) { display: none; }
+      .content h1, .content h1:first-child { margin-top: 2.2rem; font-size: 1.9rem; }
       .content h2 { padding: .9rem 0 .45rem; font-size: 1.7rem; }
       .row { display: block; padding: .65rem 0; }
       .content { --row: 15.5rem; }
@@ -158,7 +163,7 @@
 </head>
 <body>
   <aside :onscroll.window.passive="track()" :fx="track(lit)">
-    <nav :fx="center(active, this)"><a :each="s in sections" :href="'#' + s.id" :title="s.lead ? s.lead + ', ' + s.title : s.date ? s.title + ', ' + s.date : s.title" :hidden="!lit.has(s.el)" :class="{ active: active === s.el }"><time :text="s.lead"></time><span :text="s.title"></span></a></nav>
+    <nav :fx="center(active, this)"><template :each="s in sections"><a class="group" :href="'#' + s.group?.id" :text="s.group?.textContent" :hidden="groups.get(s.group)?.[0].el !== s.el"></a><a :href="'#' + s.id" :title="s.lead ? s.lead + ', ' + s.title : s.date ? s.title + ', ' + s.date : s.title" :hidden="!lit.has(s.el)" :class="{ active: active === s.el }"><time :text="s.lead"></time><span :text="s.title"></span></a></template></nav>
   </aside>
   <nav class="top" :hidden="!away"><a href="./">← Все авторы</a><a href="#" :onclick.prevent="scrollTo({ top: 0, behavior: 'smooth' })">В начало ↑</a></nav>
   <main :onclick="play">
@@ -188,7 +193,8 @@
         <output class="found" :hidden="!q.trim() || !shown.size"><span :text="shown.size"></span> <span :text="noun"></span></output>
       </label>
       <select class="jump" aria-label="Перейти к разделу" :hidden="sections.length < 2" :value="active?.id" :onchange="location.hash = this.value">
-        <option :each="s in open" :value="s.id" :text="s.lead ? s.lead + ', ' + s.title : s.title"></option>
+        <option :each="s in open.filter(s => !s.group)" :value="s.id" :text="s.lead ? s.lead + ', ' + s.title : s.title"></option>
+        <optgroup :each="g in Array.from(groups)" :label="g[0].textContent"><option :each="s in g[1]" :value="s.id" :text="s.title"></option></optgroup>
       </select>
     </div>
     <div class="content" :onclick="pick" :fx="highlight(q), size(shown)">
@@ -224,10 +230,13 @@
       h.removeAttribute('id');
       h.replaceWith(s);
       s.append(h);
-      while (s.nextSibling && s.nextSibling.tagName !== 'H2') s.append(s.nextSibling);
+      while (s.nextSibling && !/^H[12]$/.test(s.nextSibling.tagName)) s.append(s.nextSibling);
       s.setAttribute(':hidden', '!lit.has(this)');
       return s;
     });
+    // "# Книга" above a run of sections groups them: its name heads them in the sidebar, and goes when none of them is shown
+    const shelf = new Map();
+    for (let n = content.firstElementChild, h; n; n = n.nextElementSibling) n.tagName === 'H1' ? (h = n).setAttribute(':hidden', '!groups.has(this)') : h && shelf.set(n, h);
     const title = s => (s.firstChild.querySelector('a') ?? s.firstChild).textContent.trim();
     const date = s => s.firstChild.querySelector('time')?.textContent ?? '';
 
@@ -289,11 +298,11 @@
       }
     }
 
-    // Search index: question, name, tags and issue title; nested sub-questions follow their parent row
+    // Search index: question, name, tags, issue title and its group; nested sub-questions follow their parent row
     const rows = [...content.querySelectorAll('li')].filter(li => !li.parentElement.closest('li')).map(li => {
       const s = li.closest('section');
       li.setAttribute(':hidden', '!shown.has(this)');
-      return { li, s, hay: norm(li.textContent + ' ' + (s ? title(s) + ' ' + date(s) : '')), tags: [...li.querySelectorAll('.tags a')].map(a => norm(a.textContent)) };
+      return { li, s, hay: norm(li.textContent + ' ' + (s ? title(s) + ' ' + date(s) + ' ' + (shelf.get(s)?.textContent ?? '') : '')), tags: [...li.querySelectorAll('.tags a')].map(a => norm(a.textContent)) };
     });
     const tagSet = new Set(rows.flatMap(r => r.tags));
     const asTag = q => (q = q.trim(), q.startsWith('#') && tagSet.has(norm(q.slice(1))) ? q : '');
@@ -319,10 +328,12 @@
       away: false,
       video: '',
       player: null,
-      sections: sections.map(s => ({ id: s.id, title: title(s), date: date(s), lead: dated ? date(s) : '', el: s })),
+      sections: sections.map(s => ({ id: s.id, title: title(s), date: date(s), lead: dated ? date(s) : '', el: s, group: shelf.get(s) })),
       get shown() { return new Set(rows.filter(matcher(this.q)).map(r => r.li)); },
       get lit() { return new Set(rows.filter(r => this.shown.has(r.li)).map(r => r.s)); },
       get open() { return this.sections.filter(s => this.lit.has(s.el)); },
+      // Group heading → its sections that are shown
+      get groups() { const m = new Map(); for (const s of this.open) if (s.group) m.get(s.group)?.push(s) ?? m.set(s.group, [s]); return m; },
       // Shown rows per section: the height of its placeholder while it is off screen
       size(shown) {
         const n = new Map();
@@ -335,10 +346,11 @@
       // hidden sections are already out of layout when measured
       track(lit = this.lit) {
         queueMicrotask(() => {
-          let cur = null;
+          let cur = null, head;
           for (const s of sections) {
             if (!lit.has(s)) continue;
-            if (s.getBoundingClientRect().top > 1) { cur ??= s; break; }
+            const h = shelf.get(s), top = h && h !== head ? head = h : s;      // a group's first section begins at the group's heading
+            if (top.getBoundingClientRect().top > 1) { cur ??= s; break; }
             cur = s;
           }
           this.active = cur;

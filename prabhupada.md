@@ -10,7 +10,9 @@ units: бесед
 pin: true
 ---
 
-## [Кришна – всепривлекающий. «Совершенные вопросы, совершенные ответы», глава 1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/krishna-vseprivlekayuschiy.html) 27 февраля 1972
+# Совершенные вопросы, совершенные ответы
+
+## [Кришна – всепривлекающий, глава 1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/krishna-vseprivlekayuschiy.html) 27 февраля 1972
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/krishna-vseprivlekayuschiy.html#:~:text=%D0%9A%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D1%82%D1%8C%20%D1%83%D1%87%D0%B5%D0%BD%D1%8B%D0%BC) — _Боб_: Кого можно назвать ученым? [#Философия](#Философия)
   _«Того, кто обладает истинным знанием.»_
@@ -67,7 +69,7 @@ pin: true
 * [27](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/krishna-vseprivlekayuschiy.html#:~:text=%D0%AD%D1%82%D0%BE%20%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%20%D0%B7%D0%B5%D0%BC%D0%BB%D1%8F%20%D0%B8%20%D0%B3%D0%BB%D0%B8%D0%BD%D0%B0) — _Боб_: Статуя Кришны не просто земля и глина? [#Божества](#Божества) [#Философия](#Философия)
   _«Нет. Земля не существует отдельно от Кришны … Нельзя отделить энергию от источника энергии. Это невозможно.»_
 
-## [Ведическая культура: варнашрама-дхарма. «Совершенные вопросы, совершенные ответы», глава 2](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vedicheskaya-kulitura-varnashrama-dharma.html) 28 февраля 1972
+## [Ведическая культура: варнашрама-дхарма, глава 2](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vedicheskaya-kulitura-varnashrama-dharma.html) 28 февраля 1972
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vedicheskaya-kulitura-varnashrama-dharma.html#:~:text=%D0%AF%20%D0%B6%D0%B5%D0%BD%D1%8E%D1%81%D1%8C%20%D0%B2%20%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%20%D0%BB%D0%B5%D1%82%D0%B0) — _Боб_: В конце лета я женюсь. Преданные говорят, что секс допустим только в браке и для зачатия детей, а я не представляю, как смогу это соблюдать. Какой должна быть половая жизнь того, кто находится в материальном мире? [#Брак](#Брак) [#Пол](#Пол)
   _«По ведической системе секса следует избегать полностью. Весь смысл этой системы в том, чтобы помочь человеку вырваться из материального рабства.»_
@@ -76,7 +78,7 @@ pin: true
 * [3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vedicheskaya-kulitura-varnashrama-dharma.html#:~:text=%D0%9F%D0%BE%D1%81%D1%82%D0%B5%D0%BF%D0%B5%D0%BD%D0%BD%D0%BE%20%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B8%D0%B2%D0%B0%D1%82%D1%8C%20%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D1%82%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8) — _Боб_: Значит, секс нужно постепенно ограничивать на протяжении всей жизни? [#Пол](#Пол) [#Варны](#Варны)
   _«Да. Ограничивать его. В период обучения, продолжающийся до двадцати пяти лет, юноша воздерживается от секса. … Здесь тоже ограничение – секс вне брака запрещен.»_
 
-## [Истинная цель жизни. «Совершенные вопросы, совершенные ответы», глава 3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/istinnaya-celi-jizni.html) 28 февраля 1972
+## [Истинная цель жизни, глава 3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/istinnaya-celi-jizni.html) 28 февраля 1972
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/istinnaya-celi-jizni.html#:~:text=%D0%98%D1%81%D1%82%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%86%D0%B5%D0%BB%D1%8C%20%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8%20%E2%80%94%20%D0%BF%D0%BE%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%91%D0%BE%D0%B3%D0%B0) — _Боб_: Истинная цель жизни в том, чтобы познать Бога? [#Смысл](#Смысл) [#Освобождение](#Освобождение)
   _«Да. Вернуться домой, обратно к Богу. Это и есть истинная цель жизни.»_
@@ -129,7 +131,7 @@ pin: true
 * [25](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/istinnaya-celi-jizni.html#:~:text=%D0%90%20%D1%87%D1%82%D0%BE%20%D1%8D%D1%82%D0%BE%20%D0%BE%D0%B7%D0%BD%D0%B0%D1%87%D0%B0%D0%B5%D1%82) — _Боб_: А что это означает: «Эко бахунам йо видадхати каман»? [#Санскрит](#Санскрит) [#Упанишады](#Упанишады)
   _«Он дает все и дает всем. Он дает пищу каждому. Следовательно, Он – наш отец.»_
 
-## [Три гуны природы. «Совершенные вопросы, совершенные ответы», глава 4](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/tri-guny-prirody.html) 28 февраля 1972
+## [Три гуны природы, глава 4](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/tri-guny-prirody.html) 28 февраля 1972
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/tri-guny-prirody.html#:~:text=%D0%AF%20%D1%87%D0%B8%D1%82%D0%B0%D0%BB%2C%20%D1%87%D1%82%D0%BE%20%D0%B5%D1%81%D1%82%D1%8C%20%D1%82%D1%80%D0%B8%20%D0%B3%D1%83%D0%BD%D1%8B) — _Боб_: Я читал, что есть три гуны: страсти, невежества, благости. Расскажите об этом подробнее, особенно о том, что подразумевается под гунами невежества и благости. [#Гуны](#Гуны)
   _«В благости вы способны понимать и получать знание. … А невежество – это животное состояние. Под влиянием гуны невежества живое существо не осознает, что такое Бог, как достичь счастья, почему мы оказались в этом мире.»_
@@ -156,7 +158,7 @@ pin: true
 * [12](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/tri-guny-prirody.html#:~:text=%D0%98%20%D1%82%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BE%D0%BD%20%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%B1%D1%8B%D0%B2%D0%B0%D0%B5%D1%82) — _Боб_: И тогда, принимая санньясу, он совершенно забывает о своей жене? [#Варны](#Варны) [#Брак](#Брак)
   _«Да. Если постараться, то забыть не так уж трудно. С глаз долой – из сердца вон.»_
 
-## [Путь очищения. «Совершенные вопросы, совершенные ответы», глава 5](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/puti-ochischeniya.html) 29 февраля 1972
+## [Путь очищения, глава 5](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/puti-ochischeniya.html) 29 февраля 1972
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/puti-ochischeniya.html#:~:text=%D0%94%D0%B0%2C%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%B5%D1%86.%20%D0%9E%D0%BD%20%D0%B6%D0%B8%D0%B2%D0%B5%D1%82%20%D0%B7%D0%B4%D0%B5%D1%81%D1%8C%20%D0%BD%D0%B5%D0%BF%D0%BE%D0%B4%D0%B0%D0%BB%D0%B5%D0%BA%D1%83) — _Боб_: Индиец, усердно поклонявшийся Кали, отошёл от религии: практика ничего ему не дала. Таких людей я встречу в Америке. Как убедить их, что это стоит попробовать? [#Проповедь](#Проповедь) [#Вера](#Вера)
   _«Не пытайтесь делать этого сейчас. Сначала постарайтесь убедить самого себя.»_
@@ -177,7 +179,7 @@ pin: true
 * [9](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/puti-ochischeniya.html#:~:text=%D0%9D%D0%B5%20%D0%BC%D0%BE%D0%B3%D0%BB%D0%B8%20%D0%B1%D1%8B%20%D0%B2%D1%8B%20%D1%80%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%B5%D1%89%D0%B5) — _Боб_: Не могли бы вы рассказать еще о повторении Харе Кришна? Я повторяю мантру нерегулярно: иногда мне очень приятно, а иногда этого чувства нет вообще. Может, я повторяю неправильно? [#Джапа](#Джапа) [#Харинама](#Харинама)
   _«Необходим метод. Чтобы чего-то достичь, вы должны воспользоваться каким-то методом. … Процесс повторения мантры – это процесс очищения.»_
 
-## [Совершенный преданный. «Совершенные вопросы, совершенные ответы», глава 6](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/sovershennyy-predannyy.html) 29 февраля 1972
+## [Совершенный преданный, глава 6](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/sovershennyy-predannyy.html) 29 февраля 1972
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/sovershennyy-predannyy.html#:~:text=%D0%92%D1%8B%20%D0%B4%D1%83%D0%BC%D0%B0%D0%B5%D1%82%D0%B5%2C%20%D0%BC%D0%BD%D0%B5%20%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D0%B5%D1%82%20%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0%20%D0%BE%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B7%D0%B4%D0%B5%D1%81%D1%8C) — _Боб_: Завтра я думаю вернуться в свой город. Вы думаете, мне следует остаться здесь? [#Смысл](#Смысл)
   _«Оставайтесь здесь.»_
@@ -224,7 +226,7 @@ pin: true
 * [22](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/sovershennyy-predannyy.html#:~:text=%D0%AF%20%D1%85%D0%BE%D1%82%D0%B5%D0%BB%20%D0%B1%D1%8B%20%D1%81%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C%20%D0%B5%D1%89%D0%B5%20%D0%BA%D0%BE%D0%B5%2D%D1%87%D1%82%D0%BE) — _Боб_: Предположим, кто-то из преданных болен и из-за этого не ест ту или иную пищу, например некоторые не едят гхи из-за больной печени. Должны ли эти преданные есть любой прасад? [#Прасад](#Прасад) [#Питание](#Питание) [#Здоровье](#Здоровье)
   _«Нет, нет. Преданные, которые несовершенны, могут выбирать. … Пока вам один прасад нравится, а другой нет, вы еще не стали совершенным преданным.»_
 
-## [Деятельность в сознании Кришны. «Совершенные вопросы, совершенные ответы», глава 7](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/deyatelinosti-v-soznanii-krishny.html) 29 февраля 1972
+## [Деятельность в сознании Кришны, глава 7](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/deyatelinosti-v-soznanii-krishny.html) 29 февраля 1972
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/deyatelinosti-v-soznanii-krishny.html#:~:text=%D0%9A%D0%B0%D0%BA%D0%B8%D0%BC%D0%B8%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F%D0%BC%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%B7%D0%B0%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D1%82%D1%8C%20%D1%85%D0%BE%D1%80%D0%BE%D1%88%D1%83%D1%8E%20%D0%BA%D0%B0%D1%80%D0%BC%D1%83) — _Гость (индиец)_: Какими действиями можно заслужить хорошую карму? [#Карма](#Карма) [#Поклонение](#Поклонение)
   _«Хорошая карма – это деятельность, предписанная Ведами. Особенно важно совершать йаджну. Йаджна – это действия, совершаемые ради удовлетворения Господа Вишну, Верховной Личности Бога.»_
@@ -261,7 +263,7 @@ pin: true
 * [17](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/deyatelinosti-v-soznanii-krishny.html#:~:text=%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%D0%B5%D1%89%D0%B8%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B5%20%D0%BC%D1%8B%20%D0%B4%D0%BE%D0%BB%D0%B6%D0%BD%D1%8B%20%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C) — _Гирираджа_: Есть вещи, которые мы должны делать, чтобы выполнять указания, но у нас это еще не совсем получается, хотя мы и стараемся. Например, внимательно повторять мантру. [#Джапа](#Джапа) [#Грех](#Грех)
   _«Что ж, это не проступок. Допустим, если вы стараетесь что-то делать, но из-за недостатка опыта у вас не получается, то вашей вины в этом нет. … И это можно простить. Кришна прощает.»_
 
-## [Выбор будущего. «Совершенные вопросы, совершенные ответы», глава 9](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vybor-buduschego.html) 4 июля 1972
+## [Выбор будущего, глава 9](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vybor-buduschego.html) 4 июля 1972
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vybor-buduschego.html#:~:text=%D0%9C%D0%BE%D0%B6%D0%B5%D0%BC%20%D0%BB%D0%B8%20%D0%BC%D1%8B%20%D1%81%D0%B0%D0%BC%D0%B8%20%D1%80%D0%B5%D1%88%D0%B0%D1%82%D1%8C) — _Барбара (жена Боба)_: Можем ли мы сами решать, кем мы хотим быть в следующей жизни? [#Свобода-выбора](#Свобода-выбора) [#Реинкарнация](#Реинкарнация)
   _«Да, можем. … Но если не решите вы, за вас решит материальная природа.»_
@@ -295,7 +297,9 @@ pin: true
 * [16](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/vybor-buduschego.html#:~:text=%D0%91%D0%BE%D0%B1%3A-,%D0%90%20%D0%BF%D0%BE%D1%87%D0%B5%D0%BC%D1%83) — _Боб_: Почему поклонение тому, что тесно связано с Кришной, лучше поклонения Вишну? [#Поклонение](#Поклонение) [#Бхакти](#Бхакти)
   _«Потому что это будет приятно Кришне.»_
 
-## [Познание науки о душе. «Наука самоосознания», глава 1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/poznanie-nauki-o-dushe-glava-pervaya.html)
+# Наука самоосознания
+
+## [Познание науки о душе, глава 1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/poznanie-nauki-o-dushe-glava-pervaya.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/poznanie-nauki-o-dushe-glava-pervaya.html#:~:text=%D0%9C%D0%BE%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81) — _Мисс Никсон_: Что такое сознание Кришны? [#Кришна](#Кришна) [#Философия](#Философия)
   _«Кришна – значит „Бог“. Все мы тесно связаны с Ним, так как Он – наш изначальный отец. Но мы забыли об этих взаимоотношениях.»_
@@ -399,7 +403,7 @@ pin: true
 * [51](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/poznanie-nauki-o-dushe-glava-pervaya.html#:~:text=%D0%BD%D0%B5%20%D0%BC%D0%BE%D0%B3%D0%BB%D0%B8%20%D0%B1%D1%8B%20%D0%B2%D1%8B%20%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B5%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B5%20%D0%B8%D0%B7%20%D1%81%D1%82%D0%B0%D0%B4%D0%B8%D0%B9) — _Майк Робинсон_: Не могли бы вы описать некоторые из стадий, которые человек проходит в духовной жизни? Какие духовные стадии проходит начинающий преданный Кришны? [#Садхана](#Садхана) [#Бхакти](#Бхакти)
   _«Сначала вера, затем общение с преданными, потом избавление от всех сомнений, позже твердая вера, затем появляется вкус, а потом осознание Бога и наконец любовь к Богу, совершенство.»_
 
-## [Выбор духовного учителя. «Наука самоосознания», глава 2](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/vybor-duhovnogo-uchitelya-glava-vtoraya.html)
+## [Выбор духовного учителя, глава 2](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/vybor-duhovnogo-uchitelya-glava-vtoraya.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/vybor-duhovnogo-uchitelya-glava-vtoraya.html#:~:text=%D0%92%D0%B0%D1%88%D0%B0%20%D0%9C%D0%B8%D0%BB%D0%BE%D1%81%D1%82%D1%8C%2C%20%D1%81%D0%B5%D0%B3%D0%BE%D0%B4%D0%BD%D1%8F%20%D0%BB%D1%8E%D0%B4%D0%B8%2C%20%D0%BA%D0%B0%D0%B6%D0%B5%D1%82%D1%81%D1%8F) — _Репортер_: Сегодня люди, кажется, больше чем когда бы то ни было стремятся к той или иной форме духовной жизни. Не могли бы вы объяснить, с чем это связано? [#Смысл](#Смысл) [#Душа](#Душа)
   _«Стремление к духовной жизни – совершенно естественное стремление. Поскольку мы – духовные души, то не можем быть счастливы в материальной атмосфере.»_
@@ -466,7 +470,7 @@ pin: true
 * [32](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/vybor-duhovnogo-uchitelya-glava-vtoraya.html#:~:text=%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B2%D1%8B%20%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%2C%20%D1%87%D1%82%D0%BE%20%D0%BC%D0%BD%D0%BE%D0%B3%D0%B8%D0%B5%20%D1%85%D0%BE%D1%82%D1%8F%D1%82) — _Репортер_: Когда вы говорите, что многие хотят быть обманутыми, вы имеете в виду, что они хотят получать мирские удовольствия и в то же время, повторяя мантру, достичь духовной жизни? [#Желания](#Желания) [#Садхана](#Садхана)
   _«Да. Это напоминает рассуждения больного: „Я буду продолжать болеть и в то же время выздоровлю“. Это противоречивое утверждение.»_
 
-## [Кришна и Христос. «Наука самоосознания», глава 4](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/krishna-i-hristos-glava-chetvjortaya.html)
+## [Кришна и Христос, глава 4](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/krishna-i-hristos-glava-chetvjortaya.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/krishna-i-hristos-glava-chetvjortaya.html#:~:text=%D0%9C%D1%83%D0%BA%D1%82%D0%B8) — _Отец Эммануил_: Мукти? [#Бхакти](#Бхакти) [#Освобождение](#Освобождение)
   _«Нет, бхакти. Когда мы говорим о бхакти, это подразумевает и мукти (освобождение от материальных страданий). Без бхакти не может быть мукти, но если мы действуем с позиций бхакти, то мукти подразумевается.»_
@@ -487,7 +491,7 @@ pin: true
 * [9](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/krishna-i-hristos-glava-chetvjortaya.html#:~:text=%D0%9D%D0%BE%20%D0%BF%D0%BE%D1%87%D0%B5%D0%BC%D1%83%20%D0%91%D0%BE%D0%B3%20%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B5%D1%82%20%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D1%85) — _Кардинал Даниэлю_: Почему Бог создает животных, которые поедают других животных? Это кажется ошибкой творения. [#Животные](#Животные) [#Страдание](#Страдание)
   _«Это не ошибка. Бог очень добр. Если вы хотите есть животных, Он предоставит вам для этого все возможности.»_
 
-## [Практика йоги в наш век. «Наука самоосознания», глава 5](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/praktika-yogi-v-nash-vek-glava-pyataya.html)
+## [Практика йоги в наш век, глава 5](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/praktika-yogi-v-nash-vek-glava-pyataya.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/praktika-yogi-v-nash-vek-glava-pyataya.html#:~:text=%D0%95%D1%81%D0%BB%D0%B8%20%D0%BC%D0%B0%D0%BD%D1%82%D1%80%D0%B0%20%D0%A5%D0%B0%D1%80%D0%B5%20%D0%9A%D1%80%D0%B8%D1%88%D0%BD%D0%B0%20%D0%BE%D0%B1%D0%BB%D0%B0%D0%B4%D0%B0%D0%B5%D1%82%20%D1%82%D0%B0%D0%BA%D0%B8%D0%BC%20%D0%BC%D0%BE%D0%B3%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%BC) — _Йоко Оно_: Если мантра Харе Кришна обладает таким могуществом, зачем повторять какие-либо другие? Есть ли смысл петь какие-либо еще песни или мантры? [#Мантра](#Мантра) [#Харинама](#Харинама)
   _«Мантр много, мантра же Харе Кришна специально рекомендована для этого века. Но поют и другие ведические мантры.»_
@@ -578,7 +582,7 @@ pin: true
 * [45](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/praktika-yogi-v-nash-vek-glava-pyataya.html#:~:text=%D0%92%D1%8B%20%D0%B8%D0%BC%D0%B5%D0%B5%D1%82%D0%B5%20%D0%B2%20%D0%B2%D0%B8%D0%B4%D1%83%2C%20%D1%87%D1%82%D0%BE%20%D0%BC%D1%8F%D1%81%D0%BE) — _Мистер Фейл_: Вы имеете в виду, что мясо, алкоголь, табак и тому подобное только укрепляют телесное сознание? [#РегулирующиеПринципы](#РегулирующиеПринципы) [#Майя](#Майя)
   _«Да. … Так же и мы даем указания, как исцелиться от телесных представлений о жизни: повторяйте Харе Кришна, слушайте повествования о деяниях Кришны и вкушайте кришна-прасадам.»_
 
-## [Духовное решение материальных проблем. «Наука самоосознания», глава 6](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/duhovnoe-reshenie-materialinyh-problem-glava-shestaya.html)
+## [Духовное решение материальных проблем, глава 6](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/duhovnoe-reshenie-materialinyh-problem-glava-shestaya.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/duhovnoe-reshenie-materialinyh-problem-glava-shestaya.html#:~:text=%D0%AF%20%D0%B7%D0%BD%D0%B0%D1%8E%2C%20%D1%87%D1%82%D0%BE%20%D1%83%20%D0%92%D0%B0%D1%81%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%B8%D0%B4%D0%B5%D0%B8) — _Лейтенант Моузи_: Я знаю, что у Вас есть идеи, которые могли бы помочь нам предотвратить преступность. Мне было бы очень интересно услышать о них. [#Общество](#Общество) [#Харинама](#Харинама)
   _«Простейший метод очищения – собираться всем вместе и воспевать святые имена Бога. … Итак, если вы хотите остановить рост преступности, то должны собирать как можно больше людей для массовой санкиртаны.»_
@@ -684,7 +688,7 @@ pin: true
 * [52](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/duhovnoe-reshenie-materialinyh-problem-glava-shestaya.html#:~:text=%D0%BA%D0%B0%D0%BA%D0%B8%D0%BC%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%BC%20%D1%8D%D1%82%D0%BE%20%D0%BC%D0%BE%D0%B6%D0%B5%D1%82%20%D0%BF%D1%80%D0%B8%D0%BD%D0%B5%D1%81%D1%82%D0%B8%20%D0%BD%D0%B5%D0%BF%D0%BE%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E) — _Проф. Котовский_: Каким образом это может принести непосредственную пользу простым людям Индии? В деревнях должны быть удобрения и тракторы, надо что-то делать в самой Индии. [#Общество](#Общество) [#Проповедь](#Проповедь)
   _«Мы не хотим нарушать существующий порядок в обществе. Мы не против технологии. Нет, но мы пытаемся побудить человека понять сознание Кришны. Такова наша программа.»_
 
-## [Наука и лженаука. «Наука самоосознания», глава 7](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/nauka-i-ljenauka-glava-sedimaya.html)
+## [Наука и лженаука, глава 7](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/nauka-i-ljenauka-glava-sedimaya.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/nauka-i-ljenauka-glava-sedimaya.html#:~:text=%D0%94%2D%D1%80%20%D0%91%D0%B5%D0%BD%D1%84%D0%BE%D1%80%D0%B4%3A-,%D0%9A%D0%B0%D0%BA%20%D1%8D%D1%82%D0%BE) — _Д-р Бенфорд_: Как это? Как наука о вечной душе может быть обоснована логически? [#Душа](#Душа) [#Философия](#Философия)
   _«Возьмите, к примеру, ваше тело. Когда-то у вас было тело ребенка, а теперь этого тела больше нет; у вас другое тело. … Значит, ваше тело изменилось, а вы остались тем же.»_
@@ -757,7 +761,7 @@ pin: true
 * [35](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/nauka-i-ljenauka-glava-sedimaya.html#:~:text=%D0%A2%D0%B0%D0%BA%D0%B8%D0%BC%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%BC%2C%20%D0%B2%D1%81%D0%B5%20%D0%B2%D0%B8%D0%B4%D1%8B%20%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D1%85%20%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%B2%D0%B0%D0%BB%D0%B8) — _Д-р Сингх_: Таким образом, все виды животных существовали с самого начала? [#Наука](#Наука) [#Космология](#Космология)
   _«Да. То, что все виды возникли одновременно, подтверждается в „Бхагавад-гите“. Все разновидности животных и людей, а также полубогов существовали с самого начала.»_
 
-## [На пути к духовному миру. «Наука самоосознания», глава 8](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/na-puti-k-duhovnomu-miru-glava-vosimaya.html)
+## [На пути к духовному миру, глава 8](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/na-puti-k-duhovnomu-miru-glava-vosimaya.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/na-puti-k-duhovnomu-miru-glava-vosimaya.html#:~:text=%D0%92%20%D0%BA%D0%B0%D0%BA%D0%BE%D0%B9%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%20%D0%94%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%9A%D1%80%D0%B8%D1%88%D0%BD%D1%8B) — _М-р О’Грэди_: В какой стране Движение сознания Кришны пользуется наибольшим успехом? [#ИСККОН](#ИСККОН) [#Проповедь](#Проповедь)
   _«Везде. В Африке, Америке, Канаде, Японии, Китае. Но, пожалуй, успешнее всего оно распространяется в Америке.»_
@@ -804,14 +808,16 @@ pin: true
 * [22](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/nauka-samoosoznaniya/na-puti-k-duhovnomu-miru-glava-vosimaya.html#:~:text=%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%2C%20%D0%B7%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%8F%D1%81%D1%8C%20%D1%81%D0%B2%D0%BE%D0%B8%D0%BC%20%D0%B4%D0%B5%D0%BB%D0%BE%D0%BC%2C%20%D1%82%D1%80%D1%83%D0%B4%D0%B8%D1%82%D1%81%D1%8F) — _М-р О’Грэди_: Когда человек, занимаясь своим делом, трудится для Бога, его дело становится его совершенством? [#Служение](#Служение) [#Работа](#Работа)
   _«Да.»_
 
-## [Первая утренняя прогулка. «Жизнь происходит из жизни», прогулка 1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/pervaya-utrennyaya-progulka.html) 18 апреля 1973
+# Жизнь происходит из жизни
+
+## [Первая утренняя прогулка, прогулка 1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/pervaya-utrennyaya-progulka.html) 18 апреля 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/pervaya-utrennyaya-progulka.html#:~:text=%D0%A1%D0%BE%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%BE%20%D0%B2%D0%B5%D0%B4%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BD%D0%B0%D1%83%D0%BA%D0%B5) — _Карандхара_: По ведической науке материальная энергия начинается с ложного эго, из него возникают интеллект, ум и грубые элементы. Значит, вся материя состоит из одних и тех же первоэлементов, правильно? [#Космология](#Космология) [#Наука](#Наука)
   _«Да. Возникновение материальной вселенной подобно тому, как из крохотного семени вырастает огромное дерево баньян.»_
 * [2](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/pervaya-utrennyaya-progulka.html#:~:text=%D0%9A%D0%B0%D1%80%D0%B0%D0%BD%D0%B4%D1%85%D0%B0%D1%80%D0%B0%3A-,%D0%90%20%D0%B0%D1%82%D0%BE%D0%BC) — _Карандхара_: Если тело человека и тело насекомого подобны вселенной, то как обстоит дело с атомом? [#Наука](#Наука)
   _«К нему применима та же формула: в атоме тоже присутствуют все те же компоненты.»_
 
-## [Вторая утренняя прогулка. «Жизнь происходит из жизни», прогулка 2](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/vtoraya-utrennyaya-progulka.html) 19 апреля 1973
+## [Вторая утренняя прогулка, прогулка 2](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/vtoraya-utrennyaya-progulka.html) 19 апреля 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/vtoraya-utrennyaya-progulka.html#:~:text=%D0%94%D0%B0%D1%80%D0%B2%D0%B8%D0%BD%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BB%20%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B5%D1%81%D1%82%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D1%82%D0%B1%D0%BE%D1%80%D0%B0) — _Карандхара_: Дарвин постулировал существование естественного отбора. Но отбор подразумевает выбор. Кто же выбирает? [#Наука](#Наука) [#Философия](#Философия)
   _«Выбирать должна личность. … Должна существовать некая личность, обладающая разумом и властью отдавать такие распоряжения.»_
@@ -826,12 +832,12 @@ pin: true
 * [6](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/vtoraya-utrennyaya-progulka.html#:~:text=%D0%9D%D0%BE%20%D0%BF%D0%BE%D1%87%D0%B5%D0%BC%D1%83%20%D1%83%D1%87%D0%B5%D0%BD%D1%8B%D0%B5%20%D0%BD%D0%B5%20%D0%BF%D1%80%D0%B8%D0%B7%D0%BD%D0%B0%D1%8E%D1%82%20%D1%8D%D1%82%D0%BE%D0%B3%D0%BE) — _Д-р Сингх_: Но почему ученые не признают того, что душа не умирает, а лишь меняет тела? [#Наука](#Наука) [#Душа](#Душа)
   _«Они непорядочные люди. Они мошенники. Их даже нельзя назвать воспитанными людьми.»_
 
-## [Третья утренняя прогулка. «Жизнь происходит из жизни», прогулка 3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/tretiya-utrennyaya-progulka.html) 28 апреля 1973
+## [Третья утренняя прогулка, прогулка 3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/tretiya-utrennyaya-progulka.html) 28 апреля 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/tretiya-utrennyaya-progulka.html#:~:text=%D0%A2%D0%BE%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B2%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D0%BD%D0%B0) — _Д-р Сингх_: То есть материальная вселенная подобна миражу? [#Майя](#Майя) [#Философия](#Философия)
   _«Да. Предположим, я вижу в пустыне воду, но на самом деле ее там нет. Это иллюзия. … Аналогично этому, материальное многообразие, которое мы наблюдаем, – многообразие наслаждений – подобно этому миражу.»_
 
-## [Четвёртая утренняя прогулка. «Жизнь происходит из жизни», прогулка 4](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetvjortaya-utrennyaya-progulka.html) 29 апреля 1973
+## [Четвёртая утренняя прогулка, прогулка 4](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetvjortaya-utrennyaya-progulka.html) 29 апреля 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetvjortaya-utrennyaya-progulka.html#:~:text=%D0%A1%D1%82%D0%B0%D0%BB%D0%BE%20%D0%B1%D1%8B%D1%82%D1%8C%2C%20%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%2C%20%D1%87%D1%82%D0%BE%20%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BD%D0%B0%D1%83%D1%87%D0%BD%D1%8B%D0%B5) — _Д-р Сингх_: Верно ли, что современные научные исследования только увеличивают запросы тела, поскольку ученые в конечном счете трудятся для удовлетворения своих чувств? [#Наука](#Наука) [#Желания](#Желания)
   _«Да.»_
@@ -842,7 +848,7 @@ pin: true
 * [4](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetvjortaya-utrennyaya-progulka.html#:~:text=%D0%9E%D0%BD%D0%B8%20%D0%B8%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%82%20%D1%81%D0%BE%D0%B7%D0%B8%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D1%8B) — _Д-р Сингх_: Они исследуют созидательные материальные элементы? [#Наука](#Наука) [#Душа](#Душа)
   _«Материальные элементы не созидают! Созидать способна только душа.»_
 
-## [Шестая утренняя прогулка. «Жизнь происходит из жизни», прогулка 6](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/shestaya-utrennyaya-progulka.html) 7 мая 1973
+## [Шестая утренняя прогулка, прогулка 6](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/shestaya-utrennyaya-progulka.html) 7 мая 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/shestaya-utrennyaya-progulka.html#:~:text=%D0%95%D1%81%D1%82%D1%8C%20%D0%BB%D0%B8%20%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%B8%D0%B5%20%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%20%D0%B0%D1%87%D0%B8%D0%BD%D1%82%D1%8C%D1%8F) — _Д-р Сингх_: Есть ли различие между ачинтья-шакти и мистическими силами, которые развиваются в процессе практики мистической йоги? [#Мистицизм](#Мистицизм)
   _«Нет. Мистические силы – это и есть ачинтья – шакти. Они представляют собой способности, зачатки которых есть у каждого.»_
@@ -851,7 +857,7 @@ pin: true
 * [3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/shestaya-utrennyaya-progulka.html#:~:text=%D0%9F%D0%BE%D0%B4%D1%80%D0%B0%D0%B7%D1%83%D0%BC%D0%B5%D0%B2%D0%B0%D0%B5%D1%82%20%D0%BB%D0%B8%20%D0%BF%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BC%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%81%D0%B8%D0%BB) — _Д-р Сингх_: Подразумевает ли познание мистических сил понимание того факта, что наше тело умирает с каждым днем? [#Мистицизм](#Мистицизм) [#Смерть](#Смерть)
   _«Да.»_
 
-## [Седьмая утренняя прогулка. «Жизнь происходит из жизни», прогулка 7](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/sedimaya-utrennyaya-progulka.html) 8 мая 1973
+## [Седьмая утренняя прогулка, прогулка 7](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/sedimaya-utrennyaya-progulka.html) 8 мая 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/sedimaya-utrennyaya-progulka.html#:~:text=%D0%A2%D0%BE%20%D0%B5%D1%81%D1%82%D1%8C%2C%20%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D0%B5%D1%82%20%D0%B8%20%D0%B2%D0%BE%D1%81%D1%85%D0%BE%D0%B4%D1%8F%D1%89%D0%B8%D0%B9) — _Д-р Сингх_: То есть существует и восходящий, и нисходящий процессы получения знаний? [#Философия](#Философия) [#Наука](#Наука)
   _«Да. Восходящий процесс никогда не приведет к успеху, поскольку основан на информации, полученной нами с помощью чувств, а чувства несовершенны.»_
@@ -860,7 +866,7 @@ pin: true
 * [3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/sedimaya-utrennyaya-progulka.html#:~:text=%D0%9D%D0%BE%20%D1%83%D1%87%D0%B5%D0%BD%D1%8B%D0%B9%20%D0%B2%D1%81%D0%B5%20%D0%B6%D0%B5%20%D0%B7%D0%B0%D1%85%D0%BE%D1%87%D0%B5%D1%82) — _Д-р Сингх_: Ученый все же захочет более подробных объяснений, каким образом живое существо может быть независимым от материи. [#Душа](#Душа) [#Освобождение](#Освобождение) [#Наука](#Наука)
   _«До тех пор, пока вы обусловлены, вы будете зависеть от материи. … Но, достигнув освобождения, вы избавитесь от обусловленных мыслей.»_
 
-## [Восьмая утренняя прогулка. «Жизнь происходит из жизни», прогулка 8](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/vosimaya-utrennyaya-progulka.html) 11 мая 1973
+## [Восьмая утренняя прогулка, прогулка 8](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/vosimaya-utrennyaya-progulka.html) 11 мая 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/vosimaya-utrennyaya-progulka.html#:~:text=%D0%A8%D1%80%D0%B8%D0%BB%D0%B0%20%D0%9F%D1%80%D0%B0%D0%B1%D1%85%D1%83%D0%BF%D0%B0%D0%B4%D0%B0%2C%20%D0%B2%20%C2%AB%D0%91%D1%85%D0%B0%D0%B3%D0%B0%D0%B2%D0%B0%D0%B4%2D%D0%B3%D0%B8%D1%82%D0%B5%C2%BB%20%D1%8F%20%D1%81%D1%82%D0%BE%D0%BB%D0%BA%D0%BD%D1%83%D0%BB%D1%81%D1%8F) — _Д-р Сингх_: В «Бхагавад-гите» я встретил утверждение, что все 8 400 000 видов жизни созданы одновременно. Так ли это? [#Гита](#Гита) [#Наука](#Наука)
   _«Да.»_
@@ -883,7 +889,7 @@ pin: true
 * [10](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/vosimaya-utrennyaya-progulka.html#:~:text=%D0%95%D1%81%D0%BB%D0%B8%20%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%20%D0%BD%D0%B5%20%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D0%B3%D0%B0%D0%B5%D1%82%20%D0%BE%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F) — _Д-р Сингх_: Если человек не достигает освобождения, должен ли он рождаться во всех 8 400 000 видах живых существ, прежде чем снова попадет в человеческое тело? [#Реинкарнация](#Реинкарнация) [#Наука](#Наука)
   _«Нет, постепенная эволюция характерна только для живых существ, принадлежащих к низшим формам жизни … если его сознание достаточно развито, оно не попадет в тело собаки или кошки – оно получит другое человеческое тело»_
 
-## [Девятая утренняя прогулка. «Жизнь происходит из жизни», прогулка 9](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/devyataya-utrennyaya-progulka.html) 13 мая 1973
+## [Девятая утренняя прогулка, прогулка 9](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/devyataya-utrennyaya-progulka.html) 13 мая 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/devyataya-utrennyaya-progulka.html#:~:text=%D0%A2%D0%BE%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D1%8F%20%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%B8%D0%B7%20%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8) — _Д-р Сингх_: То есть материя происходит из жизни? [#Наука](#Наука) [#Душа](#Душа)
   _«Да, и материя произрастает на жизни. Мое тело растет на мне, духовной душе.»_
@@ -906,7 +912,7 @@ pin: true
 * [10](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/devyataya-utrennyaya-progulka.html#:~:text=%D0%97%D0%BD%D0%B0%D1%87%D0%B8%D1%82%2C%20%D0%BD%D0%B5%D0%B2%D0%B5%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%BE%20%D1%8F%D0%B2%D0%B8%D0%BB%D0%BE%D1%81%D1%8C%20%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%BE%D0%B9%20%D0%BF%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F) — _Д-р Сингх_: Значит, невежество явилось причиной преступления? [#Майя](#Майя) [#Общество](#Общество)
   _«Да. Причина в моем невежестве.»_
 
-## [Десятая утренняя прогулка. «Жизнь происходит из жизни», прогулка 10](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/desyataya-utrennyaya-progulka.html) 14 мая 1973
+## [Десятая утренняя прогулка, прогулка 10](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/desyataya-utrennyaya-progulka.html) 14 мая 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/desyataya-utrennyaya-progulka.html#:~:text=%D0%AD%D1%82%D0%BE%20%D0%B7%D0%B0%D1%82%D1%83%D0%BC%D0%B0%D0%BD%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B5%D1%82%D1%81%D1%8F%20%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B9) — _Д-р Сингх_: Это затуманенное сознание создается духовной энергией? [#Майя](#Майя) [#Философия](#Философия)
   _«Да.»_
@@ -949,19 +955,19 @@ pin: true
 * [20](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/desyataya-utrennyaya-progulka.html#:~:text=%D0%98%20%D0%BC%D0%BE%D0%B6%D0%B5%D0%BC%20%D0%BF%D0%BE%D0%BA%D0%BB%D0%BE%D0%BD%D1%8F%D1%82%D1%8C%D1%81%D1%8F%20%D0%95%D0%BC%D1%83) — _Д-р Сингх_: И можем поклоняться Ему, находящемуся в камне? [#Поклонение](#Поклонение) [#Божества](#Божества)
   _«Мы можем поклоняться Ему, поклоняясь Его энергии, содержащейся в камне. Но нельзя поклоняться камню как Кришне.»_
 
-## [Одиннадцатая утренняя прогулка. «Жизнь происходит из жизни», прогулка 11](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/odinnadcataya-utrennyaya-progulka.html) 15 мая 1973
+## [Одиннадцатая утренняя прогулка, прогулка 11](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/odinnadcataya-utrennyaya-progulka.html) 15 мая 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/odinnadcataya-utrennyaya-progulka.html#:~:text=%D0%A2%D0%B0%D0%BA%D0%B8%D0%BC%20%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%BE%D0%BC%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%BE%D0%B1%D0%BD%D0%B0%D1%80%D1%83%D0%B6%D0%B8%D1%82%D1%8C%20%D0%B4%D1%83%D1%88%D1%83) — _Д-р Сингх_: Таким способом можно обнаружить душу, а как насчёт Бога? [#Душа](#Душа) [#Философия](#Философия)
   _«Прежде всего нужно постичь душу. Душа – копия Бога. Если вы сможете понять копию, то сумеете понять и целое.»_
 * [2](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/odinnadcataya-utrennyaya-progulka.html#:~:text=%D0%92%D1%8B%20%D1%85%D0%BE%D1%82%D0%B8%D1%82%D0%B5%20%D1%81%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%2C%20%D1%87%D1%82%D0%BE%20%D0%9E%D0%BD%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE) — _Д-р Сингх_: Вы хотите сказать, что Кришна действительно говорил на птичьем языке? [#Кришна](#Кришна)
   _«Да. Это одно из описанных в Ведах качеств Кришны – Он может говорить на любом языке.»_
 
-## [Двенадцатая утренняя прогулка. «Жизнь происходит из жизни», прогулка 12](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/dvenadcataya-utrennyaya-progulka.html) 17 мая 1973
+## [Двенадцатая утренняя прогулка, прогулка 12](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/dvenadcataya-utrennyaya-progulka.html) 17 мая 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/dvenadcataya-utrennyaya-progulka.html#:~:text=%D0%A2%D0%B5%2C%20%D0%BA%D1%82%D0%BE%20%D0%BD%D0%B5%20%D0%BF%D1%8B%D1%82%D0%B0%D0%B5%D1%82%D1%81%D1%8F%20%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D1%8C%20%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%9A%D1%80%D0%B8%D1%88%D0%BD%D1%8B) — _Д-р Сингх_: Те, кто не пытается понять сознание Кришны, напрасно проживают свою человеческую жизнь? [#Смысл](#Смысл) [#Кришна](#Кришна)
   _«Да. Люди, которые не пытаются осознать свои взаимоотношения с Богом, умирают как животные – кошки и собаки.»_
 
-## [Тринадцатая утренняя прогулка. «Жизнь происходит из жизни», прогулка 13](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/trinadcataya-utrennyaya-progulka.html) 2 декабря 1973
+## [Тринадцатая утренняя прогулка, прогулка 13](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/trinadcataya-utrennyaya-progulka.html) 2 декабря 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/trinadcataya-utrennyaya-progulka.html#:~:text=%D0%97%D0%BD%D0%B0%D1%87%D0%B8%D1%82%20%D0%BB%D0%B8%20%D1%8D%D1%82%D0%BE%2C%20%D1%87%D1%82%D0%BE%20%D1%87%D0%B8%D1%81%D1%82%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9) — _Кришнаканти_: Значит ли это, что чистый преданный милостивее Самого Кришны? [#Бхакти](#Бхакти) [#Кришна](#Кришна)
   _«Да. Настоящий вайшнав, настоящий преданный даже милосерднее Кришны.»_
@@ -984,7 +990,7 @@ pin: true
 * [10](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/trinadcataya-utrennyaya-progulka.html#:~:text=%D0%A2%D0%B0%D0%BA%20%D1%87%D1%82%D0%BE%20%D0%BC%D1%8B%20%D0%BD%D0%B5%20%D0%BC%D0%BE%D0%B6%D0%B5%D0%BC%20%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B8%D1%82%D1%8C%20%D0%B8%D1%85%20%D1%80%D0%B0%D0%B7%D0%BC%D0%BD%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5) — _Д-р Сингх_: Так что мы не можем ограничить их размножение? [#Наука](#Наука) [#Майя](#Майя)
   _«Нет. … Живых существ, которые пришли в этот материальный мир наслаждаться жизнью, очень много, поэтому процесс размножения будет продолжаться. Этот материальный мир подобен тюрьме.»_
 
-## [Четырнадцатая утренняя прогулка. «Жизнь происходит из жизни», прогулка 14](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetyrnadcataya-utrennyaya-progulka.html) 3 декабря 1973
+## [Четырнадцатая утренняя прогулка, прогулка 14](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetyrnadcataya-utrennyaya-progulka.html) 3 декабря 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetyrnadcataya-utrennyaya-progulka.html#:~:text=%D0%94%D0%BE%D0%BF%D1%83%D1%81%D1%82%D0%B8%D0%BC%2C%20%D1%87%D1%82%D0%BE%20%D1%83%D1%87%D0%B5%D0%BD%D1%8B%D0%BC%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%20%D1%83%D0%B4%D0%B0%D0%BB%D0%BE%D1%81%D1%8C) — _Д-р Вольф-Ротткей_: Допустим, что ученым действительно удалось искусственным путем создать живую клетку. Что бы вы на это сказали? [#Наука](#Наука)
   _«В чем будет их заслуга? Они только повторили бы то, что уже существует в природе.»_
@@ -993,7 +999,7 @@ pin: true
 * [3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetyrnadcataya-utrennyaya-progulka.html#:~:text=%D0%90%20%D0%B5%D1%81%D0%BB%D0%B8%20%D0%B1%D1%8B%20%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8%20%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B0%D0%BB%D0%B0%20%D1%81%D0%B0%D0%BC%D0%B0%20%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0) — _Ученик_: А если бы ошибки совершала сама природа, смогла бы она тогда удовлетворять потребности всех живых существ? [#Наука](#Наука) [#Философия](#Философия)
   _«В природе нет ошибок. … Природа действует под наблюдением Бога, Кришны, поэтому, как может она допускать ошибки?»_
 
-## [Пятнадцатая утренняя прогулка. «Жизнь происходит из жизни», прогулка 15](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/pyatnadcataya-utrennyaya-progulka.html) 7 декабря 1973
+## [Пятнадцатая утренняя прогулка, прогулка 15](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/pyatnadcataya-utrennyaya-progulka.html) 7 декабря 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/pyatnadcataya-utrennyaya-progulka.html#:~:text=%D0%9F%D1%80%D0%B0%D0%B2%D0%B4%D0%B0%20%D0%BB%D0%B8%2C%20%D1%87%D1%82%D0%BE%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%20%D0%B8%D1%81%D0%BA%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%B9) — _Ученик_: Правда ли, что действительно искренний человек обязательно повстречает истинного гуру? [#Гуру](#Гуру) [#Кришна](#Кришна)
   _«Да. … Кришна внутри вас, и как только Он видит, что вы искренни, Он направляет вас к тому, кто вам необходим.»_
@@ -1002,12 +1008,14 @@ pin: true
 * [3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/pyatnadcataya-utrennyaya-progulka.html#:~:text=%D0%BE%D0%B4%D0%B8%D0%BD%20%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0%D1%80%D1%8C%20%D1%85%D0%BE%D1%82%D0%B5%D0%BB%2C%20%D1%87%D1%82%D0%BE%D0%B1%D1%8B%20%D1%8F%20%D0%B4%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BB) — _Ученик_: Один библиотекарь хотел, чтобы я доказал, что «Бхагавад-гите» пять тысяч лет. Он хотел увидеть оригинал, написанный пять тысяч лет назад. [#Гита](#Гита) [#История](#История)
   _«Доказательство прямо перед вами. Вам просто нужно открыть глаза. … Суть не в том, сколько книге лет, пять тысяч или десять, а в том, что за знание в ней содержится.»_
 
-## [Шестнадцатая утренняя прогулка. «Жизнь происходит из жизни», прогулка 16](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/shestnadcataya-utrennyaya-progulka.html) 10 декабря 1973
+## [Шестнадцатая утренняя прогулка, прогулка 16](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/shestnadcataya-utrennyaya-progulka.html) 10 декабря 1973
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/shestnadcataya-utrennyaya-progulka.html#:~:text=%D0%92%20%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BD%D0%BE%D0%BC%20%D0%BC%D0%B8%D1%80%D0%B5%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%B2%D1%81%D0%B5%20%D1%84%D0%BE%D1%80%D0%BC%D1%8B%20%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8) — _Хридаянанда дас Госвами_: В духовном мире есть все формы жизни, которые мы видим на Земле? [#Духовныймир](#Духовныймир)
   _«Да. И более того, если эта низшая энергия порождает такое множество изумительных форм жизни, представьте себе, насколько поразительнее должны быть высшие формы жизни, в духовном мире!»_
 
-## [Природа души. «Путешествие вглубь себя», раздел 1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/priroda-dushi/.html)
+# Путешествие вглубь себя
+
+## [Природа души, раздел 1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/priroda-dushi/.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/priroda-dushi/.html#:~:text=%D0%9F%D0%BE%D1%8D%D1%82%D0%BE%D0%BC%D1%83%20%D0%B2%D1%81%D0%B5%20%D0%BC%D1%8B) — _Д-р Оливье_: Индийская община в Южной Африке не знает, к кому обратиться. Мы хотели бы знать, как можно возродить в себе духовность и как это может отразиться на повседневной жизни. [#Садхана](#Садхана) [#Гита](#Гита)
   _«Все это объясняется в „Бхагавад-гите“: как обрести покой в этом мире и как возвратиться домой, к Богу.»_
@@ -1064,7 +1072,7 @@ pin: true
 * [27](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/priroda-dushi/.html#:~:text=%D0%A7%D0%B5%D0%BC%20%D0%BE%D0%BD%D0%BE%20%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%BD%D0%B5%D0%B5%20%D0%B8%D0%BD%D0%B4%D1%83%D0%B8%D0%B7%D0%BC%D0%B0) — _Д-р Фрейзер_: Чем сознание Кришны совершеннее индуизма? [#Религии](#Религии)
   _«Мы говорим о Боге, а не об индуизме или христианстве. Бог один для всех.»_
 
-## [Сверхсознание. «Путешествие вглубь себя», раздел 2](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/sverhsoznanie/.html)
+## [Сверхсознание, раздел 2](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/sverhsoznanie/.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/sverhsoznanie/.html#:~:text=%D0%92%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%BB%D0%B8%20%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D1%8C%20%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D1%83%D0%BC) — _Ученик_: Главное преимущество индуизма в его универсальности, но обязательных для всех обрядов в нём очень мало. Возможно ли определить основной минимум обрядов для всех индусов и стоит ли это сделать? [#Дхарма](#Дхарма) [#Поклонение](#Поклонение)
   _«Что касается ведической религии, то она предназначена не только для индусов, а для всех живых существ. Это первое, что нужно понять.»_
@@ -1085,7 +1093,7 @@ pin: true
 * [9](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/sverhsoznanie/.html#:~:text=%D0%9D%D0%B5%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B5%20%D0%B8%D0%B7%20%D1%82%D0%B0%D0%BA%20%D0%BD%D0%B0%D0%B7%D1%8B%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D1%85%20%D0%B3%D1%83%D1%80%D1%83%20%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D1%8F%D1%8E%D1%82) — _Ученик_: Некоторые из так называемых гуру повторяют кое-что из того, что говорит Кришна, но дают и другие наставления. Что представляют собой такие люди? [#Гуру](#Гуру)
   _«Они чрезвычайно опасны. Чрезвычайно опасны. Они беспринципные приспособленцы. … Подобный человек не гуру, а лакей.»_
 
-## [Счастье служения. «Путешествие вглубь себя», раздел 3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/schastie-sluzheniya/.html)
+## [Счастье служения, раздел 3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/schastie-sluzheniya/.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/schastie-sluzheniya/.html#:~:text=%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BC%D1%8B%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%83%D1%8E%20%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B8%D1%8E) — Когда мы используем материальную энергию для служения Кришне, что с ней происходит? Одухотворяется ли она? [#Служение](#Служение) [#Майя](#Майя)
   _«Когда медный провод соединен с источником тока, это уже не медь, а электричество. Аналогичным образом, когда вы используете свою энергию для служения Кришне, это уже не материальная энергия – это духовная энергия.»_
@@ -1096,7 +1104,7 @@ pin: true
 * [4](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/schastie-sluzheniya/.html#:~:text=%D0%A8%D1%80%D0%B8%D0%BB%D0%B0%20%D0%9F%D1%80%D0%B0%D0%B1%D1%85%D1%83%D0%BF%D0%B0%D0%B4%D0%B0%2C%20%D1%8F%20%D0%BF%D1%80%D0%BE%D1%87%D0%B5%D0%BB%20%D0%B2) — _Ученик_: Я прочел в «Шримад-Бхагаватам», что тот, кто стал освобожденной душой, обретает полную свободу, такую же, как у Кришны, или даже большую. Не могли бы вы это объяснить? [#Освобождение](#Освобождение) [#Бхагаватам](#Бхагаватам)
   _«Да, возьмем, к примеру, Васудеву. Он более велик, чем Кришна. … наша философия позволяет стать даже выше Кришны. … Кришна делает Своих преданных более великими, чем Он Сам.»_
 
-## [Духовный наставник. «Путешествие вглубь себя», раздел 4](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/duhovnyy-nastavnik/.html)
+## [Духовный наставник, раздел 4](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/duhovnyy-nastavnik/.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/duhovnyy-nastavnik/.html#:~:text=%D0%9D%D0%B0%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%8F%20%D0%B7%D0%BD%D0%B0%D1%8E%2C%20%D0%BC%D0%BD%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%BE%20%D0%BD%D0%B0%D1%88%D0%B8%D1%85%20%D1%87%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9) — _Журналист_: Множество людей в недоумении: вокруг, как грибы, появляются люди, провозглашающие себя гуру и богами. Не могли бы вы сказать об этом чуточку подробнее? [#Гуру](#Гуру) [#Религии](#Религии)
   _«Я могу вас заверить, что все они говорят вздор. … Могу к этому прибавить, что все они негодяи.»_
@@ -1127,14 +1135,16 @@ pin: true
 * [14](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/duhovnyy-nastavnik/.html#:~:text=%D0%92%D1%8B%20%D0%B2%20%D1%81%D0%B0%D0%BC%D0%BE%D0%BC%20%D0%B4%D0%B5%D0%BB%D0%B5%20%D0%B4%D1%83%D0%BC%D0%B0%D0%B5%D1%82%D0%B5) — _Журналист_: Вы в самом деле думаете, что ваше Движение может добиться реального успеха здесь, в Америке? [#ИСККОН](#ИСККОН) [#Проповедь](#Проповедь)
   _«Из всего, мною виденного, можно сделать вывод, что у нас очень большие шансы.»_
 
-## [Материальные проблемы и их духовные решения. «Путешествие вглубь себя», раздел 6](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/materialinye-problemy-i-ih-duhovnye-resheniya/.html)
+## [Материальные проблемы и их духовные решения, раздел 6](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/materialinye-problemy-i-ih-duhovnye-resheniya/.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/materialinye-problemy-i-ih-duhovnye-resheniya/.html#:~:text=%D0%AF%20%D0%BD%D0%B5%20%D0%BF%D0%BE%D0%BC%D0%BD%D1%8E%20%D1%82%D0%BE%D1%87%D0%BD%D0%BE%20%D1%81%D0%B0%D0%BD%D1%81%D0%BA%D1%80%D0%B8%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D1%82%D0%B5%D0%BA%D1%81%D1%82) — _Студент-индиец_: Где-то в «Гите» Кришна говорит: «Все пути ведут ко Мне. Что бы человек ни делал, рано или поздно он придет ко Мне». Не является ли просветление результатом естественного развития? [#Гита](#Гита) [#Гуру](#Гуру)
   _«Нет. Кришна никогда не говорил, что, как бы вы ни поступали, что бы ни думали, в конце концов вы придете к Нему. Обусловленная душа не способна обрести сознание Кришны благодаря внезапному просветлению.»_
 * [2](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/puteshestvie-vglubi-sebya/materialinye-problemy-i-ih-duhovnye-resheniya/.html#:~:text=%D0%9D%D0%BE%20%D1%82%D0%B5%D0%BF%D0%B5%D1%80%D1%8C%20%D0%BD%D0%B0%20%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%B5) — _Йогешвара дас_: На Западе, когда родители стареют, их обычно отправляют в дома престарелых. Если люди не испытывают сострадания даже к своим родителям, как мы можем научить их защищать коров? [#Животные](#Животные) [#Семья](#Семья) [#Проповедь](#Проповедь)
   _«Им не надо защищать коров. Мы сами о них позаботимся. Мы лишь просим их: „Не покупайте мясо с боен. Мы будем отдавать вам коров после того, как они умрут своей смертью“.»_
 
-## [Благословения Кришны пребывают в Его Имени. «В поисках просветления», глава 1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/blagosloveniya-krishny-prebyvayut-v-ego-imeni-glava-pervaya.html)
+# В поисках просветления
+
+## [Благословения Кришны пребывают в Его Имени, глава 1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/blagosloveniya-krishny-prebyvayut-v-ego-imeni-glava-pervaya.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/blagosloveniya-krishny-prebyvayut-v-ego-imeni-glava-pervaya.html#:~:text=%D0%A2%D0%BE%20%D0%B5%D1%81%D1%82%D1%8C%20%D1%81%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E%20%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D1%87%D1%83%D0%B2%D1%81%D1%82%D0%B2) — _Ученик_: Значит, с помощью ограниченных материальных чувств мы можем воспринимать душу только опосредованно? [#Душа](#Душа) [#Писания](#Писания)
   _«Да. Чтобы постичь душу, находящуюся далеко за пределами нашего восприятия, вам нужны шрути, авторитетные священные писания.»_
@@ -1143,7 +1153,7 @@ pin: true
 * [3](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/blagosloveniya-krishny-prebyvayut-v-ego-imeni-glava-pervaya.html#:~:text=%D0%9A%D0%B0%D0%BA%20%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%9A%D1%80%D0%B8%D1%88%D0%BD%D1%8B%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BE%20%D1%81%20%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D0%B5%D0%B9%20%D0%B0%D0%B4%D0%B2%D0%B0%D0%B9%D1%82%D1%8B) — _Студент_: Как сознание Кришны связано с философией адвайты? [#Философия](#Философия) [#Религии](#Религии) [#Душа](#Душа)
   _«Наша философия, философия веданты, – это ачинтья бхеда-абхеда-таттва, непостижимое одновременное единство и различие между Господом и живыми существами. Качественно мы едины с Богом, но количественно отличны от Него.»_
 
-## [Западная философия и наука. «В поисках просветления», глава 6](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/zapadnaya-filosofiya-i-nauka-glava-shestaya.html)
+## [Западная философия и наука, глава 6](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/zapadnaya-filosofiya-i-nauka-glava-shestaya.html)
 
 * [1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/v-poiskah-prosvetleniya/zapadnaya-filosofiya-i-nauka-glava-shestaya.html#:~:text=%D0%A7%D1%82%D0%BE%20%D0%BF%D0%BE%D0%B4%D1%80%D0%B0%D0%B7%D1%83%D0%BC%D0%B5%D0%B2%D0%B0%D0%B5%D1%82%D1%81%D1%8F%20%D0%BF%D0%BE%D0%B4%20%D1%81%D0%B5%D0%BA%D1%81%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%BC%D0%B8%20%D0%B6%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8) — _Ученик_: Что подразумевается под сексуальными желаниями Кришны? [#Кришна](#Кришна) [#Бхакти](#Бхакти)
   _«Можете назвать это удовлетворением Его чувств. Кришна – верховный повелитель чувств, и когда мы помогаем Ему услаждать чувства, мы естественным образом участвуем в этом наслаждении.»_

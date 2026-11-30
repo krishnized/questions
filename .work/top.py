@@ -13,7 +13,7 @@ import os, re, sys, json, tomllib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FAQ = os.path.join(ROOT, '.work', 'faq')
 # page, name shown under a row, whether it is a book: its rows lead every question (Srila Prabhupada's own answers) and are
-# named by the book and chapter its heading gives after the first sentence. A missing page is skipped.
+# named by the book (the `# ` line above its chapters) and the chapter (what a heading says after its last comma). A missing page is skipped.
 PAGES = [('prabhupada.md', 'Шрила Прабхупада', True), ('vrajendra.md', 'Враджендра Кумар', False),
          ('cccp.md', 'Чайтанья Чандра Чаран', False), ('sadhu.md', 'Бхактиведанта Садху Свами', False),
          ('bvg.md', 'Бхакти Вигьяна Госвами', False), ('sagara.md', 'Бхакти Расаяна Сагара Свами', False),
@@ -43,14 +43,15 @@ def rows():
     for file, who, book in PAGES:
         path = os.path.join(ROOT, file)
         if not os.path.exists(path): continue
-        when, unit, last = (0, 0, 0), None, None
+        when, unit, last, shelf = (0, 0, 0), None, None, None
         for line in open(path, encoding='utf-8'):
             line = line.rstrip('\n')
             head, row = HEAD.match(line), ROW.match(line)
-            if head:
+            if line.startswith('# '): shelf = line[2:].strip()
+            elif head:
                 title, d, m, y = head.groups()
                 if d: when = (int(y), MONTHS.index(m) + 1, int(d))
-                unit = (title.split('. ', 1)[-1] if book else title.lower() if re.fullmatch(r'Выпуск \d+', title)
+                unit = (f'«{shelf}», {title.rsplit(", ", 1)[-1]}' if book else title.lower() if re.fullmatch(r'Выпуск \d+', title)
                         else f'{d} {m} {y}' if d else title)
                 last = None
             elif row and unit:

@@ -1,7 +1,7 @@
 """Writes prabhupada.md from book.json and rows/<book>/<n>.json. Never edit the page by hand: change the rows and run this.
 
 usage: python3 -I md.py
-Books in book.json's order, chapters in each book's order. A chapter with no question put to him (an essay, a lecture,
+Books in book.json's order, each under a `# ` line with its name, chapters in each book's order. A chapter with no question put to him (an essay, a lecture,
 chapter 8 of the first book: two letters) has no section.
 """
 import json
@@ -36,10 +36,10 @@ def row(r, url):
 
 
 def head(bk, ch):
-    """The chapter first, so the sidebar tells one conversation from another; then the book and the part as it names it.
-    The FAQ (top.py) reads «Book», глава N from after the first '. ', so a title never carries '. ' itself."""
+    """The chapter by its title, then the part as the book numbers it; the book is the `# ` line above its chapters.
+    The FAQ (top.py) cites a row as «Book», глава N: the book from that line, the part from after the last ', ' here."""
     date = f" {ch['date']}" if ch.get('date') else ''
-    return f"## [{dash(ch['title'])}. «{bk['short']}», {bk['unit']} {ch['n']}]({ch['url']}){date}"
+    return f"## [{dash(ch['title'])}, {bk['unit']} {ch['n']}]({ch['url']}){date}"
 
 
 def rows_of(bk, ch):
@@ -52,6 +52,7 @@ def main():
     out = ['---', *book['front'], '---']
     n_rows = 0
     for bk in book['books']:
+        out += ['', f"# {bk['short']}"]              # the layout groups the sidebar by these
         for ch in bk['chapters']:
             rows = rows_of(bk, ch)
             if not rows:

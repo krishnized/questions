@@ -206,9 +206,10 @@
     };
     const load = async a => {
       const doc = new DOMParser().parseFromString(await (await fetch(a.href + '.html')).text(), 'text/html');
-      a.rows = []; let sec = '';
+      a.rows = []; let sec = '', book = [];
       for (const n of doc.querySelector('.content')?.children ?? []) {
-        if (n.tagName === 'H2') sec = [...n.childNodes].map(x => x.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean).join(', ');
+        if (n.tagName === 'H1') book = [`«${n.textContent.trim()}»`];                           // a book's name above its chapters
+        else if (n.tagName === 'H2') sec = [...book, ...[...n.childNodes].map(x => x.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean)].join(', ');
         else if (n.tagName === 'UL' || n.tagName === 'OL') for (const li of n.children) { const r = row(li, sec); if (r) a.rows.push(r); }
       }
     };
