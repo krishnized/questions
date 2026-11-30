@@ -7,7 +7,10 @@ vocab = set(re.findall(r'^- ([^:\s]+):', open(f'{ROOT}/.work/tags.md', encoding=
 lines = open(f'{ROOT}/{SLUG}.md', encoding='utf-8').read().split('\n')
 MON = 'января февраля марта апреля мая июня июля августа сентября октября ноября декабря'.split()
 MNOM = 'январь февраль март апрель май июнь июль август сентябрь октябрь ноябрь декабрь'.split()
-HEAD = re.compile(r'^## \[([^\[\]]+)\]\(https://youtu\.be/([\w-]{11})\) ((?:\d{1,2} )?[а-я]+ \d{4})$')
+HEAD = re.compile(r'^## \[([^\[\]]+)\]\(https://youtu\.be/([\w-]{11})\)(?: ((?:\d{1,2} )?[а-я]+ \d{4}|\d{4}))?$')
+# A lecturer whose recordings were uploaded years after the talks (`"undated": true` in lecturer.json) may have sections with
+# a year alone or with no date; they follow the dated ones. Everyone else must date every section.
+UNDATED = json.load(open(f'{ROOT}/.work/{SLUG}/lecturer.json', encoding='utf-8')).get('undated', False)
 ROW = re.compile(r'^\* \[((?:\d+:)?\d{1,2}:\d{2})\]\(https://youtu\.be/([\w-]{11})\?t=(\d+)s\) — (?:_([^_]+)_: )?(.+?)((?: \[#[^\]]+\]\(#[^)]+\))+)$')
 ANS = re.compile(r'^  _(.+)_$')
 norm = lambda s: re.sub(r'[^а-яa-z0-9 ]', ' ', s.lower().replace('ё', 'е'))
@@ -21,6 +24,7 @@ def secs(label):
 
 def iso(d):
     p = d.split()
+    if len(p) == 1: return (int(p[0]), 0, 0)                 # a year alone
     return (int(p[2]), MON.index(p[1]) + 1, int(p[0])) if len(p) == 3 else (int(p[1]), MNOM.index(p[0]) + 1, 0)
 
 
@@ -57,9 +61,13 @@ for i, l in enumerate(lines[start:], start + 1):
         if vid in seen: bad.append((i, 'section repeated', vid))
         seen.add(vid)
         if '—' in h[1]: bad.append((i, 'long dash in heading', h[1]))
-        d = iso(h[3])
-        if last_date and d > last_date: bad.append((i, 'not newest first', h[3]))
-        last_date = d
+        if h[3] is None or len(h[3]) == 4:
+            if not UNDATED: bad.append((i, 'heading without a full date', l[:90]))
+        if h[3] is None: last_date = (0, 0, 0)               # undated sections come last; nothing dated may follow one
+        else:
+            d = iso(h[3])
+            if last_date and d > last_date: bad.append((i, 'not newest first', h[3]))
+            last_date = d
         if cap is None: bad.append((i, 'no captions on disk', vid))
         continue
     if not l.strip(): continue

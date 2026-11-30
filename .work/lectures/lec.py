@@ -53,7 +53,8 @@ def heading(title, upload):
     elif m := re.search(r'(?<!\d)(0?[1-9]|[12]\d|3[01])[./](0?[1-9]|1[0-2])[./](\d{4})(?!\d)\.?', t):   # 21/11/2026, 11.08.2020: day first
         d, mo, y = int(m[1]), int(m[2]), int(m[3]); date, iso = f'{d} {MON[mo - 1]} {y}', f'{y:04d}-{mo:02d}-{d:02d}'
     if m: t = t[:m.start()] + t[m.end():]
-    else: date, iso = f'{int(upload[6:])} {MON[int(upload[4:6]) - 1]} {upload[:4]}', f'{upload[:4]}-{upload[4:6]}-{upload[6:]}'
+    elif not LEC.get('undated'):                                       # "undated": true: uploaded years after the talk, so no date
+        date, iso = f'{int(upload[6:])} {MON[int(upload[4:6]) - 1]} {upload[:4]}', f'{upload[:4]}-{upload[4:6]}-{upload[6:]}'
     for p in LEC.get('strip', []): t = re.sub(*p, t) if isinstance(p, list) else re.sub(p, '', t)   # a pattern, or [pattern, replacement]
     t = re.sub(r'\s*#\d+\b(?=[^()]*\))', '', t)                       # '#2' inside the parenthesis: a part already named
     t = re.sub(r'\[#?([^\]]*)\]', r'\1', t)                             # '[#8/8]' -> '8/8': no brackets in a link text
@@ -244,10 +245,10 @@ elif cmd == 'apply':
 elif cmd == 'md':
     P = load(PROG); out = ['---'] + LEC['front'] + ['---', '']
     recs = [(v, r) for v, r in P['recordings'].items() if r.get('status') == 'written']
-    recs.sort(key=lambda x: x[1]['order']); recs.sort(key=lambda x: x[1]['iso'], reverse=True)
+    recs.sort(key=lambda x: x[1]['order']); recs.sort(key=lambda x: x[1]['iso'] or '', reverse=True)   # undated last, in listing order
     n = 0
     for vid, rec in recs:
-        out += [f"## [{rec['heading']}](https://youtu.be/{vid}) {rec['date']}", '']
+        out += [f"## [{rec['heading']}](https://youtu.be/{vid})" + (f" {rec['date']}" if rec['date'] else ''), '']
         for r in sorted(load(f'{W}/rows/{vid}.json')['rows'], key=lambda r: r['sec']):
             tags = ' '.join(f'[#{t}](#{t})' for t in r['tags'])
             out.append(f"* [{r['label']}](https://youtu.be/{vid}?t={r['sec']}s) — {'_' + r['ctx'] + '_: ' if r['ctx'] else ''}{r['q']} {tags}")
