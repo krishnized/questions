@@ -10,7 +10,8 @@
   "photo: Christian Jansen, CC BY 3.0",
   "photo_url: https://commons.wikimedia.org/wiki/File:Prabhupada_on_a_morning_walk_in_Germany_1974.jpg",
   "site: https://vedabase.io/ru/",
-  "units: бесед"
+  "units: бесед",
+  "pin: true"
  ],
  "chapters": [
   {"n": 1, "title": "Кришна — всепривлекающий", "date": "27 февраля 1972", "url": "https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/krishna-vseprivlekayuschiy.html"},

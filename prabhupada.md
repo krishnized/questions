@@ -7,6 +7,7 @@ photo: Christian Jansen, CC BY 3.0
 photo_url: https://commons.wikimedia.org/wiki/File:Prabhupada_on_a_morning_walk_in_Germany_1974.jpg
 site: https://vedabase.io/ru/
 units: бесед
+pin: true
 ---
 
 ## [Кришна – всепривлекающий. «Совершенные вопросы, совершенные ответы», глава 1](https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/sovershennye-voprosy-sovershennye-otvety/krishna-vseprivlekayuschiy.html) 27 февраля 1972

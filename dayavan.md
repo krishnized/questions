@@ -1,6 +1,7 @@
 ---
 title: Ответы на вопросы
 author: Даяван Свами
+aka: Данияр Усенов
 avatar: dayavan.jpg
 youtube: https://www.youtube.com/@Dayavan_Swami
 support: https://www.youtube.com/@Dayavan_Swami/about
