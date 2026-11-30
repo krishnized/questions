@@ -1,0 +1,32 @@
+{
+ "id": "7vQ2edd2yhA",
+ "rows": [
+  {
+   "sec": 4111,
+   "label": "1:08:31",
+   "q": "Иисус Христос сказал: «Если вы видели меня, вы видели Бога». Может ли это быть так?",
+   "ctx": null,
+   "tags": [
+    "Религии",
+    "Аватары"
+   ],
+   "a": null,
+   "a_at": 4126,
+   "source": "asker"
+  },
+  {
+   "sec": 4147,
+   "label": "1:09:07",
+   "q": "Когда можно ждать новой аватары?",
+   "ctx": null,
+   "tags": [
+    "Аватары",
+    "Кали-юга"
+   ],
+   "a": "Через 426 тысяч лет, это долго ждать",
+   "a_at": 4148,
+   "source": "asker"
+  }
+ ],
+ "format": "Windows open mid-answer and the opening exchange has no speaker marks, so what is the asker's reasoning and what is his reply is hard to separate."
+}

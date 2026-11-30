@@ -209,23 +209,23 @@
    "title": "Шри Кришна - Пурушоттама (Часть 4).",
    "sec": 6224,
    "heading": "Шри Кришна - Пурушоттама, часть 4",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "16 июля 2015",
+   "iso": "2015-07-16",
+   "upload": "20150716",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "SNcdvCL7cUs": {
    "order": 13,
    "title": "Шри Кришна - Пурушоттама. Часть 3.",
    "sec": 5596,
    "heading": "Шри Кришна - Пурушоттама, часть 3",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "9 июля 2015",
+   "iso": "2015-07-09",
+   "upload": "20150709",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -235,23 +235,23 @@
    "title": "Шри Кришна - Пурушоттама. Часть 2.",
    "sec": 5520,
    "heading": "Шри Кришна - Пурушоттама, часть 2",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "2 июля 2015",
+   "iso": "2015-07-02",
+   "upload": "20150702",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "UTJDY-Qltr0": {
    "order": 15,
    "title": "Шри Кришна - Пурушоттама",
    "sec": 5630,
    "heading": "Шри Кришна - Пурушоттама",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "25 июня 2015",
+   "iso": "2015-06-25",
+   "upload": "20150625",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -261,78 +261,118 @@
    "title": "Освобождение Паундраки (часть 1)",
    "sec": 5889,
    "heading": "Освобождение Паундраки, часть 1",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "date": "21 мая 2015",
+   "iso": "2015-05-21",
+   "upload": "20150521",
+   "status": "written",
+   "from": 150,
+   "chars": 7567,
+   "why": "hand",
+   "batch": "2",
+   "pack": "b2-00",
+   "part": 27517,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 32555
   },
   "Ovfs3aty6xs": {
    "order": 17,
    "title": "Бхагавата-катха (часть 5, последняя)",
    "sec": 5136,
    "heading": "Бхагавата-катха, часть 5, последняя",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "14 мая 2015",
+   "iso": "2015-05-14",
+   "upload": "20150514",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "B4JGYeS4bJ4": {
    "order": 18,
    "title": "Бхагавата-катха (часть 4)",
    "sec": 5292,
    "heading": "Бхагавата-катха, часть 4",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "date": "7 мая 2015",
+   "iso": "2015-05-07",
+   "upload": "20150507",
+   "status": "empty",
+   "from": 5083,
+   "chars": 2203,
+   "why": "hand",
+   "batch": "2",
+   "pack": "b2-01",
+   "part": 2345,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 3602
   },
   "HRyQ-82m-aM": {
    "order": 19,
    "title": "Бхагавата-катха (часть 3)",
    "sec": 5181,
    "heading": "Бхагавата-катха, часть 3",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "date": "30 апреля 2015",
+   "iso": "2015-04-30",
+   "upload": "20150430",
+   "status": "written",
+   "from": 3486,
+   "chars": 16222,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-00",
+   "part": 16885,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 22892
   },
   "TZPYvirqNTo": {
    "order": 20,
    "title": "Бхагават-катха (часть 2)",
    "sec": 5416,
    "heading": "Бхагават-катха, часть 2",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "date": "23 апреля 2015",
+   "iso": "2015-04-23",
+   "upload": "20150423",
+   "status": "written",
+   "from": 150,
+   "chars": 6856,
+   "why": "hand",
+   "batch": "2",
+   "pack": "b2-01",
+   "part": 22602,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 34719
   },
   "cyB5uvA89qg": {
    "order": 21,
    "title": "Бхагавата-катха (часть 1)",
    "sec": 4706,
    "heading": "Бхагавата-катха, часть 1",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "date": "16 апреля 2015",
+   "iso": "2015-04-16",
+   "upload": "20150416",
+   "status": "written",
+   "from": 4299,
+   "chars": 3876,
+   "why": "hand",
+   "batch": "2",
+   "pack": "b2-01",
+   "part": 4026,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 6184
   },
   "GtTBv0vz-9I": {
    "order": 22,
@@ -341,11 +381,19 @@
    "heading": "Шримад-Бхагаватам, 10.10.6-7, Маяпур",
    "date": "29 февраля 2020",
    "iso": "2020-02-29",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "upload": "20200405",
+   "status": "written",
+   "from": 3575,
+   "chars": 7237,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-01",
+   "part": 7410,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 14919
   },
   "noOHJbgRl60": {
    "order": 23,
@@ -354,8 +402,8 @@
    "heading": "Единство и отличие в социальной и духовной жизни - Ретрит наставников",
    "date": "8 ноября 2014",
    "iso": "2014-11-08",
-   "upload": "",
-   "status": "waiting",
+   "upload": "20191125",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -365,10 +413,10 @@
    "title": "Катха в день ухода Шрилы Прабхупады Киев 2019",
    "sec": 1463,
    "heading": "Катха в день ухода Шрилы Прабхупады, Киев",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 ноября 2019",
+   "iso": "2019-11-06",
+   "upload": "20191106",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -391,88 +439,88 @@
    "title": "7. ДМВ. Гарбхадхана",
    "sec": 5658,
    "heading": "7. ДМВ. Гарбхадхана",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "pFAc6onqd7E": {
    "order": 27,
    "title": "6. ДМВ. Незаконный секс",
    "sec": 6454,
    "heading": "6. ДМВ. Незаконный секс",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "oFzgx_m2URQ": {
    "order": 28,
    "title": "5. ДМВ. Сасмкары",
    "sec": 7684,
    "heading": "5. ДМВ. Сасмкары",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "l7Rv_Pr4U6Y": {
    "order": 29,
    "title": "4. ДМВ. Артха шастры",
    "sec": 7235,
    "heading": "4. ДМВ. Артха шастры",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "cM6FDiL5cWk": {
    "order": 30,
    "title": "1. ДМВ. Введение в основы дхарма шастр, мимамсы и веданты",
    "sec": 8798,
    "heading": "1. ДМВ. Введение в основы дхарма шастр, мимамсы и веданты",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "GIV01rNNZ1A": {
    "order": 31,
    "title": "3. ДМВ. Четыре цели жизни человека пурушартха Положение дхармы и камы",
    "sec": 3469,
    "heading": "3. ДМВ. Четыре цели жизни человека пурушартха Положение дхармы и камы",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "BHtHpMMopw4": {
    "order": 32,
    "title": "2. ДМВ. Введение в дхарма шастры",
    "sec": 7129,
    "heading": "2. ДМВ. Введение в дхарма шастры",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -482,10 +530,10 @@
    "title": "3.1. Теория и практика вайшнавских самскар",
    "sec": 6638,
    "heading": "3.1. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -495,10 +543,10 @@
    "title": "3.2. Теория и практика вайшнавских самскар",
    "sec": 1662,
    "heading": "3.2. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -508,10 +556,10 @@
    "title": "7.1. Теория и практика вайшнавских самскар",
    "sec": 6722,
    "heading": "7.1. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -521,13 +569,13 @@
    "title": "7.5. Теория и практика вайшнавских самскар",
    "sec": 1601,
    "heading": "7.5. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "8I31dghTIsU": {
    "order": 37,
@@ -560,10 +608,10 @@
    "title": "7.6. Теория и практика вайшнавских самскар",
    "sec": 1847,
    "heading": "7.6. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -586,10 +634,10 @@
    "title": "7.3. Теория и практика вайшнавских самскар",
    "sec": 2904,
    "heading": "7.3. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -599,49 +647,49 @@
    "title": "7.4. Теория и практика вайшнавских самскар",
    "sec": 3827,
    "heading": "7.4. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "R4WkVZY0r0g": {
    "order": 43,
    "title": "4.2.-3. Теория и практика вайшнавских самскар",
    "sec": 5331,
    "heading": "4.2.-3. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "5gIRHZIw54A": {
    "order": 44,
    "title": "4.4. Теория и практика вайшнавских самскар",
    "sec": 2667,
    "heading": "4.4. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "HMEYe6HdlI8": {
    "order": 45,
    "title": "6.9. Теория и практика вайшнавских самскар",
    "sec": 6718,
    "heading": "6.9. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 октября 2016",
+   "iso": "2016-10-07",
+   "upload": "20161007",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -651,10 +699,10 @@
    "title": "8.2. Теория и практика вайшнавских самскар",
    "sec": 7118,
    "heading": "8.2. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -664,10 +712,10 @@
    "title": "6.7. Теория и практика вайшнавских самскар",
    "sec": 3855,
    "heading": "6.7. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -677,23 +725,31 @@
    "title": "6.6. Теория и практика вайшнавских самскар",
    "sec": 5103,
    "heading": "6.6. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "empty",
+   "from": 4300,
+   "chars": 0,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-00",
+   "part": 4234,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 5740
   },
   "9v3h8I-yHC8": {
    "order": 49,
    "title": "8.1. Теория и практика вайшнавских самскар",
    "sec": 3513,
    "heading": "8.1. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -716,10 +772,10 @@
    "title": "5.1.1. Теория и практика вайшнавских самскар",
    "sec": 2283,
    "heading": "5.1.1. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -729,10 +785,10 @@
    "title": "2.3. Теория и практика вайшнавских самскар",
    "sec": 7965,
    "heading": "2.3. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -742,36 +798,36 @@
    "title": "2.2. Теория и практика вайшнавских самскар",
    "sec": 1315,
    "heading": "2.2. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "kBbZDpmn1vQ": {
    "order": 54,
    "title": "2.1. Теория и практика вайшнавских самскар",
    "sec": 1331,
    "heading": "2.1. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "gMByLW242dc": {
    "order": 55,
    "title": "4.1. Теория и практика вайшнавских самскар",
    "sec": 6638,
    "heading": "4.1. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -781,10 +837,10 @@
    "title": "5.4. Теория и практика вайшнавских самскар",
    "sec": 6718,
    "heading": "5.4. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -794,23 +850,23 @@
    "title": "6.5. Теория и практика вайшнавских самскар",
    "sec": 1659,
    "heading": "6.5. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "9sGAULT8540": {
    "order": 58,
    "title": "6.3. Теория и практика вайшнавских самскар",
    "sec": 6722,
    "heading": "6.3. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -820,10 +876,10 @@
    "title": "5.2. Теория и практика вайшнавских самскар",
    "sec": 6719,
    "heading": "5.2. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -872,13 +928,21 @@
    "title": "1.5. Теория и практика вайшнавских самскар",
    "sec": 1317,
    "heading": "1.5. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "date": "6 октября 2016",
+   "iso": "2016-10-06",
+   "upload": "20161006",
+   "status": "written",
+   "from": 0,
+   "chars": 0,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-01",
+   "part": 12485,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 25136
   },
   "jVslAvJ37jY": {
    "order": 64,
@@ -898,52 +962,60 @@
    "title": "1.4. Теория и практика вайшнавских самскар",
    "sec": 1313,
    "heading": "1.4. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "5 октября 2016",
+   "iso": "2016-10-05",
+   "upload": "20161005",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "GU_2hGeuWC4": {
    "order": 66,
    "title": "1.3. Теория и практика вайшнавских самскар",
    "sec": 1319,
    "heading": "1.3. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "date": "5 октября 2016",
+   "iso": "2016-10-05",
+   "upload": "20161005",
+   "status": "written",
+   "from": 500,
+   "chars": 0,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-01",
+   "part": 9003,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 18126
   },
   "gjxEWcli8H4": {
    "order": 67,
    "title": "5.1. Теория и практика вайшнавских самскар",
    "sec": 2150,
    "heading": "5.1. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "5 октября 2016",
+   "iso": "2016-10-05",
+   "upload": "20161005",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "VCorR9OjXj0": {
    "order": 68,
    "title": "1.2. Теория и практика вайшнавских самскар",
    "sec": 1311,
    "heading": "1.2. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "5 октября 2016",
+   "iso": "2016-10-05",
+   "upload": "20161005",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "YgAGJ-uKW3I": {
    "order": 69,
@@ -963,10 +1035,10 @@
    "title": "1.1. Теория и практика вайшнавских самскар",
    "sec": 1333,
    "heading": "1.1. Теория и практика вайшнавских самскар",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "5 октября 2016",
+   "iso": "2016-10-05",
+   "upload": "20161005",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -991,8 +1063,8 @@
    "heading": "День явления Господа Нитьянанды, Киев",
    "date": "23 февраля 2013",
    "iso": "2013-02-23",
-   "upload": "",
-   "status": "waiting",
+   "upload": "20191125",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -1002,10 +1074,10 @@
    "title": "Рамаяна-катха, часть 2",
    "sec": 5137,
    "heading": "Рамаяна-катха, часть 2",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "7 апреля 2020",
+   "iso": "2020-04-07",
+   "upload": "20200407",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -1028,10 +1100,10 @@
    "title": "Слава Господа Нитьянанды",
    "sec": 2099,
    "heading": "Слава Господа Нитьянанды",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "4 марта 2021",
+   "iso": "2021-03-04",
+   "upload": "20210304",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -1041,10 +1113,10 @@
    "title": "Пять самых могущественных видов практики бхакти",
    "sec": 1459,
    "heading": "Пять самых могущественных видов практики бхакти",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "1 марта 2021",
+   "iso": "2021-03-01",
+   "upload": "20210301",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -1054,10 +1126,10 @@
    "title": "Роль уважения в практике преданного служения (ч.2)",
    "sec": 5120,
    "heading": "Роль уважения в практике преданного служения, ч.2",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "24 февраля 2021",
+   "iso": "2021-02-24",
+   "upload": "20210224",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -1067,10 +1139,10 @@
    "title": "Роль уважения в практике преданного служения (ч.1)",
    "sec": 6126,
    "heading": "Роль уважения в практике преданного служения, ч.1",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "23 февраля 2021",
+   "iso": "2021-02-23",
+   "upload": "20210223",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -1080,23 +1152,23 @@
    "title": "Страдания и преданность, ч.2",
    "sec": 2189,
    "heading": "Страдания и преданность, ч.2",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "9 февраля 2021",
+   "iso": "2021-02-09",
+   "upload": "20210209",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "TN7kBmtju60": {
    "order": 80,
    "title": "Страдания и преданность",
    "sec": 2692,
    "heading": "Страдания и преданность",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "19 января 2021",
+   "iso": "2021-01-19",
+   "upload": "20210119",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -1106,23 +1178,23 @@
    "title": "Уход Шрилы Бхактисиддханты Сарасвати Тхакура",
    "sec": 2115,
    "heading": "Уход Шрилы Бхактисиддханты Сарасвати Тхакура",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "5 января 2021",
+   "iso": "2021-01-05",
+   "upload": "20210105",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "sV5O9BwLuVU": {
    "order": 82,
    "title": "Бахулаштами и явление Шри Радха-кунды",
    "sec": 1659,
    "heading": "Бахулаштами и явление Шри Радха-кунды",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "26 декабря 2020",
+   "iso": "2020-12-26",
+   "upload": "20201226",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -1131,24 +1203,32 @@
    "order": 83,
    "title": "ЕМ Бриджабаси прабху || Учение Шри Чайтаньи Махапрабху || день 1",
    "sec": 4195,
-   "heading": "Учение Шри Чайтаньи Махапрабху, день 1",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 1. Учение Шри Чайтаньи Махапрабху",
+   "date": "17 июня 2016",
+   "iso": "2016-06-17",
+   "upload": "20160617",
+   "status": "written",
+   "from": 120,
+   "chars": 1420,
+   "why": "hand",
+   "batch": "2",
+   "pack": "b2-01",
+   "part": 23611,
+   "rows": 2,
+   "answers": 1,
+   "nulls": 1,
+   "drops": 3,
+   "tokens": 36269
   },
   "SA2YziYDgUI": {
    "order": 84,
    "title": "ЕМ Бриджабаси прабху || Учение Шри Чайтаньи Махапрабху || день 2",
    "sec": 4320,
-   "heading": "Учение Шри Чайтаньи Махапрабху, день 2",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "heading": "День 2. Учение Шри Чайтаньи Махапрабху",
+   "date": "18 июня 2016",
+   "iso": "2016-06-18",
+   "upload": "20160618",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -1157,40 +1237,56 @@
    "order": 85,
    "title": "ЕМ Бриджабаси прабху || Учение Шри Чайтаньи Махапрабху || день 3",
    "sec": 3464,
-   "heading": "Учение Шри Чайтаньи Махапрабху, день 3",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 3. Учение Шри Чайтаньи Махапрабху",
+   "date": "5 июля 2016",
+   "iso": "2016-07-05",
+   "upload": "20160705",
+   "status": "written",
+   "from": 3122,
+   "chars": 3394,
+   "why": "hand",
+   "batch": "2",
+   "pack": "b2-01",
+   "part": 3478,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 5343
   },
   "vQRLsr8gEN8": {
    "order": 86,
    "title": "ЕМ Бриджабаси прабху || Шри Чайтанья Махапрабху и Его сампрадайя || день 5",
    "sec": 4598,
-   "heading": "Шри Чайтанья Махапрабху и Его сампрадайя, день 5",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 5. Шри Чайтанья Махапрабху и Его сампрадайя",
+   "date": "7 сентября 2016",
+   "iso": "2016-09-07",
+   "upload": "20160907",
+   "status": "written",
+   "from": 640,
+   "chars": 0,
+   "why": "hand",
+   "batch": "2",
+   "pack": "b2-01",
+   "part": 21662,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 33275
   },
   "6zZjp_Q9Fg8": {
    "order": 87,
    "title": "ЕМ Бриджабаси прабху || Лекция в день явления Шри Кришны",
    "sec": 3755,
    "heading": "Лекция в день явления Шри Кришны",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "5 сентября 2018",
+   "iso": "2018-09-05",
+   "upload": "20180905",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "hoeTeQjadgk": {
    "order": 88,
@@ -1210,10 +1306,10 @@
    "title": "ЕМ Бриджабаси прабху | Семинар \"Биографы Господа Чайтаньи\"",
    "sec": 3676,
    "heading": "Семинар «Биографы Господа Чайтаньи»",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "14 июня 2019",
+   "iso": "2019-06-14",
+   "upload": "20190614",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -1222,11 +1318,11 @@
    "order": 90,
    "title": "ЕМ Бриджабаси прабху | Биограф Господа Чайтаньи: Кави Карнапур | День 3",
    "sec": 5153,
-   "heading": "Биограф Господа Чайтаньи: Кави Карнапур, день 3",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "heading": "День 3. Биограф Господа Чайтаньи: Кави Карнапур",
+   "date": "20 июня 2019",
+   "iso": "2019-06-20",
+   "upload": "20190620",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null
@@ -1248,179 +1344,267 @@
    "order": 92,
    "title": "ЕМ Бриджабаси Прабху || Шри Чайтанья Махапрабху и Его сампрадая || день 1",
    "sec": 4075,
-   "heading": "Шри Чайтанья Махапрабху и Его сампрадая, день 1",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 1. Шри Чайтанья Махапрабху и Его сампрадая",
+   "date": "2 октября 2021",
+   "iso": "2021-10-02",
+   "upload": "20211002",
+   "status": "written",
+   "from": 2400,
+   "chars": 0,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-00",
+   "part": 19211,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 4,
+   "tokens": 26045
   },
   "slxHeiZEc8A": {
    "order": 93,
    "title": "ЕМ Бриджабаси Прабху || Шри Чайтанья Махапрабху и Его сампрадая || день 2",
    "sec": 3601,
-   "heading": "Шри Чайтанья Махапрабху и Его сампрадая, день 2",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 2. Шри Чайтанья Махапрабху и Его сампрадая",
+   "date": "2 октября 2021",
+   "iso": "2021-10-02",
+   "upload": "20211002",
+   "status": "written",
+   "from": 1800,
+   "chars": 0,
+   "why": "hand",
+   "batch": "2",
+   "pack": "b2-01",
+   "part": 21352,
+   "rows": 7,
+   "answers": 7,
+   "nulls": 0,
+   "drops": 5,
+   "tokens": 32799
   },
   "YkA3rSxTgMs": {
    "order": 94,
    "title": "ЕМ Бриджабаси Прабху || Шри Чайтанья Махапрабху и Его сампрадая || день 3",
    "sec": 4267,
-   "heading": "Шри Чайтанья Махапрабху и Его сампрадая, день 3",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 3. Шри Чайтанья Махапрабху и Его сампрадая",
+   "date": "2 октября 2021",
+   "iso": "2021-10-02",
+   "upload": "20211002",
+   "status": "written",
+   "from": 3182,
+   "chars": 9620,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-01",
+   "part": 9910,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 5,
+   "tokens": 19952
   },
   "xSNmLFYzAow": {
    "order": 95,
    "title": "ЕМ Бриджабаси Прабху || Шри Чайтанья Махапрабху и Его сампрадая || день 4",
    "sec": 3601,
-   "heading": "Шри Чайтанья Махапрабху и Его сампрадая, день 4",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 4. Шри Чайтанья Махапрабху и Его сампрадая",
+   "date": "2 октября 2021",
+   "iso": "2021-10-02",
+   "upload": "20211002",
+   "status": "written",
+   "from": 50,
+   "chars": 0,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-00",
+   "part": 27472,
+   "rows": 4,
+   "answers": 4,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 37245
   },
   "f5jaackxBjY": {
    "order": 96,
    "title": "ЕМ Бриджабаси прабху || Говардхана пуджа || Шримад Бхагаватам (2.7.32)",
    "sec": 5063,
    "heading": "Говардхана пуджа, Шримад Бхагаватам 2.7.32",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "3 августа 2022",
+   "iso": "2022-08-03",
+   "upload": "20220803",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "qIgLbaDZV-8": {
    "order": 97,
    "title": "ЕМ Бриджабаси Прабху || Биографы Шри Чайтаньи Махапрабху || \"Чайтанья Бхагавата\" || день 1",
    "sec": 3425,
-   "heading": "Биографы Шри Чайтаньи Махапрабху, «Чайтанья Бхагавата», день 1",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 1. Биографы Шри Чайтаньи Махапрабху, «Чайтанья Бхагавата»",
+   "date": "13 августа 2022",
+   "iso": "2022-08-13",
+   "upload": "20220813",
+   "status": "empty",
+   "from": 926,
+   "chars": 32746,
+   "why": "hand",
+   "batch": "2",
+   "pack": "b2-00",
+   "part": 33641,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 4,
+   "tokens": 39800
   },
   "chX2JzDETU0": {
    "order": 98,
    "title": "ЕМ Бриджабаси Прабху || \"Чайтанья Бхагавата\" Шрилы Вриндавана даса Тхакура || день 2",
    "sec": 3846,
-   "heading": "«Чайтанья Бхагавата» Шрилы Вриндавана даса Тхакура, день 2",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 2. «Чайтанья Бхагавата» Шрилы Вриндавана даса Тхакура",
+   "date": "13 августа 2022",
+   "iso": "2022-08-13",
+   "upload": "20220813",
+   "status": "written",
+   "from": 2948,
+   "chars": 10592,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-01",
+   "part": 10787,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 21717
   },
   "ljRAZNiSbJI": {
    "order": 99,
    "title": "ЕМ Бриджабаси Прабху || \"Чайтанья Бхагавата\" Шрилы Вриндавана даса Тхакура || день 3",
    "sec": 3786,
-   "heading": "«Чайтанья Бхагавата» Шрилы Вриндавана даса Тхакура, день 3",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 3. «Чайтанья Бхагавата» Шрилы Вриндавана даса Тхакура",
+   "date": "13 августа 2022",
+   "iso": "2022-08-13",
+   "upload": "20220813",
+   "status": "written",
+   "from": 2916,
+   "chars": 11187,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-01",
+   "part": 11637,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 23429
   },
   "vXa4V-S8_OM": {
    "order": 100,
    "title": "ЕМ Бриджабаси Прабху || \"Чайтанья Бхагавата\" Шрилы Вриндавана даса Тхакура || день 4",
    "sec": 3065,
-   "heading": "«Чайтанья Бхагавата» Шрилы Вриндавана даса Тхакура, день 4",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 4. «Чайтанья Бхагавата» Шрилы Вриндавана даса Тхакура",
+   "date": "13 августа 2022",
+   "iso": "2022-08-13",
+   "upload": "20220813",
+   "status": "written",
+   "from": 2591,
+   "chars": 5503,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-01",
+   "part": 5577,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 11228
   },
   "iT9TiogP5CU": {
    "order": 101,
    "title": "ЕМ Бриджабаси Прабху || \"Чайтанья Бхагавата\" Шрилы Вриндавана даса Тхакура || день 5",
    "sec": 3305,
-   "heading": "«Чайтанья Бхагавата» Шрилы Вриндавана даса Тхакура, день 5",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 5. «Чайтанья Бхагавата» Шрилы Вриндавана даса Тхакура",
+   "date": "13 августа 2022",
+   "iso": "2022-08-13",
+   "upload": "20220813",
+   "status": "written",
+   "from": 620,
+   "chars": 0,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-00",
+   "part": 16616,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 22527
   },
   "g_71NjFyyK0": {
    "order": 102,
    "title": "Мужской Форум || ЕМ Бриджабаси прабху || день 3",
    "sec": 4026,
-   "heading": "Мужской Форум, день 3",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "День 3. Мужской Форум",
+   "date": "29 августа 2022",
+   "iso": "2022-08-29",
+   "upload": "20220829",
+   "status": "written",
+   "from": 1301,
+   "chars": 37655,
+   "why": "hand",
+   "batch": "2",
+   "pack": "b2-00",
+   "part": 38680,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 45761
   },
   "9qfUoLWXk-8": {
    "order": 103,
    "title": "ЕМ Бриджабаси прабху || Семинар \"Шримад Бхагаватам 1.1.1\" || Фестиваль \"Гауранга\"",
    "sec": 13038,
    "heading": "Семинар «Шримад Бхагаватам 1.1.1», Фестиваль «Гауранга»",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "date": "7 декабря 2022",
+   "iso": "2022-12-07",
+   "upload": "20221207",
+   "status": "written",
+   "from": 11936,
+   "chars": 12565,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-00",
+   "part": 12981,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 17599
   },
   "ByoA2nJDmaU": {
    "order": 104,
    "title": "ЕМ Бриджабаси прабху || Семинар \"Слава Шримад Бхагаватам\" || Фестиваль \"Гауранга\"",
    "sec": 7270,
    "heading": "Семинар «Слава Шримад Бхагаватам», Фестиваль «Гауранга»",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "13 декабря 2022",
+   "iso": "2022-12-13",
+   "upload": "20221213",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "vyxWO_cuCQs": {
    "order": 105,
    "title": "ЕМ Бриджабаси прабху || Киртан на фестивале \"Гауранга\"",
    "sec": 2802,
    "heading": "Киртан на фестивале «Гауранга»",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
+   "date": "18 декабря 2022",
+   "iso": "2022-12-18",
+   "upload": "20221218",
    "status": "none",
    "from": null,
    "chars": null,
@@ -1431,91 +1615,131 @@
    "title": "Открытие фестиваля \"Гауранга\"",
    "sec": 4447,
    "heading": "Открытие фестиваля «Гауранга»",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
+   "date": "29 декабря 2022",
+   "iso": "2022-12-29",
+   "upload": "20221229",
    "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "sneMH8ENaHs": {
    "order": 107,
    "title": "ЕМ Бриджабаси прабху || Семинар \"Жизнь и учение Бхактивиноды Тхакура\" || Фестиваль \"Гауранга\"",
    "sec": 9554,
    "heading": "Семинар «Жизнь и учение Бхактивиноды Тхакура», Фестиваль «Гауранга»",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "date": "30 декабря 2022",
+   "iso": "2022-12-30",
+   "upload": "20221230",
+   "status": "written",
+   "from": 8555,
+   "chars": 10132,
+   "why": "hand",
+   "batch": "3",
+   "pack": "b3-01",
+   "part": 10576,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 3,
+   "tokens": 21293
   },
   "U2TaUXPmvAU": {
    "order": 108,
    "title": "Открытие фестиваля \"Гауранга\" 2015",
    "sec": 2704,
    "heading": "Открытие фестиваля «Гауранга» 2015",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
+   "date": "7 января 2023",
+   "iso": "2023-01-07",
+   "upload": "20230107",
    "status": "none",
    "from": null,
-   "chars": null,
-   "why": null
+   "chars": 0,
+   "why": "none"
   },
   "3OgZpam9VAI": {
    "order": 109,
    "title": "ЕМ Бриджабаси прабху | Лекции по Шримад Бхагаватам и Бхагавад Гите | Храм \"Новая Навадвипа\" || № 1",
    "sec": 42599,
-   "heading": "Лекции по Шримад Бхагаватам и Бхагавад Гите, Храм «Новая Навадвипа», № 1",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "№ 1. Лекции по Шримад Бхагаватам и Бхагавад Гите, Храм «Новая Навадвипа»",
+   "date": "7 января 2023",
+   "iso": "2023-01-07",
+   "upload": "20230107",
+   "status": "written",
+   "from": 10200,
+   "chars": 369565,
+   "why": "hand",
+   "batch": "4",
+   "pack": "b4-00",
+   "part": 36403,
+   "rows": 7,
+   "answers": 7,
+   "nulls": 0,
+   "drops": 3,
+   "tokens": 63171
   },
   "lB8p_SCi-j4": {
    "order": 110,
    "title": "ЕМ Бриджабаси прабху || Лекции по Шримад Бхагаватам и Бхагавад Гите || Храм \"Новая Навадвипа\" || № 2",
    "sec": 40375,
-   "heading": "Лекции по Шримад Бхагаватам и Бхагавад Гите, Храм «Новая Навадвипа», № 2",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "№ 2. Лекции по Шримад Бхагаватам и Бхагавад Гите, Храм «Новая Навадвипа»",
+   "date": "18 марта 2023",
+   "iso": "2023-03-18",
+   "upload": "20230318",
+   "status": "written",
+   "from": 7800,
+   "chars": 0,
+   "why": "hand",
+   "batch": "4",
+   "pack": "b4-01",
+   "part": 35818,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 5,
+   "tokens": 72215
   },
   "nlWLJ8ZeI5k": {
    "order": 111,
    "title": "ЕМ Бриджабаси прабху || Лекции по Шримад Бхагаватам и Бхагавад Гите || Храм \"Новая Навадвипа\" || № 3",
    "sec": 42058,
-   "heading": "Лекции по Шримад Бхагаватам и Бхагавад Гите, Храм «Новая Навадвипа», № 3",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "№ 3. Лекции по Шримад Бхагаватам и Бхагавад Гите, Храм «Новая Навадвипа»",
+   "date": "1 апреля 2023",
+   "iso": "2023-04-01",
+   "upload": "20230401",
+   "status": "written",
+   "from": 5940,
+   "chars": 75321,
+   "why": "hand",
+   "batch": "4",
+   "pack": "b4-01",
+   "part": 25901,
+   "rows": 8,
+   "answers": 7,
+   "nulls": 1,
+   "drops": 5,
+   "tokens": 52220
   },
   "nA3vuC-ovBk": {
    "order": 112,
    "title": "ЕМ Бриджабаси прабху || Лекции по Шримад Бхагаватам и Бхагавад Гите || Храм \"Новая Навадвипа\" || № 4",
    "sec": 41390,
-   "heading": "Лекции по Шримад Бхагаватам и Бхагавад Гите, Храм «Новая Навадвипа», № 4",
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "heading": "№ 4. Лекции по Шримад Бхагаватам и Бхагавад Гите, Храм «Новая Навадвипа»",
+   "date": "5 апреля 2023",
+   "iso": "2023-04-05",
+   "upload": "20230405",
+   "status": "written",
+   "from": 11760,
+   "chars": 325818,
+   "why": "hand",
+   "batch": "4",
+   "pack": "b4-00",
+   "part": 47278,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 10,
+   "tokens": 82042
   }
  },
  "packs": {
@@ -1533,6 +1757,348 @@
    ],
    "chars": 24613,
    "tokens": 86939
+  },
+  "b2-00": {
+   "batch": "2",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b2-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b2-00.json",
+   "ids": [
+    "g_71NjFyyK0",
+    "qIgLbaDZV-8",
+    "Fg80Bwqid-M"
+   ],
+   "chars": 99838,
+   "windows": {
+    "g_71NjFyyK0": [
+     [
+      1301,
+      4027
+     ]
+    ],
+    "qIgLbaDZV-8": [
+     [
+      926,
+      3426
+     ]
+    ],
+    "Fg80Bwqid-M": [
+     [
+      150,
+      1800
+     ],
+     [
+      5213,
+      5890
+     ]
+    ]
+   },
+   "tokens": 118116
+  },
+  "b2-01": {
+   "batch": "2",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b2-01.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b2-01.json",
+   "ids": [
+    "7vQ2edd2yhA",
+    "TZPYvirqNTo",
+    "vQRLsr8gEN8",
+    "slxHeiZEc8A",
+    "B4JGYeS4bJ4",
+    "cyB5uvA89qg",
+    "PKPEsOil6Ag"
+   ],
+   "chars": 99076,
+   "windows": {
+    "7vQ2edd2yhA": [
+     [
+      120,
+      1800
+     ],
+     [
+      3987,
+      4196
+     ]
+    ],
+    "TZPYvirqNTo": [
+     [
+      150,
+      1800
+     ],
+     [
+      4630,
+      5417
+     ]
+    ],
+    "vQRLsr8gEN8": [
+     [
+      640,
+      1800
+     ],
+     [
+      3960,
+      4599
+     ]
+    ],
+    "slxHeiZEc8A": [
+     [
+      1800,
+      3602
+     ]
+    ],
+    "B4JGYeS4bJ4": [
+     [
+      5083,
+      5293
+     ]
+    ],
+    "cyB5uvA89qg": [
+     [
+      4299,
+      4707
+     ]
+    ],
+    "PKPEsOil6Ag": [
+     [
+      3122,
+      3465
+     ]
+    ]
+   },
+   "tokens": 152191
+  },
+  "b3-00": {
+   "batch": "3",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b3-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b3-00.json",
+   "ids": [
+    "xSNmLFYzAow",
+    "wWJXyBoqHwQ",
+    "HRyQ-82m-aM",
+    "iT9TiogP5CU",
+    "9qfUoLWXk-8",
+    "pJZRIlY-qjk"
+   ],
+   "chars": 97399,
+   "windows": {
+    "xSNmLFYzAow": [
+     [
+      50,
+      1800
+     ],
+     [
+      2950,
+      3602
+     ]
+    ],
+    "wWJXyBoqHwQ": [
+     [
+      2400,
+      4076
+     ]
+    ],
+    "HRyQ-82m-aM": [
+     [
+      3486,
+      5182
+     ]
+    ],
+    "iT9TiogP5CU": [
+     [
+      620,
+      1800
+     ]
+    ],
+    "9qfUoLWXk-8": [
+     [
+      11936,
+      13039
+     ]
+    ],
+    "pJZRIlY-qjk": [
+     [
+      4300,
+      5104
+     ]
+    ]
+   },
+   "tokens": 132047
+  },
+  "b3-01": {
+   "batch": "3",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b3-01.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b3-01.json",
+   "ids": [
+    "Ax30J1jsjT0",
+    "ljRAZNiSbJI",
+    "chX2JzDETU0",
+    "sneMH8ENaHs",
+    "YkA3rSxTgMs",
+    "GU_2hGeuWC4",
+    "GtTBv0vz-9I",
+    "vXa4V-S8_OM"
+   ],
+   "chars": 77385,
+   "windows": {
+    "Ax30J1jsjT0": [
+     [
+      0,
+      1318
+     ]
+    ],
+    "ljRAZNiSbJI": [
+     [
+      2916,
+      3787
+     ]
+    ],
+    "chX2JzDETU0": [
+     [
+      2948,
+      3847
+     ]
+    ],
+    "sneMH8ENaHs": [
+     [
+      8555,
+      9555
+     ]
+    ],
+    "YkA3rSxTgMs": [
+     [
+      3182,
+      4268
+     ]
+    ],
+    "GU_2hGeuWC4": [
+     [
+      500,
+      1320
+     ]
+    ],
+    "GtTBv0vz-9I": [
+     [
+      3575,
+      4118
+     ]
+    ],
+    "vXa4V-S8_OM": [
+     [
+      2591,
+      3066
+     ]
+    ]
+   },
+   "tokens": 155799
+  },
+  "b4-00": {
+   "batch": "4",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b4-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b4-00.json",
+   "ids": [
+    "3OgZpam9VAI",
+    "nA3vuC-ovBk"
+   ],
+   "chars": 83681,
+   "windows": {
+    "3OgZpam9VAI": [
+     [
+      10200,
+      11160
+     ],
+     [
+      22440,
+      22740
+     ],
+     [
+      26760,
+      27600
+     ],
+     [
+      34320,
+      35160
+     ],
+     [
+      42000,
+      42600
+     ]
+    ],
+    "nA3vuC-ovBk": [
+     [
+      11760,
+      12600
+     ],
+     [
+      14100,
+      14940
+     ],
+     [
+      19620,
+      20460
+     ],
+     [
+      21840,
+      22680
+     ],
+     [
+      23220,
+      24060
+     ],
+     [
+      26700,
+      27060
+     ]
+    ]
+   },
+   "tokens": 145213
+  },
+  "b4-01": {
+   "batch": "4",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b4-01.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b4-01.json",
+   "ids": [
+    "lB8p_SCi-j4",
+    "nlWLJ8ZeI5k"
+   ],
+   "chars": 61719,
+   "windows": {
+    "lB8p_SCi-j4": [
+     [
+      7800,
+      8640
+     ],
+     [
+      10500,
+      11820
+     ],
+     [
+      14280,
+      15120
+     ],
+     [
+      19380,
+      20220
+     ]
+    ],
+    "nlWLJ8ZeI5k": [
+     [
+      5940,
+      6780
+     ],
+     [
+      12540,
+      13380
+     ],
+     [
+      36120,
+      36420
+     ],
+     [
+      41400,
+      42059
+     ]
+    ]
+   },
+   "tokens": 124435
   }
  }
 }

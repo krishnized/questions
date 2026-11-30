@@ -7,3 +7,73 @@ a8_-W2UAmdw 1:12:21 lead: the key word of the question («анализы») repl
 PAi5HW6atc0 1:20:21 scout: Line about Lava and Kusha singing the Ramayana reads like an answer to an unread chat question; no question audible.
 note: PAi5HW6atc0 5028: the scout reversed the surrender («предания Самудры Раме»); the caption reads «предания рамы саму[дре]», Rama's surrender to the ocean with a plan B. Fixed.
 note: VAZDSwyWbKU 3171: «моторе раз» kept as мадхурья-раса (the asker contrasts it with «все остальные расы») and «че-то не моя пробу принес… уннатоджвала-раса» as Господь Чайтанья: both read as certain.
+## batch 2
+cyB5uvA89qg 1:16:48 lead: a question about the broadcast recording, not on a subject :: Можно ли потом послушать лекцию в записи?
+7vQ2edd2yhA 2:44 scout: He opens by asking for leftover questions; one is about a Nityananda-... book and other books called non-authoritative because written by others under names of great associates (Vrindavana dasa Thakura). The captions blur which words are the question and which his answer, and he ends by deferring the topic to a later talk.
+7vQ2edd2yhA 1:06:31 scout: The window opens mid-answer (about partial and part-of-part expansions); the question itself lies before the window.
+7vQ2edd2yhA 1:09:08 scout: He says another person's question could not be taken for lack of time; that question is not audible.
+vQRLsr8gEN8 1:10:47 scout: He reads a 'penultimate' question about Krishna leaving Vrindavana and Mathura (and then talks of Radha, the parents' wish, Jiva Goswami's puppet reading); the question's wording is too garbled to reconstruct.
+slxHeiZEc8A 42:06 scout: Asker's side is missing; he replies 'А зачем ему во Вриндаван?' and speaks of Prahlada, Lakshmi, Shiva, Narada and Vrindavana, but the question itself was not captured.
+slxHeiZEc8A 44:41 scout: Only 'Угу.' is captured from the asker; he answers that Krishna may appear to great devotees at any time but not as a mass appearance. The question itself is not audible.
+slxHeiZEc8A 49:14 scout: Asker's question is not captured (only his 'Почему? Нет, это обыкновенные дживы'); he says the demons Krishna kills are ordinary jivas who attain liberation.
+slxHeiZEc8A 57:02 scout: Only 'Угу.' is captured; he then explains the word avatara versus avatari (Krishna and Chaitanya as the source of all avataras); the question is not audible.
+slxHeiZEc8A 40:51 lead: the question is two fragments with no audible subject: a reader cannot tell who is born :: Родиться, чтобы стать жёнами Господа, когда Кришна пришёл просто как юга-аватара?
+qIgLbaDZV-8 50:11 scout: Question not captioned (gap 2983-3011); only an answer about the authority of a book retelling Chaitanya-bhagavata and Chaitanya-charitamrita is heard, and the speaker may be another person.
+qIgLbaDZV-8 50:51 scout: Asker's question is audible only as 'кто является ...'; the text that follows (which Vyasa Vrindavana dasa Thakura means) may be his own rhetorical question.
+qIgLbaDZV-8 52:08 scout: Asker's question about the commentary in the Russian Chaitanya-bhagavata is not captioned; only his clarifying 'вы имеете ввиду русский перевод ... или' and his answer are heard.
+qIgLbaDZV-8 54:25 scout: Last question (about reading Chaitanya-bhagavata vs Chaitanya-charitamrita, or why the latter is higher) is garbled and mostly uncaptioned; only his answer from 3270 is clear.
+note: Packs of batches 2-3 were written by .work/brijabasi/winprep.py: an opening window (questions left from the day before, answered first) plus the closing questions, the talk between cut.
+note: Names read from garbles the captions carry: Валлабхачарья (балаба чаре, вал обучали, вала бояре; Fg80 355), Нрига (нарига, рыга, Риги; TZPY, cyB5), Аришта-асура (орешь-то асура, at Радха-кунда; Fg80 5349), Прадьюмна and Шамбара (TZPY 169), Патанджали (патан, yoga; cyB5 4638).
+note: TZPY 4803: the scout read «что было давно брама принадлежит брама» as «корова давно принадлежала»; answer cut to what is sure, the letter of Prabhupada (a story) left out.
+note: g_71NjFyyK0 (Мужской форум, a dialogue): his answers run 15-17K characters; kept what he dwelt on, checked by search.
+## batch 3
+GtTBv0vz-9I 1:07:39 lead: asker garbled, subject taken from the lecture's topic :: Как проявляется могущество проклятия в наше время?
+pJZRIlY-qjk 1:14:00 scout: A participant asks 'when is it considered that ... is already restored/present' after the invitation and worship, but the object is unclear in the captions and only 'Ага. Он банан покушал' follows, so neither a clear question nor an answer.
+Ax30J1jsjT0 4:38 lead: asker's turn garbled, wording reconstructed and the speaker assumed (scout's note) :: Говорилось, что для женщины благоприятно и важно предлагать что-то ушедшим родственникам, это её обязанность. Если она при этом поклоняется Господу, это нормально?
+wWJXyBoqHwQ 55:11 scout: Asker's words and his reply are too garbled to recover (something about the hidden nature of truth in the tradition of Jiva Goswami); he answers 'я бы так не сказал' but the point is unclear.
+wWJXyBoqHwQ 1:01:02 scout: Asker's words are not in the captions; his answer (about how other sampradayas read the Krishna-varnam verse: grammatically right but out of context) begins at 3662, with a further remark around 3753 ('двусмысленно') also without an audible question.
+wWJXyBoqHwQ 1:06:20 scout: Barely audible follow-up ('или смена эпох между югами'); his reply is about the order of the yugas, probably a clarification of the previous question, not recoverable.
+wWJXyBoqHwQ 56:48 lead: question reconstructed from three words (scout's note) :: Если истину видит тот, на ком милость, то видит ли её человек, который повторяет четыре круга?
+YkA3rSxTgMs 55:16 scout: Asker not transcribed; his reply describes how gandharvas, kinnaras and demigods look (human-like), question itself unknown
+YkA3rSxTgMs 56:46 scout: Asker not transcribed; his reply is about whether demigod forms change with the yugas, question itself unknown
+YkA3rSxTgMs 1:00:26 scout: Asker audible only as the name Sudarshana and later fragments; question about Sudarshana and expansions of the Lord's attributes cannot be reconstructed
+YkA3rSxTgMs 1:05:15 scout: Asker not transcribed; his reply is about how the Lord and associates can be in several places at once, question itself unknown
+YkA3rSxTgMs 1:07:49 scout: Asker mostly not heard (apparently about the 32 marks of a mahapurusha on someone, perhaps the Buddha); he defers the answer to tomorrow
+xSNmLFYzAow 55:31 scout: Asker's words almost inaudible (only 'на кого медитировать или почему она содержит'); his answer is about why the name Krishna Chaitanya contains the name Krishna, but the question itself cannot be recovered.
+xSNmLFYzAow 58:43 scout: Captions too broken to tell whether a question is asked, by whom, or what it is (something about the form being nectar).
+chX2JzDETU0 57:24 scout: The question about what to do when threatened may be his own rhetorical question or an audience member's; cannot tell, his answer starts at 3476
+chX2JzDETU0 52:41 lead: the question is not in the captions (gap 3139-3162); its topic only from his answer :: Что известно об уходе Господа Чайтаньи из этого мира?
+ljRAZNiSbJI 50:29 scout: Someone raises Abhirama Thakur and the whip; asker not heard, appears to be an addition to the guru-punishment paradox, not a question
+ljRAZNiSbJI 57:00 lead: asker not transcribed, question reconstructed from his reply :: Что делать, если гуру говорит что-то, не основанное на шастре?
+sneMH8ENaHs 2:28:01 scout: Asker not heard; his reply says the advice concerns only adults and children need not always obey, so the question itself is unknown
+sneMH8ENaHs 2:34:25 scout: Asker not heard; his reply says all needed from Bhaktivinoda's books is in Prabhupada's, question itself not recoverable
+sneMH8ENaHs 2:35:56 lead: question inferred from the premise he rejects :: Стирается ли среди вайшнавов понятие варны?
+note: YkA3rSxTgMs 3491 kept as paraphrase: the next day (xSNmLFYzAow 98) he says the question about Rama's «средний рост» was asked the day before.
+note: xSNmLFYzAow 3093: «питания перед америке» read as «Чайтанья-чаритамрита» (his answer speaks of the programme verses of Сварупа Дамодара there); xSNm 98: «не а груда паре мандала» as ньягродха-паримандала.
+## batch 4
+3OgZpam9VAI 7:39:40 scout: Asker says 'a small question' but the window ends before the question is heard.
+3OgZpam9VAI 9:38:39 scout: Asker's question inaudible; only his reply is audible (sages who neglected sankirtana, 'if they neglected consciously...'), so the question cannot be reconstructed without borrowing from his answer.
+3OgZpam9VAI 9:35:15 lead: question badly garbled, its sense a best reading (scout's note) :: Санньяса запрещена в Кали-югу: имеется в виду не та санньяса, которую давал и сам принял Шрила Прабхупада?
+lB8p_SCi-j4 2:12:55 scout: question asked after his invitation is not in the captions; the line at 8023 is already his answer
+lB8p_SCi-j4 3:07:22 scout: comment from the hall (a JBC lecture saying Duryodhana is Kali) with no clear question; he answers about Duryodhana's learning and qualities
+lB8p_SCi-j4 3:12:31 scout: fragment about the Pandavas after he closed the session; speaker and question unclear, no answer follows
+lB8p_SCi-j4 4:01:05 scout: question not in the captions; the line at 14478 is his reply about Maitreya becoming a great devotee
+lB8p_SCi-j4 5:26:15 scout: question not in the captions; he answers that the harder spiritual path is better, but the alternatives asked about are not audible
+nlWLJ8ZeI5k 1:41:49 scout: fragment about Kamsa's fear with no question or answer; probably a comment from the hall
+nlWLJ8ZeI5k 3:32:48 scout: cannot tell whether an audience member asked how this shows for us now or he put it rhetorically after an invited contribution
+nlWLJ8ZeI5k 3:34:55 scout: question not in the captions; the line at 12917 is his answer about Lord Chaitanya and the Vishnu forms
+nlWLJ8ZeI5k 1:50:24 lead: only «как так получилось» may be the asker's; the question itself is his «возникает вопрос», possibly rhetorical :: Как получилось, что Шукадева был так погружён в безличный аспект, если раньше участвовал в играх Господа попугаем Шукой?
+nlWLJ8ZeI5k 3:37:03 lead: the asker's words are not captured; the question was inferred from his reply :: Как одна личность может одновременно быть несколькими личностями?
+nA3vuC-ovBk 3:20:42 scout: Follow-up question (apparently whether Hiranyakashipu was liberated) is inaudible; only his reply 'he got liberation, just not at once' is audible.
+nA3vuC-ovBk 3:57:37 scout: Asker garbled and inaudible; his reply says a 'bhagavan' need not be a Vaishnava (guru of demons, Vasishtha also called bhagavan), but the question itself cannot be recovered.
+nA3vuC-ovBk 3:59:20 scout: One or more questions on Vallabhacharya (why Lord Chaitanya rejected his commentary yet Prabhupada quotes it) are inaudible; only his replies are audible, through about 14800.
+nA3vuC-ovBk 4:03:28 scout: The 'last question' is inaudible; his reply concerns the Bhagavatam as bhakti-shastra versus moksha-shastra, but the asker's words are not captured.
+nA3vuC-ovBk 6:07:03 scout: Question inaudible; his reply is about how a devotee in the Chaitanya-lila worshipped with Ganges water, tulasi and shaligrams (lines 22023-22104 may hold two follow-ups).
+nA3vuC-ovBk 6:09:01 scout: Question inaudible; he looks up the word 'shabala' (white with spots) and then says worshipping Shyama is surrender to His internal energy, so the asker's exact question is unknown.
+nA3vuC-ovBk 6:13:23 scout: Question inaudible; his reply is how to tell whether an offering is made with devotion (wanting to please the Lord versus wanting something in return), but the asker's words are not captured.
+nA3vuC-ovBk 7:27:30 scout: Question inaudible; his reply opens garbled on why the plow (hala) rather than a bow is carried and explains the plow as Sankarshana, the one who attracts to service.
+nA3vuC-ovBk 7:28:15 scout: Question inaudible; his reply refers to the 108 names of Nityananda and says he cannot recite them all, but what was asked is not captured.
+nA3vuC-ovBk 7:29:04 scout: Question inaudible and the answer too garbled (Nityananda, Vrindavana, Ganga, Vishvarupa?); the window also ends before it finishes.
+note: Batch 4: the four compilations («Лекции по Шримад Бхагаватам и Бхагавад Гите, Храм «Новая Навадвипа»», 11-12 h each) were cut to windows around every invitation that qmap.py finds (19 windows, 142K characters); questions after a lecture with no invitation phrase are not seen.
+note: nlWLJ8ZeI5k 36313: «когда он родился» at the end of the asker's line may be his reply or the asker's; answer left empty. nA3vuC-ovBk 22250: «овощного тантра» in the question not restored from his answer (he names Гаутамия-тантра himself).
+note: Names kept from garbles the captions carry twice: Гаруда-пурана (огорода порана, гарудов; 3OgZ 42444), Шукадева (что когда с вами, throughout nlWL).
