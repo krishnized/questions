@@ -152,3 +152,39 @@ nTUoMsk-oLo 4:33:04 scout: dialogue with one person seeking confirmation for a d
 nTUoMsk-oLo 5:36:02 scout: he summarises a letter in three jokey lines ('Папа, я созрел, что делать'); not a question put in the hall
 nTUoMsk-oLo 2:19:53 lead: question rebuilt from his answer: the asker is audible only as «Я борюсь вот с этим, хочу ваше мнение»; «презирать» is his word :: Я борюсь с привычкой презирать других людей. Как вы к этому относитесь, какое у вас мнение?
 note: batch 5: «Откровенная беседа в кругу преданных» from 4900 (141K characters, one pack). A small circle, yet askers are captioned almost never: 8 answer-places, no question in the captions. SJ2jRxK7BV4 (Krasnoyarsk seminar) read and left: a meeting and stories, no asker phrase.
+## batch 6
+Hl2G0uPAqdg 1:15:28 lead: note read, not taken up (he speaks of poetry and music in general) :: Что вы скажете о часто повторяемой у Омара Хайяма фразе, что лучше всего вообще не родиться, а счастлив тот, кто в неведении?
+MiuxjncNN7A 52:44 scout: note he cannot read (handwriting); no question audible
+MiuxjncNN7A 53:05 scout: he skips another note without reading it out
+MiuxjncNN7A 56:04 scout: how to make yogurt: sent to the women, not answered
+MiuxjncNN7A 1:00:07 scout: how to cook ghee: sent to the women plus a restaurant tip, not answered
+MiuxjncNN7A 1:00:38 scout: places leading to other dimensions: 'I told already', no answer
+MiuxjncNN7A 1:00:55 scout: which austerities to purify: put off to tomorrow
+MiuxjncNN7A 1:01:05 scout: man with 20 women: 'discussed yesterday' and a quip 'будет больно'
+MiuxjncNN7A 1:07:54 scout: how to drink milk: a joke answer ('из посуды')
+MiuxjncNN7A 1:12:16 scout: attitude to Christianity: 'already spoke about it'
+MiuxjncNN7A 1:15:21 scout: complaint note about the lectures with no question; he jokes it off
+MiuxjncNN7A 1:12:15 lead: note read, not taken up (he passes to Joan of Arc) :: Живут ли дети богов на Земле среди нас и в каком образе?
+M3doTEU_nnw 1:02 scout: notes on personal illnesses and problems that he says he cannot answer from a slip; no actual question text
+M3doTEU_nnw 39:12 scout: announces questions about witnesses of our actions; question text not captioned, only his list of witnesses
+70fkMcYs7KE 1:04:10 scout: repeat reiki question not captioned; only his reply that he is no specialist and it is their choice
+70fkMcYs7KE 1:07:30 scout: unreadable handwriting: he apologises and moves on, no question text
+70fkMcYs7KE 1:02:08 lead: local logistics (where to buy the books: «на выходе», the club address to be announced), of no use outside the hall :: Где можно приобрести литературу, о которой вы говорили?
+70fkMcYs7KE 1:02:29 lead: local logistics (where to get the predictions: in the shops) :: Где взять ведические предсказания?
+gzVeUixfTcs 1:14:31 scout: asker comments on the Bhaktivedanta Institute and a science-religion congress; no explicit question is audible
+gzVeUixfTcs 1:52:53 scout: question left over from the previous session, not captioned; he only says he is not Roerich, then turns to the loneliness question
+gzVeUixfTcs 1:56:36 scout: recording ends as the asker begins ('А вот наука'); question not captioned
+D2wPJL1ptYY 43:14 scout: question (apparently about Porfiry Ivanov) not captioned; only a garbled reply that the Vedas say nothing of him
+D2wPJL1ptYY 58:58 scout: question missing from the captions; only his answer about Mars and chakra petals is heard
+D2wPJL1ptYY 1:07:36 scout: note on the Nrisimha Purana that he cannot read; no question text and no answer
+D2wPJL1ptYY 18:34 lead: the note is read; his reply is at most one word («дурман») that cannot be told from the note :: Каково ваше отношение к искусству фэн-шуй?
+D2wPJL1ptYY 42:37 lead: the TM note again: he says he has answered it already («я уже…») :: Что вы скажете о Махариши и методе трансцендентальной медитации?
+D2wPJL1ptYY 1:05:04 lead: his reply is a joke («не переводить добро, не наливайте») :: Как быть с людьми, которые не пьянеют, сколько им ни наливай?
+D2wPJL1ptYY 1:08:13 lead: a statement in the note («молоко во взрослом возрасте не усваивается»), not a question :: В медицинской литературе говорится, что молоко во взрослом возрасте не усваивается организмом. Так ли это?
+fDXlQClXxKE 57:13 scout: someone asks something ('Что ты спрашиваешь?') but the words are not in the captions; he answers 'это апаси'
+fDXlQClXxKE 59:20 scout: asker's question not in the captions; the answer is about Buddhism versus Krishna consciousness
+mGU-J_LNA-w 1:43:19 scout: silly or rude questions (how clever, nationality, age) mocked and joked off; no answerable question
+note: Third lead read all 102 scout rows beside the captions (rv.py, wt.py, g.py); row times within 2 s except Hl2G0uPAqdg 4714 -> 4718.
+note: D2wPJL1ptYY 2688: answer null: the captions of his reply on masons are too broken on a sensitive point («избранный народ») to state his view.
+note: 70fkMcYs7KE 3728, 3749: dropped as local logistics (where to buy books and predictions); a judgement call.
+note: Clauses cut as not in the captions: «вне парампары», «подробнее завтра», «на Западе эта миссия неизвестна», «судить может лишь…» kept (in captions), «о которой сам лишь чуть-чуть слышал» (his irony about astrology, cut).
