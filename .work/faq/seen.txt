@@ -5,12 +5,15 @@
 -6XQcJatpx8
 -Ag1J23oZq8
 -CDl1XbTQO4
+-CzE8G3TId8
 -E2lmcAzNLo
 -EJwIWzADvA
+-I1l3IKSrIw
 -K1aMzys8vg
 -KJzD80YwHY
 -MaqIZNZx3g
 -Mnz8IAkshI
+-UHFm1kG8mA
 -Vng2LFzs7A
 -ZEQuUGnxsQ
 -_BHtIbdF_g
@@ -47,6 +50,7 @@
 1-GZadYOysY
 14Xwkvnsrgo
 14bcgyraMxQ
+15nnFjm5Chs
 16LEsY05UIw
 1Bjk40ebDRM
 1CgM2NIFeBo
@@ -70,6 +74,7 @@
 2-ZiNcAcvpI
 21Pv53V6sHk
 23RwxpEJXZY
+27M9NO9aVXo
 29hSDyOM__s
 29mQzCM3JZU
 2A_Tv5-Uyd8
@@ -82,6 +87,7 @@
 2LxHkNwDR4I
 2NMM7lyO8aY
 2ODJiwELj40
+2PpGYw4mdds
 2RqD6hPXoMQ
 2VDaY4bZKyo
 2W2iusonbDQ
@@ -118,6 +124,7 @@
 3bRaL3-Njss
 3eUsgouuBPk
 3sb0zf3bPPY
+3zvxN2E2ePI
 4-V853K4zsU
 40iY9lkIIVc
 41yU8eq_TTs
@@ -128,6 +135,7 @@
 490mVmwml1E
 4C2jH_BKYh8
 4GBcXVjDzNM
+4H0XvUeqNt4
 4HTJKRPakww
 4Hj-dqvfmYM
 4Jj3St4rDKE
@@ -207,6 +215,7 @@
 7EWAmAvKf3c
 7F0RD0_vIpY
 7I8wJIkx1sA
+7K4m3Wz_gSA
 7L2pvu7pmGM
 7N51IqSMSXU
 7SA0TVTLGhI
@@ -238,6 +247,7 @@
 8QJr37IWGuI
 8SZG6LPShDM
 8UDuDBOHMuE
+8WEq0zQQK5M
 8_-dOsbIsYk
 8eKsV1Pp7oE
 8fgybt_0cc0
@@ -304,6 +314,7 @@ AHmURU0Qi0o
 AJEmAGQ38S4
 ALUiBhaINFo
 APJ_VUS78d4
+ASXHNg4nwsI
 ASkkJdH3EQM
 AYCUY3L6RD4
 A_PtrtRAunw
@@ -446,12 +457,14 @@ Fz36obcWn-o
 G-V3Xl7i7W4
 G53F3_sxnb8
 G5XUMhO09v0
+G8HVTiM2NsQ
 GFJ9TDV8SFI
 GHRh2Ih_Vog
 GHbnlkBLz7E
 GHiblh2bgq0
 GKJrZbMPbDg
 GLnaMCbZtlQ
+GMN3tmycZUM
 GRg8UOMvPvw
 GTWilEIZHrg
 GU_2hGeuWC4
@@ -461,6 +474,7 @@ G_RPdXuyGL4
 G_yJCQGsiWs
 Gb4kNzrMLKQ
 Gczi-ObTI8s
+GdCBuclrT3Y
 GdVUCPxnEsY
 Gh2smMaZ2W0
 Gj24GZzD7jI
@@ -503,6 +517,7 @@ HlJrqKfRN7A
 HlwHaqHjDyg
 Hp_dHvIYXUQ
 HrlxGF72S6Q
+Hu16S0Gqijo
 HwK8wJjpScM
 HwiGP_PxaYg
 I-AKl4BWNdw
@@ -526,6 +541,7 @@ I_uRB-1-sBs
 Ic0VHAvAQzs
 Idv_0yi-Y5g
 Iej6RJDzCmA
+IgwUOl8SXaU
 IjNRoQokuvk
 Il5-zxhErgo
 ImRKLyOxpJo
@@ -547,6 +563,7 @@ JPCEyoZYRc4
 JPtXZIc9YeU
 JQ-J0QJIHTs
 JRvQqgRjdNw
+JUw-ifAvq60
 JXzp8tpB5Sw
 JYflRK5YYiM
 JjCXJlkg4ck
@@ -554,7 +571,9 @@ JjnX2vZRU8A
 Jvc4oTgbmPY
 Jvdzryx9N8I
 JyPaUnXfNpI
+K-4_-teeZKc
 K-t-WV658HE
+K1aVrO0wLCU
 K1yt5sadUzQ
 K2uFltbgkQ8
 K7wSYmUIXP4
@@ -574,6 +593,7 @@ Kdr7bSIrva4
 KgicGAhkWrU
 Kl39r7swMGw
 Koj5zkuhSZE
+Kq1ObbE_6C8
 Kw2PgAm9ypw
 Kx67-QyE3bg
 Ky9grTvEIkQ
@@ -584,6 +604,7 @@ L7rhedqvpFA
 L94JN8gLN2g
 LBosbJ0F0do
 LCmRRQ1yxqg
+LDtfzN8F-LM
 LEE26qG2DDc
 LJJR2JamOXU
 LJfFK9rh1Tc
@@ -604,6 +625,7 @@ Llaxu9bwwio
 Lpigi4zLhJI
 LqcTPGx4GvE
 LxEtZ2rLZl0
+LxfKlsvldFk
 LyCBmuMZ4Dk
 Lyyo4SRmNh0
 M1K7TJLLfhM
@@ -686,6 +708,7 @@ OLet0exrXUk
 ONODDZK91rc
 ONuBRvMXu-Q
 OPSDkd5o8-0
+OQQTCYRz5sc
 OSNsSEMHSBw
 OT5Uz0cb4lU
 OU_kKJ3bjLc
@@ -701,6 +724,7 @@ Ou5tTajF1KA
 OxrDP9FeIvA
 OyzqdM78N1U
 Oz-Y7iRVp-Y
+P13SavVbw_A
 P4nKyXed_TU
 P7cwY8ytrBM
 P8Uesvz9dHM
@@ -729,6 +753,7 @@ PcNRcWB0r1I
 PdBOB6uRm6c
 PjCMnZ6gChg
 PmV0abc6Im4
+PrSE9LAe8Us
 PveJnp5fVGc
 Q0jr1w1nH8w
 Q54e6p_FyXY
@@ -744,6 +769,7 @@ QRjvrz_SFGU
 QSPl_Cn4Uw8
 QV7W142ewmY
 QYonLYN9mvo
+Qcb2KdT4sqk
 QghYn3dPfnE
 QhGGcJ88Nko
 QiogL-FAExo
@@ -755,6 +781,7 @@ QsLM8qOtrH8
 QshyP3H_Cm4
 Qwvg8iH0z1s
 Qy-aKxIMQRw
+QyjZHBNwvj8
 R1ec8r-XTxo
 R4Ls8WyYKdc
 R4WkVZY0r0g
@@ -763,6 +790,7 @@ RA_UVf6Fe1I
 RB4q7ISeySw
 RBxp8VdJGok
 RCGnTJwZGNc
+RCUjSqwpL1Q
 RDuOXBCM_xA
 RGKgCeN-b7E
 RMv1ZNJE4UA
@@ -851,6 +879,7 @@ TiIa3Xjvep0
 TiKbP3giNT0
 Tifrp3UeLDo
 TjuuvxXf3ss
+Tjyu8s26j78
 Tkx8oKM8sUs
 ToWQNcV2D-A
 TpbniNUGeEo
@@ -892,6 +921,7 @@ UqjviWEkPvQ
 Ur4ZnUFk9os
 Ur76x2BT73s
 UsB2eteESps
+UtuZgfics5M
 UuVwpL-E3zs
 UxhmmbgU0yI
 Uxzxjd0Hft4
@@ -911,6 +941,7 @@ VLZmGN1WBKU
 VMhyhS-3Gwk
 VVDh8LwYJtw
 VV_XIFP8VH4
+VXJNwACTk-M
 VXfdx3TQDcw
 V_W4ksmORAM
 VbVv5T7N_EQ
@@ -950,6 +981,7 @@ WtJc7QAHMN4
 WvziK00MNHg
 WyPQfi5PhRw
 WzmrlLa0jO4
+X-cS685nCOE
 X0n6yizYQiY
 X3WOKCzsovU
 X4iS-0S4aos
@@ -1109,6 +1141,8 @@ axt27Y8ZEkQ
 b-Ffan8XD3M
 b0ahE3zQB4Y
 b3sToJi9BkE
+b4loS_WtcuE
+b9ugOaC15pU
 bAok8BWiHEw
 bB-c7HWyYzg
 bB5_QmRRjps
@@ -1119,7 +1153,10 @@ bIQ9qlRbxL4
 bMrBVxaMqbw
 bN8cbkWGD3c
 bOtcK0m26nM
+bS4HmTaauaE
 bUGcWcjkhFk
+bYVJAa-46kE
+bf0OO8b4HSo
 bhhkYboqQYk
 bm8e6Tz5GkE
 bw6H_q7OcGA
@@ -1141,6 +1178,7 @@ cH_K0K5aZT8
 cNNeIZ3exys
 cRW-MOdJ0ok
 cTLz4WJe6ww
+cTNysZkwBNU
 cU46pp_hmPI
 cZNY2dDuBQU
 cZYay0Acrgs
@@ -1158,6 +1196,7 @@ cwtXkwOPqRw
 cyB5uvA89qg
 cz3Cp4VfEjA
 d-l9c1SpedQ
+d1y28HaO6fw
 d4Oc-y-NENc
 d4eGJHMQ1Ug
 d4xQ2H7_Eis
@@ -1193,6 +1232,7 @@ e2VfEyt9Oqo
 e3ZY2uCfxUE
 e3u51kC2kws
 e50mg57HIsU
+e61yMvkq30k
 e7REo3vCFQw
 e7aINxY-Kn0
 e9QP3LVUO0o
@@ -1200,6 +1240,7 @@ e9WeNlaak18
 eGfhB6ESL5Y
 eHYEsypYhfo
 eIVT_bjyHyY
+eK7H19hWU4k
 eKs5-OkDPgc
 eLGo47r6cnI
 eNVBukqIDHo
@@ -1214,14 +1255,18 @@ emmAJQdCQI8
 enlx2zsp3ZI
 ep7WzaJwaL8
 eq8aRM8hdAg
+eqNaL9B-Voc
 eqkS2RzlM2Q
 eqtY7dAiZWc
 er1j1x4Chn0
 evJk6soUBzY
+evVBkw-oF1U
+evm41cAaD04
 evqpbq-DYbk
 expfAcdtBeg
 f0MsKi87QOI
 f1L-UTd96Mk
+f4sJ00GhlFY
 f7QerFEuc3Q
 f9G5f6GwLjU
 fAzBvB3thlA
@@ -1232,6 +1277,7 @@ fO9YcHmXviw
 fRmAvpBvYUM
 fUHqRT4dgo4
 fVvkVUApp24
+fY7OTxam4v0
 fZ13KU7mCXY
 fZMIzZ4KtfQ
 faEbW0Vfcbw
@@ -1256,6 +1302,7 @@ gDiSCl60n0Y
 gFJg-q4M_pI
 gFMh5cp-zDo
 gG_jru_NR8c
+gGg62sc1F8M
 gGj_prPO42c
 gOkmTy1_VaQ
 gQ0RWByaTaQ
@@ -1306,6 +1353,7 @@ hl9Bs0_Tbzk
 hld84Uqdi5w
 hm9gRCV7I2U
 hrVe_CDVxnI
+hsEo6wws_Nc
 https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetvjortaya-utrennyaya-progulka.html
 https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/chetyrnadcataya-utrennyaya-progulka.html
 https://www.ahakimov.com/vedic/vedy-v-tekstovom-formate/jizni-proishodit-iz-jizni/desyataya-utrennyaya-progulka.html
@@ -1355,6 +1403,7 @@ i6KFKwjhAQ4
 i9Jwd2MYZHA
 iAy6xXRzIBk
 iB6cXDn39pk
+iER-kuwAH08
 iFYt4yO-21g
 iL_1UD3RC3U
 iMqsYXT9sVA
@@ -1363,6 +1412,7 @@ iP5TxqmAdfw
 iQjMCShFM7s
 iRkV_apBkUc
 iT9TiogP5CU
+iVk1uZqmuS8
 iWy66pnAelU
 iXHJr72-mAI
 iZQJm59VLpY
@@ -1416,6 +1466,7 @@ kBxL4LCbqj8
 kDvD4BVgBPs
 kEWr9hJz-vk
 kEl3dd-whRQ
+kFWDUA-b7qw
 kGq_Ir4fNvk
 kH3E9Lu0HRk
 kJMj7vIys88
@@ -1441,6 +1492,7 @@ kw5SO5oNZsg
 kxvOtQKPZH4
 kzcnT8I2r18
 kzh4wf9z5vE
+l0q8gYCFs4w
 l3HhG3OTP9o
 l4jF_DHcjQg
 l82_MXnhcPA
@@ -1482,6 +1534,7 @@ m3q_z7GjP2c
 m5bg5KqAmmI
 m6g4dkCoSi0
 m6vPrZIo6ZE
+m7DLa2_P6KI
 mAXi1P0XgbU
 mDGe4LpV-TQ
 mEzdsUWuz4Y
@@ -1500,7 +1553,9 @@ mXx9SI6zpd4
 mbtTOf07enc
 mcWgqCY7oOg
 md21ocKIiwQ
+mfV4G7_oh1M
 mfcDkDI0YW0
+ml6C-0q5HpE
 mln7OpSjoWQ
 moofaf8OpcI
 ms1OAeqKZCw
@@ -1526,6 +1581,7 @@ nnF5lua7HSg
 noOHJbgRl60
 npspWE0EjVQ
 nsEFxQkZc9o
+nu11K27b4Ew
 o3_0GVZJXUU
 o6BEYUq1Q_Q
 o7qlIMlSUoA
@@ -1565,6 +1621,7 @@ pC51YBwnJ7k
 pDHSHlanmNY
 pDLILmC2rNs
 pDQgZ23eeNM
+pEatr1NZsMc
 pFhv8e1kaDw
 pISKz7iZiI4
 pKdptxWS0qs
@@ -1644,6 +1701,7 @@ rxIr8dBkOdE
 rxx9nuHPZ58
 ryGv5WAek80
 s-eh6XiKSJ0
+s3I9HBKv3Ag
 s4vFXw2MaOk
 s68nR5-t-xw
 s6gjx1QvgXk
@@ -1689,6 +1747,7 @@ tGLG6zfo_I4
 tI2hnehWxxM
 tIjkfsdTPmc
 tLfmuPNhQjM
+tPgnqsefA5I
 tTUGLvO23F4
 tTVo6jx1JGo
 tXQ744ZGcDw
@@ -1703,6 +1762,7 @@ tkdoT8EMwhU
 trCzHTvusBY
 ttNlnRZ2UPI
 tuQxohFRuuY
+tvzILj_QVIc
 txAYESa3Mok
 u0uFF_rrN98
 u4wIkwQpSLQ
@@ -1719,6 +1779,7 @@ uUZiQDwK8VY
 uUjhLpKC_Jo
 uYE2qrc_oew
 u_e79MQCKY8
+u_mNBLydEhg
 ubRDYN41qf4
 ubc6PqejpME
 uf3t1Bm2QoE
@@ -1742,6 +1803,7 @@ vADi9lkbRIk
 vBdzca4dgHU
 vC9KzSi_9yk
 vEUjc6IJgy8
+vLFhy1Wkg4o
 vQRLsr8gEN8
 vRQmXzngiv8
 vSNqMLwn8MI
@@ -1779,6 +1841,7 @@ wWDhjQhrYwU
 wWJXyBoqHwQ
 w_5B-i-fSoQ
 wbRxE_EOUCk
+wcOrhkGQ_nE
 wqYs1nkZ_nU
 wqarcZ8Bgfo
 x-gQ9147fJE
@@ -1787,6 +1850,7 @@ xCs_bi3oXY0
 xDnblsWUnss
 xEJKzaOrAtE
 xFx19PBJMe8
+xGAXQNqjK5Q
 xIecrfb0ah4
 xKBbKgm6l3M
 xLMOJEHeAAw
@@ -1824,6 +1888,7 @@ yJDwkPNGGUg
 yMzVtcyw550
 yTr3o0KReqs
 yY2HVtu5Yes
+yavIRwryOto
 ybUCRTyaEO4
 ycxQRfGMLDc
 ye-kqcb3qiQ
