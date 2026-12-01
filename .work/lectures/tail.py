@@ -65,7 +65,9 @@ def tail(f, title=''):
     # text with each word's start offset, so that a phrase match maps back to a second
     text, at = '', []
     for t, w in ws:
-        at.append((len(text), t)); text += re.sub(r'[^\w\s-]', '', w.lower().replace('ё', 'е')).strip() + ' '
+        w = re.sub(r'[^\w\s-]', '', w.lower().replace('ё', 'е')).strip()
+        if w.startswith('-') and text: text = text[:-1]           # Whisper writes «какие -то», «что -нибудь»: the particle joins its word
+        at.append((len(text), t)); text += w + ' '
     offs, inv, hits, invited = [o for o, _ in at], re.compile(INV), [], []
     for m in CUE.finditer(text):
         t = at[bisect.bisect_right(offs, m.start()) - 1][1]       # the second of the word the match starts in
