@@ -2233,14 +2233,19 @@
    "date": "4 апреля 2020",
    "iso": "2020-04-04",
    "upload": "20200405",
-   "status": "scouting",
+   "status": "written",
    "from": 1051,
    "chars": 25342,
    "why": "phrases",
    "heading": "Конференция zoom",
    "batch": "11",
    "pack": "b11-02",
-   "part": 26042
+   "part": 26042,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 44061
   },
   "imBbQ35OYnw": {
    "order": 134,
@@ -2249,14 +2254,19 @@
    "date": "6 марта 2020",
    "iso": "2020-03-06",
    "upload": "20200308",
-   "status": "scouting",
+   "status": "written",
    "from": 1243,
    "chars": 52812,
    "why": "phrases",
    "heading": "Конференция zoom",
    "batch": "11",
    "pack": "b11-00",
-   "part": 54416
+   "part": 54416,
+   "rows": 8,
+   "answers": 8,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 60999
   },
   "wqarcZ8Bgfo": {
    "order": 135,
@@ -2265,14 +2275,19 @@
    "date": "21 февраля 2020",
    "iso": "2020-02-21",
    "upload": "20200222",
-   "status": "scouting",
+   "status": "written",
    "from": 2050,
    "chars": 20309,
    "why": "hand",
    "heading": "Конференция zoom",
    "batch": "11",
    "pack": "b11-01",
-   "part": 50313
+   "part": 50313,
+   "rows": 9,
+   "answers": 9,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 72018
   },
   "fAzBvB3thlA": {
    "order": 136,
@@ -2281,14 +2296,19 @@
    "date": "1 февраля 2020",
    "iso": "2020-02-01",
    "upload": "20200209",
-   "status": "scouting",
+   "status": "written",
    "from": 3460,
    "chars": 49879,
    "why": "phrases",
    "heading": "Конференция zoom",
    "batch": "11",
    "pack": "b11-01",
-   "part": 51519
+   "part": 51519,
+   "rows": 8,
+   "answers": 8,
+   "nulls": 0,
+   "drops": 7,
+   "tokens": 73745
   },
   "16LEsY05UIw": {
    "order": 137,
@@ -2297,14 +2317,19 @@
    "date": "10 января 2020",
    "iso": "2020-01-10",
    "upload": "20200118",
-   "status": "scouting",
+   "status": "written",
    "from": 0,
    "chars": 53026,
    "why": "hand",
    "heading": "Конференция zoom",
    "batch": "11",
    "pack": "b11-00",
-   "part": 60942
+   "part": 60942,
+   "rows": 5,
+   "answers": 5,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 68315
   },
   "2ODJiwELj40": {
    "order": 138,
@@ -2313,14 +2338,19 @@
    "date": "27 декабря 2019",
    "iso": "2019-12-27",
    "upload": "20200101",
-   "status": "scouting",
+   "status": "written",
    "from": 1470,
    "chars": 28866,
    "why": "hand",
    "heading": "Конференция zoom",
    "batch": "11",
    "pack": "b11-02",
-   "part": 43421
+   "part": 43421,
+   "rows": 10,
+   "answers": 10,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 73465
   },
   "sWRmAvJdHUs": {
    "order": 139,
@@ -2381,14 +2411,19 @@
    "date": "26 июля 2019",
    "iso": "2019-07-26",
    "upload": "20190801",
-   "status": "scouting",
+   "status": "written",
    "from": 959,
    "chars": 25091,
    "why": "phrases",
    "heading": "Конференция zoom",
    "batch": "11",
    "pack": "b11-02",
-   "part": 26080
+   "part": 26080,
+   "rows": 7,
+   "answers": 7,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 44126
   },
   "8A4-S_0teMo": {
    "order": 144,
@@ -3044,7 +3079,8 @@
     "imBbQ35OYnw",
     "16LEsY05UIw"
    ],
-   "chars": 115358
+   "chars": 115358,
+   "tokens": 129314
   },
   "b11-01": {
    "batch": "11",
@@ -3054,7 +3090,8 @@
     "wqarcZ8Bgfo",
     "fAzBvB3thlA"
    ],
-   "chars": 101832
+   "chars": 101832,
+   "tokens": 145763
   },
   "b11-02": {
    "batch": "11",
@@ -3065,7 +3102,8 @@
     "09z_iGhDtXk",
     "2ODJiwELj40"
    ],
-   "chars": 95543
+   "chars": 95543,
+   "tokens": 161652
   }
  }
 }
