@@ -1,4 +1,4 @@
-# id	verdict	reason   (verdict: a start second | skip | dup:<id>); applied by hand.py after every `lec.py plan madana`
+# id	verdict	reason   (verdict: a start second | skip | dup:<id> | noagain: a second look whose new start the lead read as talk); applied by hand.py after every `lec.py plan madana` and `lec.py again madana`
 vcj1YwF8Grs	dup:yjzyQZk62Nw	«Вопрос 1», a clip of the 22.11.2020 session
 iyJDJSeh9-U	dup:yjzyQZk62Nw	«Вопрос 3», a clip of the 22.11.2020 session
 xux01tkf-7o	keep	«Вопрос 2» clip; its one question is kept here, not in yjzyQZk62Nw
@@ -22,3 +22,18 @@ VY-OjXPaJ1o	skip	`turns` start at 53 min false: his questions to the hall on coo
 Sb8o7TRE6SA	5060	«Есть ли какие-то у вас… мысли по тому комментарию» at 84:54 of 89, then a hall question on attraction to sadhus; tail.py said none
 ZwyckHmDTac	5480	a remark at 91:52 («что-то вы хотели добавить?»), a hall question on ancestors at 92:48, a last one cut by the recording end; tail.py said none
 1hvrn550wmA	3570	a hall question at 59:44 of 66 («А можно вопрос задать… если Кришна хочет, чтобы все души вернулись»); tail.py said none
+HPm1BY7_oZo	noagain	2026-12-01: new start 18:00 from speaker turns alone, 0 phrase hits; the dialogue lecture read before (hand start 5100)
+23RwxpEJXZY	noagain	2026-12-01: 65:44 his story («у него появился вопрос в конце»), 69:39 a co-presenter's «У меня вопросов понятия нету» inside his story; talk to 80:00
+5NJGRL747NU	noagain	2026-12-01: 40:29 «Может у вас вопросы какие-нибудь есть? Появились? Нет.», then he reads on to 59:42
+trCzHTvusBY	noagain	2026-12-01: 48:54 «очень важный вопрос» (his), 55:39 «в чате» about the spelling of «перепонка»; talk to 72:36
+hZ_mzL7564g	noagain	2026-12-01: 48:48 his plan («если какие-то вопросы у вас возникнут по комментарию»), then the verse and purport; no hall turn to 88:00
+Napm2VLwy4A	noagain	2026-12-01: 21:17 «если у вас будут какие-то вопросы… поднимайте руки», none raised; 32:12 «есть два вопроса» his; talk to 55:35
+m3q_z7GjP2c	noagain	2026-12-01: 24:16 a story («задам ему этот вопрос»), 28:34 his astrologer story; talk to 60:23
+dFUpRa-2RS4	noagain	2026-12-01: 30:36 «Примите, пожалуйста, мои поклоны» and «Скажите, пожалуйста» are letters to Prabhupada he quotes; 74:26 a story; talk to 79:39
+bzXMIWamNoA	noagain	2026-12-01: 44:31 a story («можно задать ему вопрос»), 46:30 «Вопрос такой» read from a book of questions and answers; talk to 73:35
+rtqz1OhyfTw	noagain	2026-12-01: 43:44 «может у вас вопросы есть… Говорите», the hall silent, he goes on; talk to 77:28
+v_s9IGZLn4w	noagain	2026-12-01: 21:06 «Я хотел спросить преданных, которые вчера хотели… получить книгу» (an announcement), 22:39 «в чат фестиваля»; talk to 65:57
+ornY6IJ2AeY	skip	read 2026-11-30 and 2026-12-01: invites hands at 35:33 mid-talk, none follow; talk to the end
+NhPnDwprNxE	skip	80:25 «Какие-то есть дополнения или вопросы? Или уже времени нет у нас на вопросы…», «Времени точно нет», the end
+MkCmZMl0kLs	skip	59:25 «у нас нет времени на вопрос… в 9:15 ещё 3 минуты есть на вопрос», then kirtan to the end
+f-Briu1-SSk	skip	50:42 «вы ска[жете]» in his words to Krishna; ends «не будем останавливаться на вопросах»

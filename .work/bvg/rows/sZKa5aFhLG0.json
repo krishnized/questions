@@ -2,6 +2,19 @@
  "id": "sZKa5aFhLG0",
  "rows": [
   {
+   "sec": 4336,
+   "label": "1:12:16",
+   "q": "Вы говорили про шаранагати, которое догматик понимает неправильно. Какое тонкое умонастроение позволяет нам быть искателями духовной истины, а не скатываться в догму?",
+   "ctx": null,
+   "tags": [
+    "Бхакти",
+    "Философия"
+   ],
+   "a": "Недогматическое предание отдаёт всё, кроме разума: человек постоянно спрашивает себя, что нравится Кришне, и выбирает каждый день, а не применяет готовый рецепт и не считает, что уже всё отдал.",
+   "a_at": 4427,
+   "source": "asker"
+  },
+  {
    "sec": 5113,
    "label": "1:25:13",
    "q": "В моменты духовной слабости я вместо признания, что сейчас плохо, вспоминаю былые заслуги. Какой должна быть реакция искреннего искателя в такой момент упадка?",
@@ -28,5 +41,5 @@
    "source": "asker"
   }
  ],
- "format": "Panel conversation with several teachers answering and almost no speaker marks, so who is Бхакти Вигьяна Госвами has to be inferred from third-person mentions of 'Махарадж' and from the asker addressing the presenter."
+ "format": "A panel conversation among teachers where the line between a question to him and a remark among colleagues rests only on the address 'Махарадж'."
 }

@@ -1,0 +1,18 @@
+{
+ "id": "i0hg3he7oWs",
+ "rows": [
+  {
+   "sec": 4190,
+   "label": "1:09:50",
+   "q": "Почему Кришна держал холм Говардхан именно на мизинце?",
+   "ctx": null,
+   "tags": [
+    "Кришна"
+   ],
+   "a": "Правой рукой Кришна играл на флейте. По одному из слышанных объяснений, Индра обрушил на Кришну всю мощь, а Кришна показал, что справится мизинцем левой руки, и даже через своего преданного, Говардхана.",
+   "a_at": 4184,
+   "source": "asker"
+  }
+ ],
+ "format": "The one question comes from the hall as a single garbled caption line inside a story-filled lecture, so its exact wording has to be guessed from his answer."
+}

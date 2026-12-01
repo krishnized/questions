@@ -2,6 +2,19 @@
  "id": "7V_6fufIjn4",
  "rows": [
   {
+   "sec": 5149,
+   "label": "1:25:49",
+   "q": "Когда я был брахмачари, гуру говорил, как делать, а теперь говорит: ты уже взрослый, решай сам. Как понять, чего Кришна от меня хочет, когда передо мной выбор?",
+   "ctx": null,
+   "tags": [
+    "Гуру",
+    "Свобода-выбора"
+   ],
+   "a": "Нужны верные друзья, которым доверяешь и даёшь право себя ругать. Критерий выбора жилья, заработка, круга общения: даёт ли он регулярное общение с вдохновляющими преданными; остальное детали.",
+   "a_at": 5346,
+   "source": "asker"
+  },
+  {
    "sec": 5535,
    "label": "1:32:15",
    "q": "Мне хочется получать ответ от Кришны, и когда понимаю, что сделала то, чего Он хочет, приходит неимоверная радость. Как войти в это состояние и как его сохранить?",
@@ -29,5 +42,5 @@
    "source": "asker"
   }
  ],
- "format": "A second speaker is on the stage, the first stretch is mid-discussion, and the first asker's long account has to be compressed to one question."
+ "format": "Garbled captions and a co-answering senior devotee make the boundaries of the answer and some speakers uncertain."
 }

@@ -2,6 +2,19 @@
  "id": "ye-kqcb3qiQ",
  "rows": [
   {
+   "sec": 3298,
+   "label": "54:58",
+   "q": "Когда ум соприкасается с духовной энергией, что происходит с тонким телом, которое уже не причина перехода в другое тело? Можно ли это визуально представить?",
+   "ctx": null,
+   "tags": [
+    "Тонкое-тело",
+    "Реинкарнация"
+   ],
+   "a": "Практика переваривает тонкое тело, как пища огнём пищеварения: оболочки ума и аханкары растворяются, остаётся очищенная читта, а духовные самскары становятся основой духовного тела.",
+   "a_at": 3339,
+   "source": "asker"
+  },
+  {
    "sec": 3775,
    "label": "1:02:55",
    "q": "Как тема половой природы ума связана с четырьмя уровнями звука, о которых вы часто говорите? Мне кажется, она связана и с темой этого стиха.",
@@ -28,5 +41,5 @@
    "source": "read"
   }
  ],
- "format": "The excerpt opens inside an answer whose question was cut off, and the captions garble the Sanskrit names of the levels of sound."
+ "format": "The asker's clarification of the same question comes in the middle of his answer and must be merged rather than made a row."
 }

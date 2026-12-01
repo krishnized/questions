@@ -2,6 +2,19 @@
  "id": "T8OyaE3o-FY",
  "rows": [
   {
+   "sec": 4684,
+   "label": "1:18:04",
+   "q": "Вы сказали, что тревога и страхи идут от майи и в преданном служении их быть не должно. А если они всё же есть, больше, чем в мирском деле, значит ли это, что служение не чистое?",
+   "ctx": null,
+   "tags": [
+    "Служение",
+    "Психология"
+   ],
+   "a": "Служение сочетает полное напряжение сил с внутренним расслаблением, идущим от предания и понимания, что результат от меня не зависит. Без расслабления оно становится источником стресса.",
+   "a_at": 4734,
+   "source": "asker"
+  },
+  {
    "sec": 5348,
    "label": "1:29:08",
    "q": "Чтобы выйти на уровень трансцендентной бхакти, нужно сначала стать хорошим человеком, или можно сразу попробовать?",
@@ -41,5 +54,5 @@
    "source": "asker"
   }
  ],
- "format": "Askers are garbled or fragmentary, a mid-line speaker change at 5338 is a guess, and one answer is too broken to state."
+ "format": "The stretch opens inside his reply to an earlier question that is outside the text, so that exchange cannot be turned into a row."
 }

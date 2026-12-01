@@ -2,6 +2,19 @@
  "id": "MUQmd-Gjdi0",
  "rows": [
   {
+   "sec": 5009,
+   "label": "1:23:29",
+   "q": "Чтобы приехать на фестиваль, я отпросилась с работы, и живу в квартире непреданного родственника. Это неправильная зависимость?",
+   "ctx": null,
+   "tags": [
+    "Работа",
+    "Семья"
+   ],
+   "a": "Внешне можно смиренно просить разрешения, но внутренне не зависеть от ответа. Если не уважают, надо искать другое место и отдаляться, даже от родителей: уважение минимальный фундамент отношений.",
+   "a_at": 5032,
+   "source": "read"
+  },
+  {
    "sec": 5263,
    "label": "1:27:43",
    "q": "Как вести косвенную проповедь новым людям, которым пока важно исполнение желаний, а не приближение к Господу, ведь они иногда пугаются прямого упоминания?",
@@ -15,5 +28,5 @@
    "source": "read"
   }
  ],
- "format": "The question arrives mid-line after his own sentence with no greeting, so whether it is read out or spoken is a guess."
+ "format": "The window is the lecture's closing section, then notes read out by the host, the last of which is cut off before his answer."
 }

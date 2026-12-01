@@ -1,5 +1,20 @@
 {
  "id": "9pYpu8T1Y98",
- "rows": [],
- "format": "The asker's question is a garbled premise with no explicit question, so q rests on his reaction ('I knew you would ask this') and the topic of his answer."
+ "rows": [
+  {
+   "sec": 4430,
+   "label": "1:13:50",
+   "q": "Если по «Бхагавад-гите» всем управляют гуны, получается, что выбор есть только у преданных? Какой шанс у материалистов, чьи поступки предопределены кармой, и какой выход у всего человечества?",
+   "ctx": null,
+   "tags": [
+    "Свобода-выбора",
+    "Гуны",
+    "Карма"
+   ],
+   "a": "Господь управляет, учитывая выбор живых существ: у непреданных три гуны, у преданных есть ещё вишуддха-саттва. Через общение меняется судьба; укрепляться нужно общением о духовной реальности.",
+   "a_at": 4495,
+   "source": "asker"
+  }
+ ],
+ "format": "Both askers are badly garbled in the captions, and the first question leans on a premise from earlier in the lecture that is only partly audible."
 }

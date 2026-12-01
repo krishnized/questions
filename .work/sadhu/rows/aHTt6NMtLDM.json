@@ -2,6 +2,31 @@
  "id": "aHTt6NMtLDM",
  "rows": [
   {
+   "sec": 582,
+   "label": "9:42",
+   "q": "Если и дальше возить преданного, который относится к этому потребительски, получит ли он благо или только укоренится в потребительском настроении?",
+   "ctx": null,
+   "tags": [
+    "Служение",
+    "Проповедь"
+   ],
+   "a": "Смотреть надо не на отдельный поступок, а на тенденцию человека, и важно, чем мотивирован сам тот, кто возит.",
+   "a_at": 644,
+   "source": "asker"
+  },
+  {
+   "sec": 2035,
+   "label": "33:55",
+   "q": "Лидер уже не отвечает нужным качествам, но засиделся: мы аккуратно пытаемся его отстранить, а он держится за чувство участия. Что делать, как перевести лидера в не-лидеры?",
+   "ctx": null,
+   "tags": [
+    "ИСККОН"
+   ],
+   "a": "В автократии лидера просто заменяют. В коллегиальной культуре нужен общий кодекс чести: ценности, принципы, правила; не исправляющегося нарушителя принципов убирает не человек, а кодекс.",
+   "a_at": 2114,
+   "source": "asker"
+  },
+  {
    "sec": 3429,
    "label": "57:09",
    "q": "Вы говорите, что коллегиальную систему можно создать на уровне мадхьяма-адхикари, а каништа-адхикари не могут. Разве это не тупик?",
@@ -102,5 +127,5 @@
    "source": "asker"
   }
  ],
- "format": "A workshop on collegial leadership where participants mostly comment, sum up and add remarks rather than ask, and the captions merge speakers, so many turns are not clear questions."
+ "format": "A leaders' sangha meeting where he draws answers from the room and co-leaders add comments, and caption gaps swallow the askers' turns, so most questions can only be dropped."
 }

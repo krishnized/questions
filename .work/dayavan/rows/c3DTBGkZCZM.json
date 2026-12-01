@@ -1,0 +1,18 @@
+{
+ "id": "c3DTBGkZCZM",
+ "rows": [
+  {
+   "sec": 3117,
+   "label": "51:57",
+   "q": "Что потом делать с этой водичкой, выливать её? А пить нельзя?",
+   "ctx": null,
+   "tags": [
+    "Поклонение"
+   ],
+   "a": "Воду лучше стряхнуть на землю, пить её не надо: не знает, что будет, нигде не сказано. Потом нужно поклониться, чтобы Кришна принял.",
+   "a_at": 3121,
+   "source": "asker"
+  }
+ ],
+ "format": "A two-minutes-left exchange where the asker's and his lines are separated only by >> marks, and the water's purpose lies before the text."
+}

@@ -2,6 +2,20 @@
  "id": "GFJ9TDV8SFI",
  "rows": [
   {
+   "sec": 2886,
+   "label": "48:06",
+   "q": "Один преданный боится, что его тоже снесёт, как тех, кто отошёл от практики. Мы решили, что помогает молитва о служении, но ум хитрит. Как ещё обезопасить себя?",
+   "ctx": "Из созвона группы",
+   "tags": [
+    "Психология",
+    "Молитва",
+    "Садхана"
+   ],
+   "a": "Бесстрашие приходит от полной зависимости от Кришны и прибежища в служении, а не в управлении. Чистые преданные не боятся даже падения, лишь бы там было служение, радующее Кришну.",
+   "a_at": 3663,
+   "source": "asker"
+  },
+  {
    "sec": 3905,
    "label": "1:05:05",
    "q": "Как возродить в себе нормальный здоровый энтузиазм, чтобы хотелось что-то делать и в духовной жизни, и в материальной?",
@@ -66,5 +80,5 @@
    "source": "read"
   }
  ],
- "format": "Answers run for minutes of lecture-style talk with audience asides mixed in, so the main point and a_at had to be picked out of a long stretch."
+ "format": "His long answer is interleaved with his own questions to the hall and the audience replies, so the main point had to be picked out of a wandering talk."
 }

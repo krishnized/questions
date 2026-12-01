@@ -108,3 +108,28 @@ HZ1ah3m5Htw 17:38 scout: TV host repeats a question about a favourite Gita verse
 HZ1ah3m5Htw 21:51 scout: TV host asks where the book can be bought; interviewer's question in a show, not an audience question
 note: md21ocKIiwQ 4206: answer removed, its words are not in the garbled captions
 note: SfSqIw9MdYI: a TV interview, its one row is the host's question (policy as ASkkJdH3EQM)
+## batch 5
+Lpigi4zLhJI 1:01:50 lead: second look: the first old row (3712), already on the page :: Как мужчине оставаться принципиальным и верным своей цели, давая семье защиту, и при этом проявлять мягкость, заботу и внимательность к жене, детям, родителям?
+mtp_dX2PDXs 25:34 scout: A panelist asks whether parents without a spiritual worldview have any chance; it is answered by another participant (thanked as Alexey at 1676), not by him
+mtp_dX2PDXs 30:17 scout: A panelist asks what to do now that such values are no longer passed on by culture; the asker is unnamed and nothing shows that he is the one who answers from 1870
+H_ngvPVBtW8 1:04:27 scout: Asker's turn is missing from the captions (gap after the handover); his answer concerns the Tomsk court case over the Bhagavad-gita and association with materialists, but the question text cannot be recovered.
+H_ngvPVBtW8 1:09:50 scout: He invites a second question but the asker is not in the captions; his answer is about devotees who leave the community, question text cannot be recovered.
+H_ngvPVBtW8 1:15:07 scout: About 60 s caption gap before his answer on love and respect; a hall question is likely but unheard, and it may be his own continuation.
+H_ngvPVBtW8 1:17:56 scout: Asker unheard (captions have only the word 'мать' after he asks for a question); his answer is about dealing with an unpleasant companion, question text unknown.
+H_ngvPVBtW8 1:22:53 scout: About 75 s caption gap before his answer about helping aggressive, parasitic people; the question is unheard.
+H_ngvPVBtW8 1:28:49 scout: About 40 s caption gap before his answer on intellect and mind; question unheard, and the stretch is cut off while he is still answering.
+H_ngvPVBtW8 59:39 lead: question rebuilt from his answer: the asker is off-mic (70 s gap) and he does not restate it, as the 8 off-mic questions the first lead dropped here :: Правильно ли быть патриотом своей нама-хатты и общины? Как при этом защищать преданных от нежелательных влияний?
+7nc16uYB0r8 1:33:21 lead: second look: the first old row (5601), already on the page :: Успешность общины зависит от того, есть ли в ней личность такого уровня, но таких мало, на всех не хватит. Что делать, если такой личности нет?
+aHTt6NMtLDM 16:57 scout: Someone's case (a person asks to be let into the family, the speaker does not want to drive him) with no audible question and a caption gap before it; his reply at 1043 is a general stance
+aHTt6NMtLDM 20:04 scout: The asker's turn is not captured (only the word 'проект'); his reply at 1243 addresses a case of a manager manipulating with spiritual phrases
+aHTt6NMtLDM 23:08 scout: The question fell into a caption gap (1345 to 1388); he answers that this is the tendency discussed earlier and that a project can be closed only when it appears
+X0n6yizYQiY 45:03 scout: Asker's words too garbled to make out the question (something about speaking to a future wife of plans whose means are unknown); his reply on not promising and not saying «I don't know how» follows.
+X0n6yizYQiY 57:43 lead: second look: the first old row (3463), already on the page :: Как понять настоящую цель, исходящую из сердца, если цель может исходить и от ума?
+axC7l57lrA4 45:43 lead: second look: the first old row (2758), already on the page :: Можете рассказать про семейные ценности?
+sj30vw1kPuY 44:38 scout: The host's comment about people squeezed between materialism and dogma, with no question in it; he replies about spiritual logic and science.
+U-KIG6yOJm0 19:25 scout: 'Вопрос: на что человеку опираться' is most likely his own rhetorical question inside the talk (he restates and answers it at 1185 with no handover); cannot tell host from him
+note: second pass (2026-12-01): batch 5 is the second look at 11 recordings whose tail.py start moved 5+ minutes earlier; new rows go before the old ones
+note: 5TmDDDc6vYk = aHTt6NMtLDM: the same Omsk session uploaded twice («Часть 4, 3 октября» and «Часть 2, 2 октября»; tail.py hits identical 7 s apart, 5-word shingles 71%); both were on the page (9 and 8 rows, mostly the same questions). aHTt6NMtLDM kept (the earlier upload), 5TmDDDc6vYk 'duplicate'; which title is right is not known
+note: hand-set starts of second looks: Lpigi4zLhJI 1830 (the host's «вот один вопрос значит здесь даже сейчас уже писали» at 30:52, after «вот собственно все что я хотел сказать»; tail.py gave 44:42), 7nc16uYB0r8 1590 (his «вопросы какие то есть» 26:57, a hall question at 27:10 and 37:18; tail.py gave 38:12)
+note: host-led conversations: uk84SHsA3_U, axC7l57lrA4 got a lead's line in the scout file (hnote.py): the host's own questions are rows, per the runbook's first part; sj30vw1kPuY and U-KIG6yOJm0 the scout judged so itself (host addresses him by his civil name). In axC7l57lrA4 the first lead's scout had dropped two host questions after the old start (52:39, 54:38): left as they were
+note: mtp_dX2PDXs: a round table of several lecturers; both questions in the window dropped by the scout (another participant answers, or nothing shows he does)

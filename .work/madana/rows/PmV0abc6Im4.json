@@ -15,5 +15,5 @@
    "source": "asker"
   }
  ],
- "format": "The asker's question is cut by captions mid-sentence and he admits he cannot recall the source, so his answer is a vague pointer that has to be kept as his own uncertainty."
+ "format": "The guessed Q&A start falls on the final line, so the only question is garbled and cut off, and the rest is the lecturer's own talk and questions to the hall."
 }

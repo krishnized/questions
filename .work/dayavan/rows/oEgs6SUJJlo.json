@@ -2,6 +2,19 @@
  "id": "oEgs6SUJJlo",
  "rows": [
   {
+   "sec": 4071,
+   "label": "1:07:51",
+   "q": "Вы говорили о непривязанности к плодам труда. В «Бхагавад-гите» Кришна, как я читал, 22 раза об этом говорит и 14 раз о том, чтобы не скорбеть и не радоваться. Можно ещё сказать о важности этого?",
+   "ctx": null,
+   "tags": [
+    "Гита",
+    "Служение"
+   ],
+   "a": "Непривязанность к плодам приходит через практику, не через философию: жертвуя временем и комфортом ради преданных, учатся радоваться возможности служить, а не наслаждаться.",
+   "a_at": 4346,
+   "source": "asker"
+  },
+  {
    "sec": 5354,
    "label": "1:29:14",
    "q": "В последнем стихе сказано: где Кришна и Арджуна, там победа и изобилие, о поражении не говорится. Значит, при качественном служении плод, пусть внутренний, всегда есть?",
@@ -29,5 +42,5 @@
    "source": "asker"
   }
  ],
- "format": "The first asker's turn is largely garbled in the captions, so only its topic could be kept, and the second asker's turn shares lines with his answer."
+ "format": "The asker opens with an example of his own and the question comes late and loosely worded, and the next turn is cut off at the end of the text."
 }

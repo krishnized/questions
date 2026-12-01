@@ -2,6 +2,19 @@
  "id": "ZwyckHmDTac",
  "rows": [
   {
+   "sec": 5152,
+   "label": "1:25:52",
+   "q": "Я читал, что есть идея: все должны стать брахманами хотя бы отчасти. Но природа почти не меняется: станет ли брахманом очень страстный человек, даже если 60 лет ходит на мангала-арати?",
+   "ctx": null,
+   "tags": [
+    "Варны",
+    "Гуны"
+   ],
+   "a": "Сами мы природу не изменим, но Кришна может: внешняя упаковка и темперамент остаются, а содержание становится совсем другим. Прабхупада говорил, что вайшнав выше брахмана и называть его брахманом оскорбление.",
+   "a_at": 5214,
+   "source": "asker"
+  },
+  {
    "sec": 5568,
    "label": "1:32:48",
    "q": "Если кто-то в родословной стал чистым преданным, как предки и потомки получают освобождение: просто встречают преданных и идут тем же путём? Не вмешательство ли это в личное пространство тех, кто не хочет?",
@@ -15,5 +28,5 @@
    "source": "asker"
   }
  ],
- "format": "Several speakers (a co-host, a commenter on fingerprints, the asker) run together without marks, and the first question's asker and answerer are told apart only by content."
+ "format": "Captions garble the asker's key terms and the slice ends before the last question is answered."
 }

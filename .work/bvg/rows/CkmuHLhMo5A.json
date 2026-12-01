@@ -2,6 +2,19 @@
  "id": "CkmuHLhMo5A",
  "rows": [
   {
+   "sec": 5392,
+   "label": "1:29:52",
+   "q": "Зачем изучать сложные философии, если можно просто следовать словам Прабхупады? Насколько философская позиция живого существа моделирует его будущее: дают ли философии разные сценарии жизни?",
+   "ctx": null,
+   "tags": [
+    "Философия",
+    "Бхакти"
+   ],
+   "a": "Без ясного понимания бытия и высшей реальности цель и этические выводы неясны: человек ищет освобождения, а не чистого бхакти, и остаётся бытовым майявади, эксплуатируя других.",
+   "a_at": 5513,
+   "source": "asker"
+  },
+  {
    "sec": 6003,
    "label": "1:40:03",
    "q": "Паринама это преобразование молока в йогурт, а викара, мне кажется, преобразование уже вторичной энергии, как в более гнилой сыр. Правильна ли эта ассоциация?",
@@ -28,5 +41,5 @@
    "source": "asker"
   }
  ],
- "format": "Clean two-question session; the only strain is that the second answer is a brief gloss before he defers the full treatment to the next lecture."
+ "format": "The asker states a long opinion first and his question is a leading 'правильно ли я понимаю', so his answer does not map cleanly onto the question."
 }

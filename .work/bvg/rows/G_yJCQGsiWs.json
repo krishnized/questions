@@ -2,6 +2,32 @@
  "id": "G_yJCQGsiWs",
  "rows": [
   {
+   "sec": 4403,
+   "label": "1:13:23",
+   "q": "В тексте говорится, как боги совершали жертвоприношение. Зачем его проводят?",
+   "ctx": null,
+   "tags": [
+    "Поклонение",
+    "Бхагаватам"
+   ],
+   "a": "Жертвоприношение учит отдавать, отказываться от ложного эго и жить ради Бога, а не быть центром вселенной. Оно важно, но становится проблемой, если ждать чего-то взамен.",
+   "a_at": 4493,
+   "source": "read"
+  },
+  {
+   "sec": 5165,
+   "label": "1:26:05",
+   "q": "Как шастры оценивают генетически модифицированные продукты: это хорошо или плохо?",
+   "ctx": null,
+   "tags": [
+    "Наука",
+    "Питание"
+   ],
+   "a": "Все достижения современной цивилизации уже описаны в шастрах, генные манипуляции возможны. Но наука вырывает причину из широкого контекста и порождает побочные эффекты, а Веды учат целостному подходу.",
+   "a_at": 5245,
+   "source": "read"
+  },
+  {
    "sec": 5817,
    "label": "1:36:57",
    "q": "Как избегать оскорблений преданных и как найти место, где живут настоящие преданные?",
@@ -28,5 +54,5 @@
    "source": "read"
   }
  ],
- "format": "A translated lecture where the Russian voice is the translator's rendering of his answers and the questions are read out by a host, so his authorship rests on first-person references to his own lecture."
+ "format": "A translated lecture where the Russian is the translator's voice and the host's readings are garbled, so the questions are hard to pin down."
 }

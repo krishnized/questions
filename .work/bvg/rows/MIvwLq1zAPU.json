@@ -1,5 +1,32 @@
 {
  "id": "MIvwLq1zAPU",
- "rows": [],
- "format": "The only question comes right after a handover inside one line and the asker's words about Hiranyakashipu are garbled, so the name and the object of the doubt are restored only partly."
+ "rows": [
+  {
+   "sec": 5019,
+   "label": "1:23:39",
+   "q": "Может ли быть так, что человек в духовной организации оправдывает свою обусловленность тем, что он шудра или кшатрий, и поэтому пьёт вино или имеет много жён?",
+   "ctx": null,
+   "tags": [
+    "Варны",
+    "ИСККОН"
+   ],
+   "a": "Так не может не быть: люди приходят со своей обусловленностью и стараются её закрепить и оправдать. Духовная организация нужна, чтобы от неё избавить, но мало кто этим пользуется.",
+   "a_at": 5040,
+   "source": "asker"
+  },
+  {
+   "sec": 5123,
+   "label": "1:25:23",
+   "q": "Вы сказали, что у демонов была своя школа, где изучали каму. Если они осознают Бога и знают, что Он есть, чем они отличаются и почему Хираньякашипу пытался убить сына?",
+   "ctx": null,
+   "tags": [
+    "Бхагаватам",
+    "Философия"
+   ],
+   "a": "Цивилизованный демон знает о душе и о Боге теоретически и пользуется этим знанием в своих интересах, любви нет. Знание должно менять сердце и отношение к людям.",
+   "a_at": 5182,
+   "source": "asker"
+  }
+ ],
+ "format": "Captions break the askers' sentences, so two questions are partly reconstructed and the last one is cut off at the end."
 }

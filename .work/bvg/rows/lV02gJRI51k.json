@@ -2,6 +2,19 @@
  "id": "lV02gJRI51k",
  "rows": [
   {
+   "sec": 4608,
+   "label": "1:16:48",
+   "q": "Вы говорите о широком контексте. Значит ли это, что душа правильным сознанием способна менять материальные энергии и реальность вокруг себя, как вино очищает пьяницу, видящего в нём Кришну?",
+   "ctx": null,
+   "tags": [
+    "Философия",
+    "Служение"
+   ],
+   "a": "Энергия одна: подходя к вещам и людям с желанием служить Кришне, мы одухотворяем их, а подходя с желанием наслаждаться, деградируем. Не эксплуатировать и не позволять эксплуатировать себя.",
+   "a_at": 4740,
+   "source": "asker"
+  },
+  {
    "sec": 5031,
    "label": "1:23:51",
    "q": "Что побуждает душу, попавшую в тёмное материальное тело, действовать и искать: энергия или принесённые воспоминания? И чем душа отличается от материальной энергии, если обе паратантра?",
@@ -54,5 +67,5 @@
    "source": "asker"
   }
  ],
- "format": "Askers' voices, names and terms are heavily garbled, and one asker asks to hear the answer to his second question again, which is a repeat and not a new question."
+ "format": "The asker's long question is captioned with dropped words and a verse reference he cannot be quoted on, so only its core is kept."
 }

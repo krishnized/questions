@@ -1,5 +1,19 @@
 {
  "id": "HJofcKz0nNo",
- "rows": [],
- "format": "Captions around both questions are broken enough that his answers are clear but no question can be written in the asker's voice."
+ "rows": [
+  {
+   "sec": 5443,
+   "label": "1:30:43",
+   "q": "Как наладить диалог между верующими и неверующими, если верующие живут в своём замкнутом мире, куда нет доступа другим?",
+   "ctx": null,
+   "tags": [
+    "Проповедь",
+    "Религии"
+   ],
+   "a": "Многие верующие плохо знают свою традицию, поэтому им страшно объективно посмотреть на другие и признать, что там тоже есть истина; кто знает свою хорошо, не боится смотреть на другие.",
+   "a_at": 5840,
+   "source": "paraphrase"
+  }
+ ],
+ "format": "Poor sound makes the first asker's turn at 4502 unreadable and leaves the second question recoverable only from his restatement."
 }

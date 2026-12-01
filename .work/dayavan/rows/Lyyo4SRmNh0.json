@@ -2,6 +2,20 @@
  "id": "Lyyo4SRmNh0",
  "rows": [
   {
+   "sec": 3245,
+   "label": "54:05",
+   "q": "Как проповедовать новому поколению, которое не хочет никаких аскез, а хочет только, чтобы было комфортно и приятно?",
+   "ctx": null,
+   "tags": [
+    "Проповедь",
+    "Садхана",
+    "Ум"
+   ],
+   "a": "Проблема в нас самих: пока сами не следуем строго, права говорить нет. Старшие и лидеры должны устанавливать чистоту и ценности в общинах, тогда появятся энергия и сила вдохновлять молодёжь.",
+   "a_at": 3276,
+   "source": "asker"
+  },
+  {
    "sec": 3897,
    "label": "1:04:57",
    "q": "Правильно ли я поняла, что когда возникают позывы, например послушать что-то или вкусить, надо сразу переключиться и направить их на служение? Как это делается в моменте?",
@@ -54,5 +68,5 @@
    "source": "asker"
   }
  ],
- "format": "Audience comments and suggestions without a question mark (youth, the club idea) sit between the real questions and were skipped as non-questions, and the lecture opens mid-discussion."
+ "format": "Several voices press the same point with no speaker marks and comments instead of questions, so the single row's boundaries and the end of his answer had to be judged from content."
 }

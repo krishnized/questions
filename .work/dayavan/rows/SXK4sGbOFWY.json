@@ -2,6 +2,20 @@
  "id": "SXK4sGbOFWY",
  "rows": [
   {
+   "sec": 1762,
+   "label": "29:22",
+   "q": "Вы говорили о действии святого имени через Бхакти-деви. Так же ли действует практическое преданное служение, если делать его без эмоционального интереса, когда не нравится?",
+   "ctx": null,
+   "tags": [
+    "Служение",
+    "Бхакти",
+    "Харинама"
+   ],
+   "a": "Да: любая форма преданного служения без оскорблений вносит в сердце Бхакти-деви, частицу бхава-бхакти. Но в век Кали служение должно сопровождаться трансцендентным знанием, а прибежище сразу даёт святое имя.",
+   "a_at": 1783,
+   "source": "asker"
+  },
+  {
    "sec": 4822,
    "label": "1:20:22",
    "q": "Шримати Радхарани говорит «Кришна мой». В каком настроении Она так говорит?",
@@ -28,5 +42,5 @@
    "source": "asker"
   }
  ],
- "format": "The seminar's question block has caption gaps where askers' voices are missing, so one question is dropped and one is rebuilt from its audible tail."
+ "format": "The asker's sentence breaks off mid-way in the captions and one interjection inside his story cannot be attributed to a speaker."
 }

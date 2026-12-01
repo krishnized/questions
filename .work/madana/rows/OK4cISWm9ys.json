@@ -2,6 +2,19 @@
  "id": "OK4cISWm9ys",
  "rows": [
   {
+   "sec": 3515,
+   "label": "58:35",
+   "q": "Как почувствовать вину за то, что мы оказались в материальном мире, ушли от Кришны? Я не чувствую, что когда-то была духовной.",
+   "ctx": null,
+   "tags": [
+    "Душа",
+    "Психология"
+   ],
+   "a": "Чувствовать нужно не вину, а вдохновение: Прабхупада не винил людей за уход от Кришны. Сожаление уместно не как предпосылка служения, а как дополнительный стимул.",
+   "a_at": 3547,
+   "source": "asker"
+  },
+  {
    "sec": 4083,
    "label": "1:08:03",
    "q": "Преданные почти перестали ходить на намахатту: зовёшь, обещают прийти и не приходят. Как помочь им вернуться?",
@@ -54,5 +67,5 @@
    "source": "asker"
   }
  ],
- "format": "The text opens mid-answer to a question asked before the cut, one asker turn is too garbled to restate, and two asker turns on the same topic of absent devotees have to be told apart by the different questions they put."
+ "format": "Speakers run together around the one question (3498-3567), so who gives the first short replies is inferred from the long answer that follows."
 }
