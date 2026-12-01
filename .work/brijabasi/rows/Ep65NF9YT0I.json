@@ -1,0 +1,19 @@
+{
+ "id": "Ep65NF9YT0I",
+ "rows": [
+  {
+   "sec": 3544,
+   "label": "59:04",
+   "q": "Переведена ли вообще пьеса «Чайтанья-чандродая-натака» хоть на какой-нибудь язык?",
+   "ctx": null,
+   "tags": [
+    "Писания",
+    "Чайтанья"
+   ],
+   "a": "На английский уже переведена, на русский, кажется, пока нет. Всему своё время, скоро будет, на это очень надеется.",
+   "a_at": 3545,
+   "source": "asker"
+  }
+ ],
+ "format": "Listener and lecturer run together in single lines without speaker marks, so a one-line question and a possibly rhetorical one cannot be separated from his own voice with certainty."
+}

@@ -1,0 +1,31 @@
+{
+ "id": "F2Qh_0KCuaw",
+ "rows": [
+  {
+   "sec": 931,
+   "label": "15:31",
+   "q": "Рис можно смешивать с другим зерном или в идеале лучше брать просто ячмень?",
+   "ctx": null,
+   "tags": [
+    "Поклонение"
+   ],
+   "a": "Лучше ячмень или пшеницу, а рис, если их мало или нет.",
+   "a_at": 935,
+   "source": "asker"
+  },
+  {
+   "sec": 3652,
+   "label": "1:00:52",
+   "q": "А о шалаграмах есть какие-нибудь книги?",
+   "ctx": null,
+   "tags": [
+    "Писания",
+    "Божества"
+   ],
+   "a": "Да, есть: «Сканда-пурана» (есть и по-английски) описывает разные шалаграмы, а в «Шива-пуране» Шива говорит, что вся вселенная живёт внутри маленького шалаграма.",
+   "a_at": 3646,
+   "source": "asker"
+  }
+ ],
+ "format": "A practical yajna session and an informal talk about shaligrams, mostly mantras, kirtan and chatter, where the listeners' words are garbled and the line between a question and a remark is thin."
+}

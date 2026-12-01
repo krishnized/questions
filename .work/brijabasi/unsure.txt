@@ -77,3 +77,96 @@ nA3vuC-ovBk 7:29:04 scout: Question inaudible and the answer too garbled (Nityan
 note: Batch 4: the four compilations («Лекции по Шримад Бхагаватам и Бхагавад Гите, Храм «Новая Навадвипа»», 11-12 h each) were cut to windows around every invitation that qmap.py finds (19 windows, 142K characters); questions after a lecture with no invitation phrase are not seen.
 note: nlWLJ8ZeI5k 36313: «когда он родился» at the end of the asker's line may be his reply or the asker's; answer left empty. nA3vuC-ovBk 22250: «овощного тантра» in the question not restored from his answer (he names Гаутамия-тантра himself).
 note: Names kept from garbles the captions carry twice: Гаруда-пурана (огорода порана, гарудов; 3OgZ 42444), Шукадева (что когда с вами, throughout nlWL).
+## batch 5
+l8CmI8-lHfc 6:54 scout: several voices talk about flint versus piezo lighters, no clear question to him
+l8CmI8-lHfc 12:58 scout: speaker unclear: side talk about whether to translate the mantra's curse for guests, no answer from him
+l8CmI8-lHfc 15:31 scout: asker inaudible: garbled question about sitting ('а попить?'), answered only 'нет, это не так долго'
+l8CmI8-lHfc 16:15 scout: asker inaudible: the phrase 'И с этого момента Кушандика...' is cut off; his reply 'нет, она закончится, когда вы проведёте пуджу' only implies the question
+l8CmI8-lHfc 19:15 scout: asker inaudible: fragment 'Какое масло?' without context and his reply is too garbled
+l8CmI8-lHfc 26:40 scout: asker inaudible: garbled question about where some fire comes from ('огонь полупадки'), its object is unrecognisable
+V4DUl82YYrE 12:05 scout: asker inaudible: garbled question ('В чем тогда встречается футро?') about how this differs from the gurukula ceremony; only his reply (samavartana is a separate, last ceremony after upanayana) shows it
+V4DUl82YYrE 30:44 scout: asker inaudible: garbled 'А у нас?' about doing the house-entry procession in practice; he answers 'как получится'
+V4DUl82YYrE 33:58 scout: cannot tell whether 'Это правильно?' (burning Vastu-purusha as a demon) is a listener's or his own rhetorical question
+V4DUl82YYrE 36:39 scout: cannot tell whether the question about blessing an office, garage or car ('Вот такая вещь ... Как в этом случае?') is a listener's or his own setup of the topic; he answers at 2528
+V4DUl82YYrE 46:21 scout: cannot tell whether 'Если они не вдохновлены? ... просто друзья' (grihapravesha for non-devotees) is a listener's question or his own continuation; he answers at 2802 citing Bhaktisiddhanta Sarasvati
+V4DUl82YYrE 47:19 scout: listener's 'А кремация?' was put off by him to later, not answered
+V4DUl82YYrE 11:12 lead: a detail of his own story (the student's age at a samavartana); the scout's «в Пури» is «моей пурской», likely «Маяпурской» :: Сколько лет было ученику, для которого недавно проводили самавартану?
+V4DUl82YYrE 15:40 lead: the question is audible but his reply is garbled; a null on a passing question gives the reader nothing :: Какие мантры читали при прокалывании ушей?
+AGNgNVzojFM 15:12 scout: cannot tell whether 'А что это за решение?' (child needing the toilet during the yajna) is a listener's or his own rhetorical question
+AGNgNVzojFM 26:03 scout: cannot tell whether 'это определение Варны, да? Четыре Варны' is a listener's check or his own phrasing before he corrects it
+AGNgNVzojFM 26:34 scout: asker inaudible: garbled follow-up ('Чем? ... Что здесь уже как-то?') about how parents raised the child after he chose an object
+AGNgNVzojFM 44:41 scout: cannot tell whether 'А в нашем случае, если ее нет?' (no kusha grass) is a listener's or his own rhetorical question; he answers with a substitute grass
+AGNgNVzojFM 1:01:11 scout: garbled 'Какие-нибудь виды шикхи?' may be a listener's question or his own aside; answer is about number of tufts and gotra
+AGNgNVzojFM 1:29:53 scout: asker inaudible: only his reply shows a question about a Russian translation of the long upanayana text
+AGNgNVzojFM 1:36:14 scout: asker inaudible: garbled question about lighting the fire during the lecture before the vows are given
+AGNgNVzojFM 20:06 lead: asks only the name of the ceremony he is describing, which he says he did not write down; nothing a reader can use on its own :: Как называется эта дополнительная церемония, которую проводят после первого кормления зерном?
+AGNgNVzojFM 30:15 lead: who asks is unclear: «Это только мальчикам тоже? Это вопрос.» may be his own question; the asker at 3601 asks it clearly :: Чудакарму проводят только мальчикам, или девочкам тоже?
+anQgdVtXY1s 12:44 scout: cannot tell whether 'а вес сколько это все вместе будет' (answer 180 kg) is a listener's question or his own aside; answer too short anyway
+anQgdVtXY1s 13:07 scout: cannot tell whether 'Почему?' (why leave the last brick of the layer short, answer 'чтобы были ступеньки') is a listener's or his own rhetorical question
+anQgdVtXY1s 17:15 scout: asker inaudible: garbled question about sand on the shelves of the kunda; his reply is only about placing four kalashas in the corners
+anQgdVtXY1s 22:06 scout: asker inaudible: only his reply shows a question about the origin of this brick kunda (whether Prabhupada gave it or it is traditional in India)
+anQgdVtXY1s 31:14 scout: listener's 'А если записать себе, зарисовать и потом посмотреть?' is audible but his reply ('Нет, так это нужно ... забудете ... видео должно быть') is too ambiguous for a point
+anQgdVtXY1s 32:56 scout: 'А сколько уже провели?' (about 20 yajnas in 3.5 years) may be answered by another participant, not him; no positive sign it is him
+anQgdVtXY1s 34:40 scout: cannot tell whether 'И что надо делать? Если ягья идёт, то что делать?' (a brick cracks) is a listener's or his own rhetorical question; the following reply is about sand quantity
+anQgdVtXY1s 21:00 lead: no positive sign that he and not a participant who knows Nepal answers :: А в Непале кунды тоже бывают такие разные?
+2b0wKNZdg74 36:55 scout: a listener's remark that someone reads the passage as not meant for devotees; no explicit question, he answers by reading on
+2b0wKNZdg74 1:07:00 scout: asker inaudible: garbled listener words about whether a brahmana should work at all, answered only 'в идеале да'
+2b0wKNZdg74 1:15:47 scout: speaker unclear: 'Здесь такие яги не проводят?' may be his own question to a co-speaker rather than a listener's
+2b0wKNZdg74 1:30:35 scout: asker inaudible: garbled exchange with another voice about what reactions pass to the guru and how
+2b0wKNZdg74 2:05:00 scout: speaker unclear: 'Можно, чтобы Гуру рекомендовал, просто на Иваха-Яга?' follows his own rhetorical question and may be his
+2b0wKNZdg74 1:31:20 lead: a listener's recollection of Prabhupada's story of the snake and the ants, confirmed with «Ну да»; who says what is unclear and no question stands on its own :: Прабхупада рассказывал про змею, которую доедали муравьи: в прошлой жизни это был гуру, а муравьи его ученики. Выходит, дурные дела учеников убивают гуру?
+a4FxXuAPTVg 20:30 scout: asker garbled: a question about whether the fire is present when tilaka is put on the guests; the wording cannot be made out
+a4FxXuAPTVg 41:44 scout: asker garbled: a question about Tuesday and Saturday for a wedding, the wording cannot be made out
+a4FxXuAPTVg 1:03:39 scout: speaker unclear: 'Арундати это супруга кого?' may be his own quiz question answered by the hall
+a4FxXuAPTVg 1:33:02 scout: speaker unclear: 'Мальчики обязательно?' may be his own aside; he goes on to family size
+a4FxXuAPTVg 24:33 lead: a dialogue over the book about which text of the udichya-karma to read; who says what is unclear :: В конце вивахи, в удичья-карме, последней части, что читать: Мангала-чарану, это сокращённый вариант, или другой?
+a4FxXuAPTVg 1:22:03 lead: who asks is unclear: «Отменяем 50 кругов» may be his own question after the 50 rounds he has just named :: Значит, 50 кругов перед вступлением в связь отменяем?
+9sGAULT8540 26:54 scout: garbled exchange about making the wick in advance; speakers unclear and the answer is only a bare 'нужно заранее'
+9sGAULT8540 28:17 scout: speaker unclear: 'Сучок допускается? А что делать?' may be his own aside; the answer is broken
+9sGAULT8540 1:03:52 scout: speaker unclear: 'показать мудру вместе с пуджей?' and his reply are too broken to make out
+9sGAULT8540 1:50:18 scout: speaker unclear: question about mixing grains or taking barley or wheat may be his own; the dialogue is too broken to make out
+9sGAULT8540 40:28 lead: a check during the demonstration answered with «нет»; «без маток» would have to be guessed as «без мантр» :: Когда разбрасываешь горчицу, чтобы разогнать духов, что-то при этом говоришь?
+9sGAULT8540 1:14:40 lead: a check of a detail he had just said («В огонь, да? Когда он уже горит?»), answered «да» :: Веточки туласи кладут в огонь, когда он уже горит, а не раньше, при закладке дров?
+note: Batch 5 (second lead, 2026-12-01): Whisper transcripts of the 2016 самскары seminar sent whole with .work/brijabasi/addendum.txt; one- and two-word checks of a detail answered with да/нет are not rows; a co-presenter and participants speak in the demonstrations (9sGAULT8540, anQgdVtXY1s): rows kept only where he answers.
+## batch 6
+L7rhedqvpFA 30:23 scout: asker garbled ('что нас цивилизирует? почему священник?'), probably what the shatkona symbolises and why it is sacred; cannot be rebuilt without taking words from his answer
+L7rhedqvpFA 1:15:38 scout: speaker unclear: 'Джай и Джай уже нету. Почему? Они уже ушли' may be his own aside or an interjection; asker words garbled (about Jaya and Vijaya in Vaikuntha)
+L7rhedqvpFA 1:45:40 scout: asker garbled ('они же все одной и другая'), probably whether all the lines are one length; he answers 'нет, в некоторых вариантах длиннее', but the question cannot be recovered
+L7rhedqvpFA 1:49:47 lead: who asks is unclear: «Тогда где огонь начинается?» may be his own question in the explanation :: Если вместо линий нарисовать лотос или шаткону, где тогда начинать огонь?
+HMEYe6HdlI8 16:01 scout: garbled question about why to perform a rite ('почему нужно проводить прапор?'); no clear answer follows
+HMEYe6HdlI8 20:58 scout: asker inaudible: garbled remark about rivers ('Что в реках точно не есть?'); only his reply shows a question
+HMEYe6HdlI8 37:35 scout: 'Чем у нас заменять?' may be his own rhetorical question; speaker unclear
+HMEYe6HdlI8 1:12:52 scout: asker inaudible; only his answer about reading the Gita over ghee and honey shows a question (a listener then asks about a source book, garbled)
+HMEYe6HdlI8 1:17:11 scout: garbled listener question about hiring a brahmana for the ten-day homa ('нанимать в садах? Почему?'); only a short 'no, unrealistic for us' answers it
+HMEYe6HdlI8 1:27:43 scout: asker garbled; what must not be thrown away is not audible, only his reply (holy place or river, or bury in a clean place)
+HMEYe6HdlI8 1:29:12 lead: the question is garbled, and whether «её» is the jatakarma he has just finished or the namakarana he has just named cannot be told :: Бывало ли в вашей практике, чтобы преданные проводили эту церемонию?
+F2Qh_0KCuaw 9:40 scout: asker garbled ('почему дрова может быть чуть-чуть сырой, а не трещат?'), a check of the fire during the practical part; no clear question
+F2Qh_0KCuaw 15:55 scout: asker garbled ('как лучше зерна на вагоне? вот так?') about how to throw the grain; no clear answer
+F2Qh_0KCuaw 39:08 scout: asker garbled: key word 'тело' (probably tilak) in 'А тело кому ставить?'; not understandable alone
+F2Qh_0KCuaw 57:30 scout: short check 'one can step on them in the river?', answered 'да, если не видишь, ничего'; not a standalone question
+F2Qh_0KCuaw 1:01:50 scout: speaker unclear: 'как им поклоняться минимально' may be his own rhetorical lead into 'будить, ложить спать, абхишека, пуджа, прасад'
+F2Qh_0KCuaw 47:31 lead: the question is two words after garbled ones, its object taken from the context; the reply is a personal story and who tells it is unclear :: Как поклоняться шалаграмам?
+9v3h8I-yHC8 13:14 scout: asker garbled ('как по-украински на голос ставить ударение?'), he says 'сейчас перейдём к наголосу' and goes on with the lecture on stress rules; no standalone question
+9v3h8I-yHC8 20:29 scout: asker garbled ('А почему намага? Что намага?'), a check of a word's reading at the line end; no clear question
+9v3h8I-yHC8 23:23 scout: speaker unclear: 'брахма... это придыхательные или нет?' is probably his own quiz question, answered at once
+9v3h8I-yHC8 31:24 scout: exercise dialogue garbled (a listener's remark that one tap does not make the syllable longer, 'почему кау?'); no answerable question
+9v3h8I-yHC8 34:32 scout: speaker unclear: 'Шикхарини это жасмин? ... или сладкое блюдо из йогурта?' is a word-meaning aside, possibly his own
+9v3h8I-yHC8 57:12 scout: asker inaudible: he speaks of another metre (14 syllables per line) and says it is only a bit harder, but what was asked is not in the transcript
+9v3h8I-yHC8 42:32 lead: a pronunciation check («Самаях или самаяга?») whose answer is lost in the transcript :: Во втором куплете, во второй строчке слово «самаях»: как его правильно произнести?
+3VagsUs7C7A 48:04 scout: asker inaudible: garbled («Уорвательные отношения на них может быть?»), apparently whether relations with the couple could suffer from such conditions; only his reply is clear
+3VagsUs7C7A 54:50 scout: asker garbled: something like whether obstacles are removed by the ceremony and why they return later; his reply is only a bare confirmation that obstacles are removed
+3VagsUs7C7A 55:10 scout: asker inaudible: garbled question about the relation of a preliminary step to the vivaha yajna; the subject is not audible, only his answer (about engagement) shows it
+aO1RnDRECHA 1:18:57 scout: asker inaudible: a chat question read before this window (apparently whether Lanka is Sri Lanka); only his answer is in the text, and he calls it the only question
+aO1RnDRECHA 1:21:16 lead: his own naming of a question left from an earlier session, put off to the next one (his whole lecture fVjRZPdicc4 «Почему Господь Рама убил Вали?» of 23 April 2020); no answer here :: Почему Господь Рама убил Вали, да ещё таким образом, из-за спины?
+aO1RnDRECHA 1:21:24 lead: his own naming of a question left from an earlier session, put off to the next one; no answer here :: Почему Господь Рама изгнал Ситу в самом конце, хотя Он её спас?
+qu-DSxk2cnQ 1:06:10 scout: asker inaudible: only «может потерять ... духовный» is audible; his reply says one can lose spiritual progress for a life or several through offences
+qu-DSxk2cnQ 1:08:14 scout: no question: a listener recalls the radical stance toward Mayavadis (strike them on the head, «they do right»); he replies by contrasting it with respectful treatment
+qu-DSxk2cnQ 1:14:45 scout: asker inaudible: garbled question about another classification of devotees (Deity worshippers who are not all of one level); his reply gives two axes, scripture knowledge and faith
+qu-DSxk2cnQ 1:16:37 scout: asker inaudible: fragments about a devotee who is respectful but does not worship the Deities as much; the question never becomes audible, his reply at 4652 weighs two possible readings
+hl9Bs0_Tbzk 1:41:07 scout: a listener announces a question ('вопрос есть') but it is garbled and the recording ends before any answer
+hl9Bs0_Tbzk 1:10:53 lead: who asks is unclear: «вопрос почему же он демон» opens like his own set-up in the talk :: Почему Джарасандха демон, если он просто не узнал Кришну?
+note: Batch 6 (second lead): Whisper. Seminar days sent whole with the addendum; hl9Bs0_Tbzk from 48:00; qu-DSxk2cnQ in two windows (a hall question at 37:52 inside the talk, then the closing discussion); noOHJbgRl60, UTNdzuh6F3w, aO1RnDRECHA from their invitations. Duplicates set aside: gMByLW242dc (same file as L7rhedqvpFA), xluZlvbF7iM (same session as AGNgNVzojFM), dRmyQIjzSTY (inside 9v3h8I-yHC8).
+## batch 7
+Ep65NF9YT0I 59:47 scout: «Отец понимал, что все едино. Почему он выруглый?»: cannot tell a listener's question from his own rhetorical question after «Никого нет», and the verb is garbled
+ywUqptbKXy4 1:19:31 scout: asker garbled: «Какие формы Господа, которые пришли в Матери Ранее Разум?», the verb and what the forms are joined to cannot be recognised; the follow-up exchange at [4860] about Радха-Раман is a clarification of it
+note: Batch 7 (second lead): Whisper tails from tail.py's starts (SNcdvCL7cUs, BHtHpMMopw4, Ep65NF9YT0I) and a hand start (ywUqptbKXy4 73:00, no invitation). BHtHpMMopw4 has no audience question: tail.py's hits there are his talk.

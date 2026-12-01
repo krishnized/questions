@@ -1,0 +1,31 @@
+{
+ "id": "9v3h8I-yHC8",
+ "rows": [
+  {
+   "sec": 765,
+   "label": "12:45",
+   "q": "Если читать слог «джна» как «джина», это неправильно? Нужно читать как «гья»?",
+   "ctx": null,
+   "tags": [
+    "Санскрит"
+   ],
+   "a": "По одной традиции так и читают, есть такие брахманы в Индии, но гаудия-вайшнавы так не произносят, а читают «гья»; иначе сразу видно, что не знаете, как читать.",
+   "a_at": 766,
+   "source": "asker"
+  },
+  {
+   "sec": 3345,
+   "label": "55:45",
+   "q": "Много ли вообще есть размеров стиха? В «Бхагавад-гите» их где-то два или три?",
+   "ctx": null,
+   "tags": [
+    "Санскрит",
+    "Гита"
+   ],
+   "a": "Размеров очень много; в «Бхагавад-гите» в основном два.",
+   "a_at": 3346,
+   "source": "asker"
+  }
+ ],
+ "format": "A Sanskrit pronunciation and metre class where the listeners mostly check single sounds and chant along, so few turns are real questions and the contrast he draws in answers is often lost in the captions."
+}
