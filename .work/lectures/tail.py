@@ -11,9 +11,9 @@ full of «вопрос в том», «вопросы экономики». What 
 a chain. A hit weighs 1, an invitation 2, and in the last 40% of a recording an asker's own phrase 2 as well; the questions
 begin at the first hit from which its chain weighs 3 in two or more different phrases (an invitation and an asker after
 it; three plain hits), or, in the last 40%, weighs 2 (one invitation, one asker's phrase, two plain hits); all this after
-the first ten minutes or tenth, whichever is less (chanting, the
-host's opening, «вопросы оставьте на конец»). Captions that carry speaker marks (`>>`) get a second
-candidate: four or more changes in each of three five-minute stretches after a quiet stretch; the earlier one wins.
+the first ten minutes or tenth, whichever is less (chanting, the host's opening, «вопросы оставьте на конец»). Captions
+that carry speaker marks (`>>`) get a second candidate: four or more changes in each of three five-minute stretches after
+a quiet stretch; the earlier one wins.
 A title that names the recording a Q&A (subs/meta.tsv, 4th column) sends it whole. The scout sees the recording from
 LEAD seconds before the point, so an early guess costs only text and a late one loses questions: the rule leans early.
 A recording with no sign is reported as 'none' and is not sent to a scout."""
