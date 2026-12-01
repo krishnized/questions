@@ -260,8 +260,10 @@
       }
       const pending = authors.filter(a => !a.rows).length;
       out.textContent = total ? total + ' ' + plural(total) : '';
+      const lost = authors.filter(a => a.failed).map(a => a.name);
       if (pending) hits.append(el('p', 'note', 'Загружаю страницы авторов…'));
-      else if (!total) hits.append(el('p', 'note', 'Ничего не найдено'));
+      else if (!total && !lost.length) hits.append(el('p', 'note', 'Ничего не найдено'));
+      if (lost.length) hits.append(el('p', 'note', 'Не загрузилось: ' + lost.join(', ') + '. Обновите страницу.'));
     };
     let timer;
     input.addEventListener('input', () => { ready(); clearTimeout(timer); timer = setTimeout(show, 150); });
