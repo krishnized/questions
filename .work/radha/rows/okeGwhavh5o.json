@@ -1,0 +1,18 @@
+{
+ "id": "okeGwhavh5o",
+ "rows": [
+  {
+   "sec": 6746,
+   "label": "1:52:26",
+   "q": "Сколько существует миров? Слышал о четырнадцати материальных, а также о микро-, мезо- и макрокосмосе, трёх мирах.",
+   "ctx": null,
+   "tags": [
+    "Космология"
+   ],
+   "a": "Есть три плана бытия: духовный мир, тонкий и грубый физический; в тонком и физическом мирах четырнадцать планетных систем.",
+   "a_at": 6782,
+   "source": "asker"
+  }
+ ],
+ "format": "This is a lecture whose Q&A tail has most questions missing from the captions or possibly raised by him, so only one row is certain and the rest went to dropped."
+}
