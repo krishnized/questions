@@ -3,7 +3,8 @@
   lec.py plan   <slug>                      progress.json from the listing, meta.tsv, tails.json and the worker's log
   lec.py prep   <slug> <N> [--full] [id ...]   scout files of tails, packed up to ~120K characters (default: every
                                              recording with a tail and captions that is in no batch yet; --full keeps
-                                             only packs of 100K or more, the rest stay queued)
+                                             only packs of 100K or more, the rest stay queued; a recording's tail
+                                             runs from its 'from' to the end, or to its 'to' when set by hand)
   lec.py check  <slug> <N>                  validate the scouts' outputs -> $S/<slug>/checked/<id>.json; print flags
   lec.py win    <slug> <id> <sec> [before after]   the transcript around a second
   lec.py show   <slug> <id> <sec> [before after]   a checked row (q, ctx, a) and the transcript around it
@@ -75,7 +76,8 @@ def lines(vid):
 
 
 def seen(vid, rec):
-    return [(t, l) for t, l in lines(vid) if t >= (rec['from'] or 0)]
+    """the lines a scout reads: from rec['from'], up to rec['to'] when a lead set one by hand (a notes session inside a talk)"""
+    return [(t, l) for t, l in lines(vid) if t >= (rec['from'] or 0) and t < (rec.get('to') or 10**9)]
 
 
 if cmd == 'plan':
@@ -112,7 +114,8 @@ elif cmd == 'prep':
     parts = []
     for vid in ids:
         rec = P['recordings'][vid]
-        part = 'whole' if rec['why'] == 'title' else f"from {rec['from']} ({label(rec['from'])}) to the end"
+        end = f"{rec['to']} ({label(rec['to'])})" if rec.get('to') else 'the end'
+        part = 'whole' if rec['why'] == 'title' and not rec.get('to') else f"from {rec['from']} ({label(rec['from'])}) to {end}"
         parts.append((vid, '\n'.join([f"\n# Recording {vid} | {rec['title']} | {part}"] + [f'[{t}] {l}' for t, l in seen(vid, rec)])))
     packs = []                                          # first fit, longest first: a scout's fixed cost is larger than one tail
     for p in sorted(parts, key=lambda x: -len(x[1])):
