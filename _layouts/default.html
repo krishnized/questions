@@ -142,9 +142,9 @@
     .om { position: fixed; right: 1.25rem; bottom: 1rem; font: 1.4rem/1 "Devanagari MT", Mangal, "Noto Serif Devanagari", var(--serif); color: var(--ink); opacity: .25; text-decoration-line: none; transition: opacity .2s; }
     .om:hover { opacity: .8; }
 
-    dialog { width: min(90vw, 60rem); max-width: none; padding: 0; border: 0; background: none; }
+    dialog { width: min(90vw, 60rem); max-width: none; padding: 0; border: 0; border-radius: .5rem; background: none; }
     dialog::backdrop { background: rgba(0, 0, 0, .85); }
-    dialog iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: .5rem; }
+    dialog iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: inherit; }
 
     @media (max-width: 56rem) {
       body { display: block; }
@@ -178,8 +178,7 @@
       .empty { font-size: 1.05rem; }
       .top { left: 1rem; }
       .om { font-size: 1.2rem; right: 1rem; bottom: .75rem; }
-      dialog { width: 100vw; }
-      dialog iframe { border-radius: 0; }
+      dialog { width: 100vw; border-radius: 0; }
     }
   </style>
 </head>
@@ -470,7 +469,8 @@
           }
         },
 
-        // YouTube links open in the modal player; the displayed timecode is authoritative, t= is the fallback
+        // YouTube links open in the modal player; the displayed timecode is authoritative, t= is the fallback.
+        // The dialog takes the focus, not the video in it: a frame from another site keeps every key it is given, Esc among them
         play(e) {
           const a = e.target.closest('a[href*="youtu"]');
           if (!a) return;
@@ -482,6 +482,7 @@
           const text = a.textContent.trim();
           const start = /^\d+(:\d+)+$/.test(text) ? text.split(':').reduce((n, x) => n * 60 + +x, 0) : secs(u.searchParams.get('t'));
           this.player.showModal();
+          this.player.focus();
           this.video = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&start=${start}`;
         },
       });
@@ -499,6 +500,6 @@
     <p class="empty" :hidden="shown.size">Ничего не найдено</p>
   </main>
   <a class="om" href="https://krishnized.com/">ॐ</a>
-  <dialog :ref="player" :onclick.self="this.close()" :onclose="this.open || (video = '')"><iframe allow="autoplay; fullscreen" :src="video || 'about:blank'"></iframe></dialog>
+  <dialog tabindex="-1" :ref="player" :onclick.self="this.close()" :onclose="this.open || (video = '')"><iframe allow="autoplay; fullscreen" :src="video || 'about:blank'"></iframe></dialog>
 </body>
 </html>
