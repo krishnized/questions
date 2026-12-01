@@ -612,10 +612,18 @@
    "date": "7 октября 2016",
    "iso": "2016-10-07",
    "upload": "20161007",
-   "status": "none",
-   "from": null,
+   "status": "empty",
+   "from": 0,
    "chars": 0,
-   "why": "none"
+   "why": "hand",
+   "batch": "8",
+   "pack": "b8-00",
+   "part": 6590,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 9609
   },
   "8I31dghTIsU": {
    "order": 37,
@@ -698,10 +706,18 @@
    "date": "7 октября 2016",
    "iso": "2016-10-07",
    "upload": "20161007",
-   "status": "none",
-   "from": null,
+   "status": "empty",
+   "from": 0,
    "chars": 0,
-   "why": "none"
+   "why": "hand",
+   "batch": "8",
+   "pack": "b8-01",
+   "part": 29498,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 45701
   },
   "R4WkVZY0r0g": {
    "order": 43,
@@ -711,10 +727,18 @@
    "date": "7 октября 2016",
    "iso": "2016-10-07",
    "upload": "20161007",
-   "status": "none",
-   "from": null,
+   "status": "empty",
+   "from": 0,
    "chars": 0,
-   "why": "none"
+   "why": "hand",
+   "batch": "8",
+   "pack": "b8-00",
+   "part": 45635,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 66545
   },
   "5gIRHZIw54A": {
    "order": 44,
@@ -724,10 +748,18 @@
    "date": "7 октября 2016",
    "iso": "2016-10-07",
    "upload": "20161007",
-   "status": "none",
-   "from": null,
+   "status": "empty",
+   "from": 0,
    "chars": 0,
-   "why": "none"
+   "why": "hand",
+   "batch": "8",
+   "pack": "b8-01",
+   "part": 12748,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 19750
   },
   "HMEYe6HdlI8": {
    "order": 45,
@@ -897,10 +929,18 @@
    "date": "6 октября 2016",
    "iso": "2016-10-06",
    "upload": "20161006",
-   "status": "none",
-   "from": null,
+   "status": "empty",
+   "from": 0,
    "chars": 0,
-   "why": "none"
+   "why": "hand",
+   "batch": "8",
+   "pack": "b8-02",
+   "part": 14007,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 18534
   },
   "kBbZDpmn1vQ": {
    "order": 54,
@@ -910,10 +950,18 @@
    "date": "6 октября 2016",
    "iso": "2016-10-06",
    "upload": "20161006",
-   "status": "none",
-   "from": null,
+   "status": "empty",
+   "from": 0,
    "chars": 0,
-   "why": "none"
+   "why": "hand",
+   "batch": "8",
+   "pack": "b8-02",
+   "part": 14258,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 18866
   },
   "gMByLW242dc": {
    "order": 55,
@@ -957,10 +1005,18 @@
    "date": "6 октября 2016",
    "iso": "2016-10-06",
    "upload": "20161006",
-   "status": "none",
-   "from": null,
+   "status": "empty",
+   "from": 0,
    "chars": 0,
-   "why": "none"
+   "why": "hand",
+   "batch": "8",
+   "pack": "b8-01",
+   "part": 6906,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 10699
   },
   "9sGAULT8540": {
    "order": 58,
@@ -1085,10 +1141,18 @@
    "date": "5 октября 2016",
    "iso": "2016-10-05",
    "upload": "20161005",
-   "status": "none",
-   "from": null,
+   "status": "empty",
+   "from": 0,
    "chars": 0,
-   "why": "none"
+   "why": "hand",
+   "batch": "8",
+   "pack": "b8-02",
+   "part": 14074,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 18622
   },
   "GU_2hGeuWC4": {
    "order": 66,
@@ -1119,10 +1183,10 @@
    "date": "5 октября 2016",
    "iso": "2016-10-05",
    "upload": "20161005",
-   "status": "none",
+   "status": "duplicate",
    "from": null,
    "chars": 0,
-   "why": "none"
+   "why": "the same session as anQgdVtXY1s (5.1.1) on a poorer microphone, starting about 5 min 17 s later (Whisper, 2026-12-01: its second t is anQgdVtXY1s's t+317 throughout; its last 3 minutes, past anQgdVtXY1s's end, are Whisper noise over silence)"
   },
   "VCorR9OjXj0": {
    "order": 68,
@@ -1132,10 +1196,18 @@
    "date": "5 октября 2016",
    "iso": "2016-10-05",
    "upload": "20161005",
-   "status": "none",
-   "from": null,
+   "status": "empty",
+   "from": 0,
    "chars": 0,
-   "why": "none"
+   "why": "hand",
+   "batch": "8",
+   "pack": "b8-02",
+   "part": 14391,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 19042
   },
   "YgAGJ-uKW3I": {
    "order": 69,
@@ -2495,6 +2567,102 @@
     ]
    },
    "tokens": 101897
+  },
+  "b8-00": {
+   "batch": "8",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b8-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b8-00.json",
+   "ids": [
+    "R4WkVZY0r0g",
+    "ZJFbxQH8r7k"
+   ],
+   "chars": 52225,
+   "windows": {
+    "R4WkVZY0r0g": [
+     [
+      0,
+      5332
+     ]
+    ],
+    "ZJFbxQH8r7k": [
+     [
+      0,
+      1602
+     ]
+    ]
+   },
+   "tokens": 76154
+  },
+  "b8-01": {
+   "batch": "8",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b8-01.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b8-01.json",
+   "ids": [
+    "8-1gxjO-DIc",
+    "5gIRHZIw54A",
+    "cCIuUFmi1SA"
+   ],
+   "chars": 49152,
+   "windows": {
+    "8-1gxjO-DIc": [
+     [
+      0,
+      3828
+     ]
+    ],
+    "5gIRHZIw54A": [
+     [
+      0,
+      2668
+     ]
+    ],
+    "cCIuUFmi1SA": [
+     [
+      0,
+      1660
+     ]
+    ]
+   },
+   "tokens": 76150
+  },
+  "b8-02": {
+   "batch": "8",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b8-02.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b8-02.json",
+   "ids": [
+    "nXqcXHVTjF8",
+    "VCorR9OjXj0",
+    "kBbZDpmn1vQ",
+    "vgyObYMFX6E"
+   ],
+   "chars": 56730,
+   "windows": {
+    "nXqcXHVTjF8": [
+     [
+      0,
+      1314
+     ]
+    ],
+    "VCorR9OjXj0": [
+     [
+      0,
+      1312
+     ]
+    ],
+    "kBbZDpmn1vQ": [
+     [
+      0,
+      1332
+     ]
+    ],
+    "vgyObYMFX6E": [
+     [
+      0,
+      1316
+     ]
+    ]
+   },
+   "tokens": 75063
   }
  }
 }

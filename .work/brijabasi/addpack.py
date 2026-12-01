@@ -1,7 +1,11 @@
-# addpack.py file ...: insert addendum.txt (beside this script) before the line of dashes in each scout file (once)
+# addpack.py [-a addendum] file ...: insert addendum.txt (beside this script; -a names another, e.g. addendum-caps.txt for YouTube
+# captions) before the line of dashes in each scout file (once)
 import os, sys
-A = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'addendum.txt'), encoding='utf-8').read()
-for f in sys.argv[1:]:
+here, args = os.path.dirname(os.path.abspath(__file__)), sys.argv[1:]
+name = 'addendum.txt'
+if args[:1] == ['-a']: name, args = args[1], args[2:]
+A = open(os.path.join(here, name), encoding='utf-8').read()
+for f in args:
     t = open(f, encoding='utf-8').read()
     if A in t: print(f, 'has it'); continue
     i = t.index('\n' + '-' * 60) + 1
