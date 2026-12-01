@@ -5,7 +5,7 @@ R = '/Users/div/projects/@krishnized/questions'; P = f'{R}/.work/vatsala/progres
 H = json.load(open(f'{R}/.work/vatsala/hand.json', encoding='utf-8')); pr = json.load(open(P, encoding='utf-8')); rec = pr['recordings']
 for v, (fr, why) in H.items():
     r = rec.get(v)
-    if not r or r.get('status') in ('scouting', 'written', 'empty', 'duplicate'): continue
+    if not r or r.get('status') in ('scouting', 'written', 'empty', 'duplicate') or 'again' in r: continue   # a second look keeps the window lec.py again set
     if fr is None: r['status'] = 'none'; continue
     r.update(status='tail', why='title' if fr == 0 and why.startswith('whole') else 'hand'); r['from'] = fr
 json.dump(pr, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

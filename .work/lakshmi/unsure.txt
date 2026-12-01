@@ -188,3 +188,14 @@ note: Third lead read all 102 scout rows beside the captions (rv.py, wt.py, g.py
 note: D2wPJL1ptYY 2688: answer null: the captions of his reply on masons are too broken on a sensitive point («избранный народ») to state his view.
 note: 70fkMcYs7KE 3728, 3749: dropped as local logistics (where to buy books and predictions); a judgement call.
 note: Clauses cut as not in the captions: «вне парампары», «подробнее завтра», «на Западе эта миссия неизвестна», «судить может лишь…» kept (in captions), «о которой сам лишь чуть-чуть слышал» (his irony about astrology, cut).
+## batch 7
+0A_9a025KF8 1:37:09 scout: asker starts 'Вы говорили про вещи' but the question is not audible; he goes back to the lecture
+0A_9a025KF8 1:44:57 scout: asker's question ('Как это Веды ...') is garbled; only his answer about the Vedas and demons is clear, so it would be rebuilt from the answer
+0A_9a025KF8 1:47:22 scout: asker says he is about to 'exit' tomorrow but never says from what; the question exists only in his answer (water, milk, yogurt)
+0A_9a025KF8 1:50:16 lead: a follow-up to the dropped 6457 turn («завтра собрался выходить», from what is not said): «Это считается?» cannot be restated without his earlier answer, and half the scout's answer is his tangent on sweets and alcoholism :: Вы говорите про молоко, но оно ведь продаётся в пакетах, даже сухое делают из молока. Такое молоко считается?
+yavIRwryOto 1:32:33 scout: short exchange about someone jailed after an outburst ('Этому суждено быть'); speakers unclear and no question audible
+yavIRwryOto 1:36:37 scout: 'Подойти как? В нос дать со всей силы?' may be his own joking rhetorical question; cannot tell asker from him, topic unclear
+yavIRwryOto 1:45:19 scout: an interjection ('Поносить, ну, оскорблять') is audible only through his reply 'Этому суждено случиться, но не дай Бог'; the question itself is not audible
+note: second pass 2026-12-01: of 47 new caption files («Лекции в Академии») and 14 new tails, three were sent (0A_9a025KF8, yavIRwryOto: new captions with audible askers; K1aVrO0wLCU 3840-3905, his restating of the day before's question); the reasons for the other 58 are in hand.json
+note: K1aVrO0wLCU 3847: the row was written by the lead (the scout dropped it as a recap of another session); the page's rule counts his restating of a question
+note: yavIRwryOto 5672: «женщин садить во время…» is cut in the captions; the scout's «во время менструации» was a guess and is out, as is the garbled title («Ишваре Катхе»)

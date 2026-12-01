@@ -5,11 +5,11 @@
  ],
  "I_gY1hVrboA": [
   null,
-  "'turns' only: the >> marks are the hall answering his own questions; no audience question, talk to the end (read 2026-11-30)"
+  "'turns' only: the >> marks are the hall answering his own questions; no audience question, talk to the end (read 2026-11-30); new rule 2026-12-01: same 'turns' start, 0 phrases, still out"
  ],
  "U-QPhkdPnR0": [
   null,
-  "'turns' only: an interactive class, the hall answers his questions; the early hits are a story about Prabhupada; no Q&A"
+  "'turns' only: an interactive class, the hall answers his questions; the early hits are a story about Prabhupada; no Q&A; new rule 2026-12-01 (from 9 min: 11:42, 13:44 are his talk and his story of a disciple of Prabhupada): still out"
  ],
  "aBCVNaDGSy0": [
   2300,
@@ -17,18 +17,86 @@
  ],
  "24tt4O_5d5s": [
   null,
-  "'turns' only: the >> marks are the hall answering his own questions in class; no audience question (read 2026-11-30)"
+  "'turns' only: the >> marks are the hall answering his own questions in class; no audience question (read 2026-11-30); new rule 2026-12-01 (40:39 «есть. Вопрос только…» is his talk): still out"
  ],
  "6m4T5qHzcKA": [
   null,
-  "'turns' only: the >> marks are the hall answering his own questions in class; no audience question (read 2026-11-30)"
+  "'turns' only: the >> marks are the hall answering his own questions in class; no audience question (read 2026-11-30); new rule 2026-12-01: same 'turns' start, 0 phrases, still out"
  ],
  "g8Fd1PGtL9s": [
   null,
-  "'turns' only: the >> marks are the hall answering his own questions in class; no audience question (read 2026-11-30)"
+  "'turns' only: the >> marks are the hall answering his own questions in class; no audience question (read 2026-11-30); new rule 2026-12-01 (90:18 «вы сказали, что он хороший» is Radharani's words in his narration): still out"
  ],
  "YdWNcATZRVw": [
   4100,
   "his invitation «Если есть вопросы, то можно пообсуждать» at 4165, then «у меня два вопроса»; tail.py started at 18 min by turns (an interactive class)"
+ ],
+ "3zvxN2E2ePI": [
+  0,
+  "whole: a «Нектар преданности» webinar; the host asks him from 3:32 and reads chat questions («Я вот перед этим хотел задать вопрос, связанный с вашим предыдущим ответом» at 17:18); tail.py started at 15 min, after the first answers"
+ ],
+ "Qnjo5TcwSmE": [
+  null,
+  "new rule, read 2026-12-01: 69:36 «а у меня вопрос» and 81:50 «у нас возник вопрос» are his narration; ends «Можешь нам помочь ещё лучше это делать»; no asker"
+ ],
+ "tU5DdPYwGYE": [
+  null,
+  "new rule, read 2026-12-01: 57:53 «Так ну вы сказали, надо дружить. Так вот как дружить?» is his voiced objection, the hall answers «Никак»; ends «Шрила Прабхупада ки»"
+ ],
+ "BxDtb9x_kUw": [
+  null,
+  "new rule, read 2026-12-01: 57:21 «Хотел спросить, вы видели демоница?» is his question to the hall; no asker to the end"
+ ],
+ "VO4pl7JwwQo": [
+  null,
+  "new rule, read 2026-12-01: 47:01 «И у меня возник вопрос. Смотрите…» is his; ends «Спасибо вам за внимание»"
+ ],
+ "1G4JC7VhNUU": [
+  null,
+  "new rule, read 2026-12-01: 9:49 «если какое-то другое тело… просит, вопросы есть» and 10:15 are his talk; ends «Спасибо вам большое за внимание. Мы закончили вовремя»"
+ ],
+ "dG7i2JsbEbE": [
+  null,
+  "new rule, read 2026-12-01: turns from 23 min are the hall answering him; 44:05 «Я хочу спросить: И что?» is his; no cue after 40%"
+ ],
+ "ToAKlw9ovNs": [
+  null,
+  "new rule, read 2026-12-01: 51:02 «Я вообще правильно понял?» and 51:29 «Если у вас есть сомнения» are his; ends «Харе Кришна»"
+ ],
+ "PFyH_ZOHqhk": [
+  null,
+  "new rule, read 2026-12-01: 78:09-79:43 «у меня есть вопрос, я не могу нормально практиковать» voiced by him for a seeker; ends «Спасибо за внимание»"
+ ],
+ "-0oUlqPRDu8": [
+  null,
+  "new rule, read 2026-12-01: 83:06 «можно спросить, почему Господь не защищал его» is his rhetorical question; ends «Спасибо вам за внимание»"
+ ],
+ "Fe9ZYzAqHL8": [
+  null,
+  "new rule, read 2026-12-01: 45:05 «у нас же куча вопросов» is his talk; ends «Спасибо за внимание»"
+ ],
+ "J48DGjVriUw": [
+  null,
+  "new rule, read 2026-12-01: 58:10 «у них вопрос такой» retells his guru's class; ends «внимание»"
+ ],
+ "9toQkk5xnr0": [
+  null,
+  "new rule, read 2026-12-01: 56:54 «можно спросить: А кто он такой?» is his rhetorical question; ends «Спасибо вам за внимание. На этом я остановлюсь»"
+ ],
+ "eHda8KRG4tw": [
+  null,
+  "new rule, read 2026-12-01: 45:56 «хотел спросить у вас, кто из вас пришёл…» is his question to the hall; no asker to the end"
+ ],
+ "6tCWQQHRwww": [
+  null,
+  "new rule, read 2026-12-01: 69:58 «можно спросить: а куда же дальше-то?» is his rhetorical question; ends «спасибо вам за внимание»"
+ ],
+ "IGUKJmnb_vg": [
+  null,
+  "new rule, read 2026-12-01: 46:33 «у меня возникают вопросы» and 46:46 are his talk (a diksha retreat class); ends «Спасибо вам за внимание»"
+ ],
+ "IaBXJO0XxQk": [
+  null,
+  "new rule, read 2026-12-01: 44:58 «у меня возникает вопрос, сколько он сладостей ел» is his; ends «Спасибо вам за внимание»"
  ]
 }
