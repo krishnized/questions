@@ -35,7 +35,10 @@
     [hidden] { display: none !important; }
     ::highlight(q) { background: #fff1a8; }
     /* Nothing is laid out before the rows are structured */
-    .js .content:not(.ready), .js .content:not(.ready) + .empty { display: none; }
+    .js .content:not(.ready, .stream), .js .content:not(.ready) + .empty { display: none; }
+    /* While a page is arriving, a section shows once it is whole; what stands after the last one is still being read */
+    .js .content.stream:not(.ready) > :not(section, h1) { display: none; }
+    .js .bar:has(+ .content:not(.ready)) .jump { display: none; }        /* the section picker has nothing to offer yet */
     /* Where the browser holds the view steady while content above it changes height, a section off screen is not laid out:
        it stands in as a placeholder sized from its number of shown rows. A smooth scroll across placeholders would miss
        its section, so there section links jump */
@@ -179,7 +182,7 @@
   <aside :onscroll.window.passive="track()" :fx="track(lit)">
     <nav :fx="center(active, this)"><template :each="s in sections"><a class="group" :href="'#' + s.group?.id" :text="s.group?.textContent" :hidden="groups.get(s.group)?.[0].el !== s.el"></a><a :href="'#' + s.id" :title="s.lead ? s.lead + ', ' + s.title : s.date ? s.title + ', ' + s.date : s.title" :hidden="!lit.has(s.el)" :class="{ active: active === s.el }"><time :text="s.lead"></time><span :text="s.title"></span></a></template></nav>
   </aside>
-  <nav class="top" :hidden="!away"><a href="./">← Все авторы</a><a href="#" :onclick.prevent="scrollTo({ top: 0, behavior: 'smooth' })">В начало ↑</a></nav>
+  <nav class="top" hidden :hidden="!away"><a href="./">← Все авторы</a><a href="#" :onclick.prevent="scrollTo({ top: 0, behavior: 'smooth' })">В начало ↑</a></nav>
   <main :onclick="play">
     <header>
       {% comment %} A photo under a licence that asks for credit names its author in `photo` and links its source in `photo_url`. {% endcomment %}
@@ -212,48 +215,16 @@
         <optgroup :each="g in Array.from(groups)" :label="g[0].textContent"><option :each="s in g[1]" :value="s.id" :text="s.title"></option></optgroup>
       </select>
     </div>
-    <div class="content" :onclick="pick" :fx="highlight(q), size(shown)">
-      {{ content }}
-    </div>
-    <p class="empty" :hidden="shown.size">Ничего не найдено</p>
-  </main>
-  <a class="om" href="https://krishnized.com/">ॐ</a>
-  <dialog :ref="player" :onclick.self="this.close()" :onclose="this.open || (video = '')"><iframe allow="autoplay; fullscreen" :src="video || 'about:blank'"></iframe></dialog>
-  <script type="module">
-    import sprae from 'https://cdn.jsdelivr.net/npm/sprae@13/dist/sprae.js';
-
-    const content = document.querySelector('.content');
+    <div class="content" :onclick="pick" :fx="highlight(q), size(shown)"><script>{
+    // The page's script stands before its content, so that a long page can be read while it is still arriving: each row is
+    // dressed and each section closed as soon as it is whole. The rest (the sidebar, the search) waits for the last of it.
+    const content = document.currentScript.parentNode;
+    document.currentScript.remove();
 {% include words.js %}
     const el = (tag, cls, text = '') => Object.assign(document.createElement(tag), { className: cls, textContent: text });
 
     // Section ids used to carry an "s-" prefix; keep old links working
     if (location.hash.startsWith('#s-')) location.replace('#' + location.hash.slice(3));
-
-    // Wrap each h2 with what follows it into a section; the section takes over the heading id
-    // "## [Выпуск 212](url) 27 ноября 2026": text after the link is the date. It leaves the section id, so #выпуск-212 keeps working
-    // On a page where recordings share titles, the date is what identifies one: it stays in every id and heads the sidebar entry
-    const slug = s => s.toLowerCase().replace(/[^\p{L}\p{N} -]/gu, '').trim().replace(/ +/g, '-');
-    const heads = [...content.querySelectorAll('h2[id]')].map(h => {
-      const tail = h.querySelector('a')?.nextSibling, date = tail?.nodeType === 3 ? tail.data.trim() : '';
-      if (date) tail.replaceWith(el('time', '', date));
-      return { h, id: date && h.id.endsWith('-' + slug(date)) ? h.id.slice(0, -slug(date).length - 1) : h.id };
-    });
-    const dated = new Set(heads.map(x => x.id)).size < heads.length;
-    const sections = heads.map(({ h, id }) => {
-      const s = document.createElement('section');
-      s.id = dated ? h.id : id;
-      h.removeAttribute('id');
-      h.replaceWith(s);
-      s.append(h);
-      while (s.nextSibling && !/^H[12]$/.test(s.nextSibling.tagName)) s.append(s.nextSibling);
-      s.setAttribute(':hidden', '!lit.has(this)');
-      return s;
-    });
-    // "# Книга" above a run of sections groups them: its name heads them in the sidebar, and goes when none of them is shown
-    const shelf = new Map();
-    for (let n = content.firstElementChild, h; n; n = n.nextElementSibling) n.tagName === 'H1' ? (h = n).setAttribute(':hidden', '!groups.has(this)') : h && shelf.set(n, h);
-    const title = s => (s.firstChild.querySelector('a') ?? s.firstChild).textContent.trim();
-    const date = s => s.firstChild.querySelector('time')?.textContent ?? '';
 
     // Row: [time](url) — _Name_: question (ответ — см. Выпуск N) [#Tag](#Tag) …
     const DASH = /^\s*[—–−-]\s*/;
@@ -261,12 +232,11 @@
     const isWs = n => n.nodeType === 3 && !n.data.trim();
     const isTime = n => n.tagName === 'A' && !n.getAttribute('href').startsWith('#');
     const isTag = n => n.tagName === 'A' && n.textContent.startsWith('#');
-
-    for (const li of content.querySelectorAll('li')) {
+    const dress = li => {
       const nodes = [...li.childNodes];
       while (nodes.length && isWs(nodes[0])) nodes.shift();
       while (nodes.length && isWs(nodes.at(-1))) nodes.pop();
-      if (!nodes.length || !isTime(nodes[0])) continue;
+      if (!nodes.length || !isTime(nodes[0])) return;
       const time = nodes.shift();
       if (nodes[0]?.nodeType === 3) {
         nodes[0].data = nodes[0].data.replace(DASH, '');
@@ -316,136 +286,190 @@
         });
         li.append(t);
       }
-    }
-
-    // Search index: question, name, tags, issue title and its group; nested sub-questions follow their parent row
-    const rows = [...content.querySelectorAll('li')].filter(li => !li.parentElement.closest('li')).map(li => {
-      const s = li.closest('section');
-      li.setAttribute(':hidden', '!shown.has(this)');
-      return { li, s, hay: norm(li.textContent + ' ' + (s ? title(s) + ' ' + date(s) + ' ' + (shelf.get(s)?.textContent ?? '') : '')), tags: [...li.querySelectorAll('.tags a')].map(a => norm(a.textContent)), who: norm(li.querySelector(':scope > .q > .who a')?.textContent ?? '') };
-    });
-    const tagSet = new Set(rows.flatMap(r => r.tags)), whoSet = new Set(rows.map(r => r.who));
-    const asTag = q => (q = q.trim(), q.startsWith('#') && tagSet.has(norm(q.slice(1))) ? q : '');
-    // The rows' words are gathered on the first search, not while the page loads
-    let read = false;
-    const asked = q => { if (!read) { for (const r of rows) learn(r.hay); read = true; } return terms(q); };
-    // "#Tag" filters by tag, "@Имя" by the name under the question (exact when it exists, else by prefix); anything else is a search by words
-    const matcher = q => {
-      q = norm(q.trim());
-      if (!q) return () => true;
-      if (q.startsWith('@')) { const who = q.slice(1), exact = who && whoSet.has(who); return r => exact ? r.who === who : r.who.startsWith(who); }
-      if (!q.startsWith('#')) { const ts = asked(q); return r => hit(ts, r.hay); }
-      const tag = q.slice(1), exact = tagSet.has(tag);
-      return r => r.tags.some(t => exact ? t === tag : t.startsWith(tag));
+    
     };
 
-    const hl = CSS.highlights && new Highlight();
-    if (hl) CSS.highlights.set('q', hl);
-    const range = (n, start, end) => new StaticRange({ startContainer: n, startOffset: start, endContainer: n, endOffset: end });
-
-    // t=1h2m3s, t=125s, t=125; a number without a unit counts as seconds
-    const secs = t => [...(t ?? '').matchAll(/(\d+)([hm]?)/g)].reduce((n, [, v, u]) => n + v * (u === 'h' ? 3600 : u === 'm' ? 60 : 1), 0);
-
-    const state = sprae(document.body, {
-      // A tag link (#Тег) or the main page's search (?q=) opens the page filtered. Starting empty, route() would strip the hash before sync() read it
-      q: new URLSearchParams(location.search).get('q') ?? asTag(decodeURIComponent(location.hash)),
-      active: null,
-      away: false,
-      video: '',
-      player: null,
-      sections: sections.map(s => ({ id: s.id, title: title(s), date: date(s), lead: dated ? date(s) : '', el: s, group: shelf.get(s) })),
-      get shown() { return new Set(rows.filter(matcher(this.q)).map(r => r.li)); },
-      get lit() { return new Set(rows.filter(r => this.shown.has(r.li)).map(r => r.s)); },
-      get open() { return this.sections.filter(s => this.lit.has(s.el)); },
-      // Group heading → its sections that are shown
-      get groups() { const m = new Map(); for (const s of this.open) if (s.group) m.get(s.group)?.push(s) ?? m.set(s.group, [s]); return m; },
-      // Shown rows per section: the height of its placeholder while it is off screen
-      size(shown) {
-        const n = new Map();
-        for (const r of rows) if (shown.has(r.li)) n.set(r.s, (n.get(r.s) ?? 0) + 1);
-        for (const s of sections) s.style.setProperty('--n', n.get(s) ?? 0);
-      },
-      get noun() { const n = this.shown.size, d = n % 10, h = n % 100; return d === 1 && h !== 11 ? 'вопрос' : d >= 2 && d <= 4 && (h < 12 || h > 14) ? 'вопроса' : 'вопросов'; },
-
-      // The section whose heading is stuck at the top is active. Deferred a tick so a filter's
-      // hidden sections are already out of layout when measured
-      track(lit = this.lit) {
-        queueMicrotask(() => {
-          let cur = null, head;
-          for (const s of sections) {
-            if (!lit.has(s)) continue;
-            const h = shelf.get(s), top = h && h !== head ? head = h : s;      // a group's first section begins at the group's heading
-            if (top.getBoundingClientRect().top > 1) { cur ??= s; break; }
-            cur = s;
-          }
-          this.active = cur;
-          this.away = scrollY > innerHeight;
-        });
-      },
-      center(active, nav) {
-        const a = active && nav.querySelector(`a[href="#${active.id}"]`);
-        if (a) nav.scrollTop = a.offsetTop - (nav.clientHeight - a.offsetHeight) / 2;
-      },
-
-      // A tag or a name toggles its filter: "#Tag", "@Имя"
-      pick(e) {
-        const a = e.target.closest('.tags a, .who a');
-        if (!a) return;
-        e.preventDefault();
-        const q = (a.closest('.who') ? '@' : '#') + a.textContent;
-        this.q = this.q === q ? '' : q;
-        scrollTo({ top: 0, behavior: 'instant' });
-      },
-      // A tag in the hash is a filter (old-style links); anything else is a section anchor the browser handles
-      sync() {
-        const h = decodeURIComponent(location.hash);
-        if (asTag(h)) this.q = h;
-      },
-      route(q) {
-        const tag = asTag(q), cur = decodeURIComponent(location.hash);
-        if (tag ? cur !== tag : asTag(cur)) history.replaceState(null, '', location.pathname + location.search + tag);
-      },
-      highlight(q) {
-        if (!hl) return;
-        hl.clear();
-        q = norm(q.trim());
-        if (!q) return;
-        const match = matcher(q), ts = /^[#@]/.test(q) ? null : asked(q);
-        for (const r of rows) {
-          if (!match(r)) continue;
-          if (q.startsWith('#')) {
-            for (const a of r.li.querySelectorAll('.tags a')) if (match({ tags: [norm(a.textContent)] })) hl.add(range(a.firstChild, 0, a.firstChild.length));
-            continue;
-          }
-          if (q.startsWith('@')) {
-            const a = r.li.querySelector(':scope > .q > .who a');
-            if (a) hl.add(range(a.firstChild, 0, a.firstChild.length));
-            continue;
-          }
-          const walker = document.createTreeWalker(r.li, NodeFilter.SHOW_TEXT);
-          for (let n; n = walker.nextNode();) for (const [a, b] of spots(n.data, ts)) hl.add(range(n, a, b));
+    // A heading with what follows it becomes a section. "## [Выпуск 212](url) 27 ноября 2026": the text after the link is the date.
+    // "# Книга" above a run of sections groups them: its name heads them in the sidebar, and goes when none of them is shown.
+    // Only a node the parser has left is touched: one with a node after it, or any once the document has ended.
+    const sections = [], shelf = new Map();
+    let mark = null, open = null, group = null;       // the last node settled at the top level; the section being filled; the book above it
+    const close = () => open?.style.setProperty('--n', open.getElementsByClassName('row').length);
+    const settle = all => {
+      for (let n = mark ? mark.nextSibling : content.firstChild; n && (all || n.nextSibling); n = mark ? mark.nextSibling : content.firstChild) {
+        if (n.tagName === 'H1') { close(); open = null; (group = mark = n).setAttribute(':hidden', '!groups.has(this)'); }
+        else if (n.tagName === 'H2') {
+          close();
+          const tail = n.querySelector('a')?.nextSibling, date = tail?.nodeType === 3 ? tail.data.trim() : '';
+          if (date) tail.replaceWith(el('time', '', date));
+          mark = open = document.createElement('section');
+          open.setAttribute(':hidden', '!lit.has(this)');
+          n.replaceWith(open);
+          open.append(n);
+          if (group) shelf.set(open, group);
+          sections.push(open);
         }
-      },
+        else if (!open) mark = n;
+        else { open.append(n); if (n.nodeType === 1) for (const li of n.querySelectorAll('li')) dress(li); }
+      }
+      if (all) close();
+    };
+    const title = s => (s.firstChild.querySelector('a') ?? s.firstChild).textContent.trim();
+    const date = s => s.firstChild.querySelector('time')?.textContent ?? '';
+    // A page opened at its top shows what has arrived; one opened at a place or with a search waits until it can show that
+    if (!location.hash && !location.search) content.classList.add('stream');
+    const arriving = new MutationObserver(() => settle());
+    arriving.observe(content, { childList: true });
 
-      // YouTube links open in the modal player; the displayed timecode is authoritative, t= is the fallback
-      play(e) {
-        const a = e.target.closest('a[href*="youtu"]');
-        if (!a) return;
-        const u = new URL(a.href);
-        const id = u.hostname.endsWith('youtu.be') ? u.pathname.slice(1)
-          : u.pathname.match(/\/(?:live|embed|v|shorts)\/([^/?]+)/)?.[1] ?? u.searchParams.get('v');
-        if (!id) return;
-        e.preventDefault();
-        const text = a.textContent.trim();
-        const start = /^\d+(:\d+)+$/.test(text) ? text.split(':').reduce((n, x) => n * 60 + +x, 0) : secs(u.searchParams.get('t'));
-        this.player.showModal();
-        this.video = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&start=${start}`;
-      },
+    document.addEventListener('DOMContentLoaded', async () => {
+      arriving.disconnect();
+      settle(true);
+      // The section takes over the heading's id, without the date, so #выпуск-212 keeps working. On a page where recordings
+      // share titles, the date is what identifies one: it stays in every id and heads the sidebar entry
+      const slug = s => s.toLowerCase().replace(/[^\p{L}\p{N} -]/gu, '').trim().replace(/ +/g, '-');
+      const ids = sections.map(s => { const h = s.firstChild, d = date(s); return d && h.id.endsWith('-' + slug(d)) ? h.id.slice(0, -slug(d).length - 1) : h.id; });
+      const dated = new Set(ids).size < ids.length;
+      sections.forEach((s, i) => { s.id = dated ? s.firstChild.id : ids[i]; s.firstChild.removeAttribute('id'); });
+
+      // Search index: question, name, tags, issue title and its group; nested sub-questions follow their parent row
+      const rows = [...content.querySelectorAll('li')].filter(li => !li.parentElement.closest('li')).map(li => {
+        const s = li.closest('section');
+        li.setAttribute(':hidden', '!shown.has(this)');
+        return { li, s, hay: norm(li.textContent + ' ' + (s ? title(s) + ' ' + date(s) + ' ' + (shelf.get(s)?.textContent ?? '') : '')), tags: [...li.querySelectorAll('.tags a')].map(a => norm(a.textContent)), who: norm(li.querySelector(':scope > .q > .who a')?.textContent ?? '') };
+      });
+      const tagSet = new Set(rows.flatMap(r => r.tags)), whoSet = new Set(rows.map(r => r.who));
+      const asTag = q => (q = q.trim(), q.startsWith('#') && tagSet.has(norm(q.slice(1))) ? q : '');
+      // The rows' words are gathered on the first search, not while the page loads
+      let read = false;
+      const asked = q => { if (!read) { for (const r of rows) learn(r.hay); read = true; } return terms(q); };
+      // "#Tag" filters by tag, "@Имя" by the name under the question (exact when it exists, else by prefix); anything else is a search by words
+      const matcher = q => {
+        q = norm(q.trim());
+        if (!q) return () => true;
+        if (q.startsWith('@')) { const who = q.slice(1), exact = who && whoSet.has(who); return r => exact ? r.who === who : r.who.startsWith(who); }
+        if (!q.startsWith('#')) { const ts = asked(q); return r => hit(ts, r.hay); }
+        const tag = q.slice(1), exact = tagSet.has(tag);
+        return r => r.tags.some(t => exact ? t === tag : t.startsWith(tag));
+      };
+
+      const hl = CSS.highlights && new Highlight();
+      if (hl) CSS.highlights.set('q', hl);
+      const range = (n, start, end) => new StaticRange({ startContainer: n, startOffset: start, endContainer: n, endOffset: end });
+
+      // t=1h2m3s, t=125s, t=125; a number without a unit counts as seconds
+      const secs = t => [...(t ?? '').matchAll(/(\d+)([hm]?)/g)].reduce((n, [, v, u]) => n + v * (u === 'h' ? 3600 : u === 'm' ? 60 : 1), 0);
+
+      const { default: sprae } = await import('https://cdn.jsdelivr.net/npm/sprae@13/dist/sprae.js');
+      const state = sprae(document.body, {
+        // A tag link (#Тег) or the main page's search (?q=) opens the page filtered. Starting empty, route() would strip the hash before sync() read it
+        q: new URLSearchParams(location.search).get('q') ?? asTag(decodeURIComponent(location.hash)),
+        active: null,
+        away: false,
+        video: '',
+        player: null,
+        sections: sections.map(s => ({ id: s.id, title: title(s), date: date(s), lead: dated ? date(s) : '', el: s, group: shelf.get(s) })),
+        get shown() { return new Set(rows.filter(matcher(this.q)).map(r => r.li)); },
+        get lit() { return new Set(rows.filter(r => this.shown.has(r.li)).map(r => r.s)); },
+        get open() { return this.sections.filter(s => this.lit.has(s.el)); },
+        // Group heading → its sections that are shown
+        get groups() { const m = new Map(); for (const s of this.open) if (s.group) m.get(s.group)?.push(s) ?? m.set(s.group, [s]); return m; },
+        // Shown rows per section: the height of its placeholder while it is off screen
+        size(shown) {
+          const n = new Map();
+          for (const r of rows) if (shown.has(r.li)) n.set(r.s, (n.get(r.s) ?? 0) + 1);
+          for (const s of sections) s.style.setProperty('--n', n.get(s) ?? 0);
+        },
+        get noun() { const n = this.shown.size, d = n % 10, h = n % 100; return d === 1 && h !== 11 ? 'вопрос' : d >= 2 && d <= 4 && (h < 12 || h > 14) ? 'вопроса' : 'вопросов'; },
+
+        // The section whose heading is stuck at the top is active. Deferred a tick so a filter's
+        // hidden sections are already out of layout when measured
+        track(lit = this.lit) {
+          queueMicrotask(() => {
+            let cur = null, head;
+            for (const s of sections) {
+              if (!lit.has(s)) continue;
+              const h = shelf.get(s), top = h && h !== head ? head = h : s;      // a group's first section begins at the group's heading
+              if (top.getBoundingClientRect().top > 1) { cur ??= s; break; }
+              cur = s;
+            }
+            this.active = cur;
+            this.away = scrollY > innerHeight;
+          });
+        },
+        center(active, nav) {
+          const a = active && nav.querySelector(`a[href="#${active.id}"]`);
+          if (a) nav.scrollTop = a.offsetTop - (nav.clientHeight - a.offsetHeight) / 2;
+        },
+
+        // A tag or a name toggles its filter: "#Tag", "@Имя"
+        pick(e) {
+          const a = e.target.closest('.tags a, .who a');
+          if (!a) return;
+          e.preventDefault();
+          const q = (a.closest('.who') ? '@' : '#') + a.textContent;
+          this.q = this.q === q ? '' : q;
+          scrollTo({ top: 0, behavior: 'instant' });
+        },
+        // A tag in the hash is a filter (old-style links); anything else is a section anchor the browser handles
+        sync() {
+          const h = decodeURIComponent(location.hash);
+          if (asTag(h)) this.q = h;
+        },
+        route(q) {
+          const tag = asTag(q), cur = decodeURIComponent(location.hash);
+          if (tag ? cur !== tag : asTag(cur)) history.replaceState(null, '', location.pathname + location.search + tag);
+        },
+        highlight(q) {
+          if (!hl) return;
+          hl.clear();
+          q = norm(q.trim());
+          if (!q) return;
+          const match = matcher(q), ts = /^[#@]/.test(q) ? null : asked(q);
+          for (const r of rows) {
+            if (!match(r)) continue;
+            if (q.startsWith('#')) {
+              for (const a of r.li.querySelectorAll('.tags a')) if (match({ tags: [norm(a.textContent)] })) hl.add(range(a.firstChild, 0, a.firstChild.length));
+              continue;
+            }
+            if (q.startsWith('@')) {
+              const a = r.li.querySelector(':scope > .q > .who a');
+              if (a) hl.add(range(a.firstChild, 0, a.firstChild.length));
+              continue;
+            }
+            const walker = document.createTreeWalker(r.li, NodeFilter.SHOW_TEXT);
+            for (let n; n = walker.nextNode();) for (const [a, b] of spots(n.data, ts)) hl.add(range(n, a, b));
+          }
+        },
+
+        // YouTube links open in the modal player; the displayed timecode is authoritative, t= is the fallback
+        play(e) {
+          const a = e.target.closest('a[href*="youtu"]');
+          if (!a) return;
+          const u = new URL(a.href);
+          const id = u.hostname.endsWith('youtu.be') ? u.pathname.slice(1)
+            : u.pathname.match(/\/(?:live|embed|v|shorts)\/([^/?]+)/)?.[1] ?? u.searchParams.get('v');
+          if (!id) return;
+          e.preventDefault();
+          const text = a.textContent.trim();
+          const start = /^\d+(:\d+)+$/.test(text) ? text.split(':').reduce((n, x) => n * 60 + +x, 0) : secs(u.searchParams.get('t'));
+          this.player.showModal();
+          this.video = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&start=${start}`;
+        },
+      });
+      content.classList.add('ready');
+      // Layout changed under the browser's initial anchor jump; redo it. Sections off screen stand at an estimated height, so the
+      // place moves as the ones around it are drawn: for a few frames, put it back whenever it has moved
+      const at = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      const land = frames => { if (Math.abs(at.getBoundingClientRect().top) > 1) at.scrollIntoView({ behavior: 'instant' }); if (frames) requestAnimationFrame(() => land(frames - 1)); };
+      if (at) land(12);
+      state.sync();
     });
-    content.classList.add('ready');
-    // Layout changed under the browser's initial anchor jump; redo it
-    document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: 'instant' });
-    state.sync();
-  </script>
+  }</script>
+      {{ content }}
+    </div>
+    <p class="empty" :hidden="shown.size">Ничего не найдено</p>
+  </main>
+  <a class="om" href="https://krishnized.com/">ॐ</a>
+  <dialog :ref="player" :onclick.self="this.close()" :onclose="this.open || (video = '')"><iframe allow="autoplay; fullscreen" :src="video || 'about:blank'"></iframe></dialog>
 </body>
 </html>
