@@ -23,7 +23,9 @@ def heard(wav):
 
 for v in sys.argv[3:]:
     dst = f'{D}/{v}.ru-orig.json3'
-    if os.path.exists(dst): print('have', v); continue
+    # only Whisper's own transcript counts as done: YouTube captions under this name are replaced (the audio was asked for
+    # because they would not do)
+    if os.path.exists(dst) and '"source": "mlx-whisper' in open(dst, encoding='utf-8').read(300): print('have', v); continue
     src = [p for p in glob.glob(f'{A}/{v}.*') if not p.endswith(('.log', '.wav', '.part', '.ytdl'))][0]
     wav = f'{A}/{v}.wav'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-ac', '1', '-ar', '16000', wav], check=True)
