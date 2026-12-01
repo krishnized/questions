@@ -735,13 +735,18 @@
    "date": "27 октября 2026",
    "iso": "2026-10-27",
    "upload": "20261027",
-   "status": "scouting",
+   "status": "written",
    "from": 2480,
    "chars": 12680,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-09",
-   "part": 12926
+   "part": 12926,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 18208
   },
   "jfyGCl2B04M": {
    "order": 44,
@@ -751,13 +756,18 @@
    "date": "26 октября 2026",
    "iso": "2026-10-26",
    "upload": "20261027",
-   "status": "scouting",
+   "status": "written",
    "from": 3517,
    "chars": 11202,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-09",
-   "part": 11503
+   "part": 11503,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 16203
   },
   "vEUjc6IJgy8": {
    "order": 45,
@@ -1062,13 +1072,18 @@
    "date": "17 октября 2026",
    "iso": "2026-10-17",
    "upload": "20261018",
-   "status": "scouting",
+   "status": "written",
    "from": 4846,
    "chars": 12257,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-09",
-   "part": 12556
+   "part": 12556,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 17687
   },
   "gbznq1tuBw8": {
    "order": 65,
@@ -1180,13 +1195,18 @@
    "date": "14 октября 2026",
    "iso": "2026-10-14",
    "upload": "20261017",
-   "status": "scouting",
+   "status": "written",
    "from": 3180,
    "chars": 13653,
    "why": "turns+both",
    "batch": "5",
    "pack": "b5-04",
-   "part": 13917
+   "part": 13917,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 17846
   },
   "DzaCmIkbVM4": {
    "order": 72,
@@ -1196,13 +1216,18 @@
    "date": "14 октября 2026",
    "iso": "2026-10-14",
    "upload": "20261016",
-   "status": "scouting",
+   "status": "written",
    "from": 3506,
    "chars": 13102,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-09",
-   "part": 13271
+   "part": 13271,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 18694
   },
   "evJk6soUBzY": {
    "order": 73,
@@ -1374,13 +1399,18 @@
    "date": "7 октября 2026",
    "iso": "2026-10-07",
    "upload": "20261007",
-   "status": "scouting",
+   "status": "written",
    "from": 5847,
    "chars": 15734,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-08",
-   "part": 16169
+   "part": 16169,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 24830
   },
   "_kJ1LZg9a3Q": {
    "order": 84,
@@ -1432,13 +1462,18 @@
    "date": "3 октября 2026",
    "iso": "2026-10-03",
    "upload": "20261003",
-   "status": "scouting",
+   "status": "written",
    "from": 5874,
    "chars": 22468,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-07",
-   "part": 22875
+   "part": 22875,
+   "rows": 5,
+   "answers": 5,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 27939
   },
   "6Cugx8iF_OI": {
    "order": 87,
@@ -1461,13 +1496,18 @@
    "date": "1 октября 2026",
    "iso": "2026-10-01",
    "upload": "20261001",
-   "status": "scouting",
+   "status": "written",
    "from": 6177,
    "chars": 13825,
    "why": "phrases+both",
    "batch": "5",
    "pack": "b5-08",
-   "part": 14236
+   "part": 14236,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 21862
   },
   "HuI29ZqFAQU": {
    "order": 89,
@@ -1498,13 +1538,18 @@
    "date": "29 сентября 2026",
    "iso": "2026-09-29",
    "upload": "20260930",
-   "status": "scouting",
+   "status": "written",
    "from": 4586,
    "chars": 42893,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-01",
-   "part": 43922
+   "part": 43922,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 41793
   },
   "SM7gBi45URw": {
    "order": 91,
@@ -1514,13 +1559,18 @@
    "date": "27 сентября 2026",
    "iso": "2026-09-27",
    "upload": "20260928",
-   "status": "scouting",
+   "status": "written",
    "from": 6796,
    "chars": 4312,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-09",
-   "part": 4239
+   "part": 4239,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 5971
   },
   "_3ahjAtwlhk": {
    "order": 92,
@@ -1530,13 +1580,18 @@
    "date": "26 сентября 2026",
    "iso": "2026-09-26",
    "upload": "20260927",
-   "status": "scouting",
+   "status": "written",
    "from": 6266,
    "chars": 13469,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-09",
-   "part": 13509
+   "part": 13509,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 19029
   },
   "Siq1odL_vJM": {
    "order": 93,
@@ -1546,13 +1601,18 @@
    "date": "25 сентября 2026",
    "iso": "2026-09-25",
    "upload": "20260925",
-   "status": "scouting",
+   "status": "empty",
    "from": 6287,
    "chars": 4383,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-08",
-   "part": 4269
+   "part": 4269,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 6556
   },
   "R1ec8r-XTxo": {
    "order": 94,
@@ -1562,13 +1622,18 @@
    "date": "23 сентября 2026",
    "iso": "2026-09-23",
    "upload": "20260923",
-   "status": "scouting",
+   "status": "written",
    "from": 5280,
    "chars": 12598,
    "why": "turns+both",
    "batch": "5",
    "pack": "b5-09",
-   "part": 12859
+   "part": 12859,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 18113
   },
   "IgwUOl8SXaU": {
    "order": 95,
@@ -1591,13 +1656,18 @@
    "date": "22 сентября 2026",
    "iso": "2026-09-22",
    "upload": "20260923",
-   "status": "scouting",
+   "status": "empty",
    "from": 4380,
    "chars": 13191,
    "why": "turns+both",
    "batch": "5",
    "pack": "b5-09",
-   "part": 13349
+   "part": 13349,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 18804
   },
   "e0Aa3VdD0Xk": {
    "order": 97,
@@ -1607,13 +1677,18 @@
    "date": "22 сентября 2026",
    "iso": "2026-09-22",
    "upload": "20260923",
-   "status": "scouting",
+   "status": "written",
    "from": 6180,
    "chars": 34001,
    "why": "turns+both",
    "batch": "5",
    "pack": "b5-05",
-   "part": 34583
+   "part": 34583,
+   "rows": 4,
+   "answers": 4,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 47471
   },
   "be9EibYxpsI": {
    "order": 98,
@@ -1649,13 +1724,18 @@
    "date": "19 сентября 2026",
    "iso": "2026-09-19",
    "upload": "20260920",
-   "status": "scouting",
+   "status": "empty",
    "from": 2930,
    "chars": 2065,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-08",
-   "part": 1958
+   "part": 1958,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 3007
   },
   "D1UAPW0Y9TQ": {
    "order": 101,
@@ -1678,13 +1758,18 @@
    "date": "18 сентября 2026",
    "iso": "2026-09-18",
    "upload": "20260919",
-   "status": "scouting",
+   "status": "written",
    "from": 5280,
    "chars": 16341,
    "why": "turns+both",
    "batch": "5",
    "pack": "b5-08",
-   "part": 16699
+   "part": 16699,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 25644
   },
   "bE0jTEzkgDg": {
    "order": 103,
@@ -1694,13 +1779,18 @@
    "date": "18 сентября 2026",
    "iso": "2026-09-18",
    "upload": "20260918",
-   "status": "scouting",
+   "status": "written",
    "from": 4870,
    "chars": 13782,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-09",
-   "part": 13912
+   "part": 13912,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 19597
   },
   "G4ujVfEFmY0": {
    "order": 104,
@@ -1723,13 +1813,18 @@
    "date": "15 сентября 2026",
    "iso": "2026-09-15",
    "upload": "20260916",
-   "status": "scouting",
+   "status": "empty",
    "from": 4380,
    "chars": 21851,
    "why": "turns",
    "batch": "5",
    "pack": "b5-07",
-   "part": 22487
+   "part": 22487,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 27465
   },
   "pDHSHlanmNY": {
    "order": 106,
@@ -1739,13 +1834,18 @@
    "date": "14 сентября 2026",
    "iso": "2026-09-14",
    "upload": "20260916",
-   "status": "scouting",
+   "status": "written",
    "from": 3480,
    "chars": 30929,
    "why": "turns",
    "batch": "5",
    "pack": "b5-06",
-   "part": 31543
+   "part": 31543,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 48743
   },
   "RmkpTfGZncg": {
    "order": 107,
@@ -1755,13 +1855,18 @@
    "date": "14 сентября 2026",
    "iso": "2026-09-14",
    "upload": "20260916",
-   "status": "scouting",
+   "status": "written",
    "from": 5280,
    "chars": 15404,
    "why": "turns+both",
    "batch": "5",
    "pack": "b5-08",
-   "part": 15767
+   "part": 15767,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 24213
   },
   "ZCpGfipski4": {
    "order": 108,
@@ -1771,13 +1876,18 @@
    "date": "13 сентября 2026",
    "iso": "2026-09-13",
    "upload": "20260915",
-   "status": "scouting",
+   "status": "written",
    "from": 5280,
    "chars": 23492,
    "why": "turns+both",
    "batch": "5",
    "pack": "b5-06",
-   "part": 23819
+   "part": 23819,
+   "rows": 4,
+   "answers": 4,
+   "nulls": 0,
+   "drops": 3,
+   "tokens": 36807
   },
   "8PJR07OxLuI": {
    "order": 109,
@@ -1787,13 +1897,18 @@
    "date": "13 сентября 2026",
    "iso": "2026-09-13",
    "upload": "20260915",
-   "status": "scouting",
+   "status": "written",
    "from": 3166,
    "chars": 49293,
    "why": "phrases+both",
    "batch": "5",
    "pack": "b5-04",
-   "part": 50445
+   "part": 50445,
+   "rows": 6,
+   "answers": 6,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 64686
   },
   "tPgnqsefA5I": {
    "order": 110,
@@ -1842,13 +1957,18 @@
    "date": "10 сентября 2026",
    "iso": "2026-09-10",
    "upload": "20260910",
-   "status": "scouting",
+   "status": "written",
    "from": 5916,
    "chars": 16928,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-08",
-   "part": 17182
+   "part": 17182,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 26386
   },
   "mS07ybr7IdA": {
    "order": 114,
@@ -1858,13 +1978,18 @@
    "date": "10 сентября 2026",
    "iso": "2026-09-10",
    "upload": "20260910",
-   "status": "scouting",
+   "status": "empty",
    "from": 5586,
    "chars": 11460,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-09",
-   "part": 11580
+   "part": 11580,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 16312
   },
   "K-4_-teeZKc": {
    "order": 115,
@@ -1900,13 +2025,18 @@
    "date": "4 сентября 2026",
    "iso": "2026-09-04",
    "upload": "20260904",
-   "status": "scouting",
+   "status": "written",
    "from": 8880,
    "chars": 16823,
    "why": "turns+both",
    "batch": "5",
    "pack": "b5-08",
-   "part": 17091
+   "part": 17091,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 26246
   },
   "UgTFgwnk9YY": {
    "order": 118,
@@ -1916,13 +2046,18 @@
    "date": "2 сентября 2026",
    "iso": "2026-09-02",
    "upload": "20260902",
-   "status": "scouting",
+   "status": "written",
    "from": 6101,
    "chars": 45619,
    "why": "phrases+both",
    "batch": "5",
    "pack": "b5-02",
-   "part": 46711
+   "part": 46711,
+   "rows": 6,
+   "answers": 6,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 58816
   },
   "LYklb-1542o": {
    "order": 119,
@@ -1932,13 +2067,18 @@
    "date": "29 августа 2026",
    "iso": "2026-08-29",
    "upload": "20260829",
-   "status": "scouting",
+   "status": "empty",
    "from": 1188,
    "chars": 73842,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-01",
-   "part": 75436
+   "part": 75436,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 71779
   },
   "AyxjP5yuzM4": {
    "order": 120,
@@ -1948,13 +2088,18 @@
    "date": "26 августа 2026",
    "iso": "2026-08-26",
    "upload": "20260826",
-   "status": "scouting",
+   "status": "written",
    "from": 5638,
    "chars": 40618,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-03",
-   "part": 41417
+   "part": 41417,
+   "rows": 5,
+   "answers": 5,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 50392
   },
   "pFhv8e1kaDw": {
    "order": 121,
@@ -1964,13 +2109,18 @@
    "date": "24 августа 2026",
    "iso": "2026-08-24",
    "upload": "20260824",
-   "status": "scouting",
+   "status": "written",
    "from": 3335,
    "chars": 71145,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-02",
-   "part": 72688
+   "part": 72688,
+   "rows": 10,
+   "answers": 10,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 91525
   },
   "pTPO1kj9Dzs": {
    "order": 122,
@@ -1980,13 +2130,18 @@
    "date": "23 августа 2026",
    "iso": "2026-08-23",
    "upload": "20260824",
-   "status": "scouting",
+   "status": "written",
    "from": 3248,
    "chars": 71196,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-03",
-   "part": 72468
+   "part": 72468,
+   "rows": 11,
+   "answers": 11,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 88171
   },
   "6zsuSWjLjxU": {
    "order": 123,
@@ -1996,13 +2151,18 @@
    "date": "22 августа 2026",
    "iso": "2026-08-22",
    "upload": "20260824",
-   "status": "scouting",
+   "status": "written",
    "from": 2422,
    "chars": 16234,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-08",
-   "part": 16626
+   "part": 16626,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 25532
   },
   "wJeU5jObCE0": {
    "order": 124,
@@ -2012,13 +2172,18 @@
    "date": "21 августа 2026",
    "iso": "2026-08-21",
    "upload": "20260822",
-   "status": "scouting",
+   "status": "written",
    "from": 5474,
    "chars": 54298,
    "why": "phrases+both",
    "batch": "5",
    "pack": "b5-04",
-   "part": 55326
+   "part": 55326,
+   "rows": 8,
+   "answers": 8,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 70945
   },
   "zr5EX84iXjw": {
    "order": 125,
@@ -2028,13 +2193,18 @@
    "date": "19 августа 2026",
    "iso": "2026-08-19",
    "upload": "20260819",
-   "status": "scouting",
+   "status": "written",
    "from": 6687,
    "chars": 14066,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-05",
-   "part": 14312
+   "part": 14312,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 19646
   },
   "iiN560mYp9A": {
    "order": 126,
@@ -2044,13 +2214,18 @@
    "date": "12 августа 2026",
    "iso": "2026-08-12",
    "upload": "20260812",
-   "status": "scouting",
+   "status": "written",
    "from": 4680,
    "chars": 35078,
    "why": "turns+both",
    "batch": "5",
    "pack": "b5-05",
-   "part": 35862
+   "part": 35862,
+   "rows": 6,
+   "answers": 6,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 49227
   },
   "Nmxm64L2CK0": {
    "order": 127,
@@ -2060,13 +2235,18 @@
    "date": "5 августа 2026",
    "iso": "2026-08-05",
    "upload": "20260805",
-   "status": "scouting",
+   "status": "written",
    "from": 5909,
    "chars": 29392,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-06",
-   "part": 29976
+   "part": 29976,
+   "rows": 6,
+   "answers": 6,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 46321
   },
   "JPCEyoZYRc4": {
    "order": 128,
@@ -2076,13 +2256,18 @@
    "date": "4 августа 2026",
    "iso": "2026-08-04",
    "upload": "20260804",
-   "status": "scouting",
+   "status": "written",
    "from": 4423,
    "chars": 100692,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-00",
-   "part": 103641
+   "part": 103641,
+   "rows": 7,
+   "answers": 7,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 112952
   },
   "jkhr7EWirf0": {
    "order": 129,
@@ -2092,13 +2277,18 @@
    "date": "1 августа 2026",
    "iso": "2026-08-01",
    "upload": "20260802",
-   "status": "scouting",
+   "status": "written",
    "from": 4752,
    "chars": 27852,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-07",
-   "part": 28418
+   "part": 28418,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 34709
   },
   "SYnHBUWHfkA": {
    "order": 130,
@@ -2108,13 +2298,18 @@
    "date": "30 июля 2026",
    "iso": "2026-07-30",
    "upload": "20260805",
-   "status": "scouting",
+   "status": "written",
    "from": 3782,
    "chars": 32433,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-06",
-   "part": 33310
+   "part": 33310,
+   "rows": 7,
+   "answers": 7,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 51473
   },
   "F7FNQ-Ns7Ic": {
    "order": 131,
@@ -2124,13 +2319,18 @@
    "date": "29 июля 2026",
    "iso": "2026-07-29",
    "upload": "20260729",
-   "status": "scouting",
+   "status": "empty",
    "from": 7008,
    "chars": 4154,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-03",
-   "part": 4366
+   "part": 4366,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 5312
   },
   "4s8pym1ezwk": {
    "order": 132,
@@ -2166,13 +2366,18 @@
    "date": "22 июля 2026",
    "iso": "2026-07-22",
    "upload": "20260722",
-   "status": "scouting",
+   "status": "written",
    "from": 5484,
    "chars": 15818,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-00",
-   "part": 16238
+   "part": 16238,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 17697
   },
   "pll_VOJ8ekE": {
    "order": 135,
@@ -2182,13 +2387,18 @@
    "date": "21 июля 2026",
    "iso": "2026-07-21",
    "upload": "20260722",
-   "status": "scouting",
+   "status": "written",
    "from": 7226,
    "chars": 33846,
    "why": "phrases+both",
    "batch": "5",
    "pack": "b5-05",
-   "part": 34502
+   "part": 34502,
+   "rows": 7,
+   "answers": 7,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 47360
   },
   "UYL3L633GjA": {
    "order": 136,
@@ -2198,13 +2408,18 @@
    "date": "15 июля 2026",
    "iso": "2026-07-15",
    "upload": "20260715",
-   "status": "scouting",
+   "status": "written",
    "from": 5806,
    "chars": 7632,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-07",
-   "part": 7755
+   "part": 7755,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 9472
   },
   "TojNLNTWSSo": {
    "order": 137,
@@ -2227,13 +2442,18 @@
    "date": "4 июля 2026",
    "iso": "2026-07-04",
    "upload": "20260705",
-   "status": "scouting",
+   "status": "written",
    "from": 1680,
    "chars": 17839,
    "why": "turns",
    "batch": "5",
    "pack": "b5-07",
-   "part": 18185
+   "part": 18185,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 22211
   },
   "jCy5y9hPVk8": {
    "order": 139,
@@ -2256,13 +2476,18 @@
    "date": "3 июля 2026",
    "iso": "2026-07-03",
    "upload": "20260704",
-   "status": "scouting",
+   "status": "written",
    "from": 5110,
    "chars": 19386,
    "why": "phrases",
    "batch": "5",
    "pack": "b5-07",
-   "part": 19935
+   "part": 19935,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 24348
   },
   "pEatr1NZsMc": {
    "order": 141,
@@ -25610,7 +25835,8 @@
     "pTPO1kj9Dzs",
     "F7FNQ-Ns7Ic"
    ],
-   "chars": 118251
+   "chars": 118251,
+   "tokens": 143875
   },
   "b5-04": {
    "batch": "5",
@@ -25621,7 +25847,8 @@
     "8PJR07OxLuI",
     "wJeU5jObCE0"
    ],
-   "chars": 119688
+   "chars": 119688,
+   "tokens": 153476
   },
   "b5-05": {
    "batch": "5",
@@ -25633,7 +25860,8 @@
     "iiN560mYp9A",
     "pll_VOJ8ekE"
    ],
-   "chars": 119259
+   "chars": 119259,
+   "tokens": 163704
   },
   "b5-06": {
    "batch": "5",
@@ -25645,7 +25873,8 @@
     "Nmxm64L2CK0",
     "SYnHBUWHfkA"
    ],
-   "chars": 118648
+   "chars": 118648,
+   "tokens": 183344
   },
   "b5-07": {
    "batch": "5",
@@ -25659,7 +25888,8 @@
     "9_9QCgdqxgE",
     "VV_XIFP8VH4"
    ],
-   "chars": 119655
+   "chars": 119655,
+   "tokens": 146145
   },
   "b5-08": {
    "batch": "5",
@@ -25676,7 +25906,8 @@
     "vADi9lkbRIk",
     "6zsuSWjLjxU"
    ],
-   "chars": 119997
+   "chars": 119997,
+   "tokens": 184275
   },
   "b5-09": {
    "batch": "5",
@@ -25694,7 +25925,8 @@
     "bE0jTEzkgDg",
     "mS07ybr7IdA"
    ],
-   "chars": 119704
+   "chars": 119704,
+   "tokens": 168617
   }
  }
 }

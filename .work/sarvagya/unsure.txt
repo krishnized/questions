@@ -133,3 +133,33 @@ _kJ1LZg9a3Q 1:45:12 scout: 'А как вы пришли?' is cut off, its object
 _kJ1LZg9a3Q 1:45:33 lead: the name is garbled and the end of the question lost (note rule) :: Я слышала, что Тхакур оставил этот мир разочарованным. Отчаяние слышно и в голосе искренних проповедников, и сама я часто его испытываю. Возможно ли с ним справиться?
 TFUchIV1W-8 2:04:07 lead: the scout rebuilt the question from garbled fragments (note rule) :: Родители закладывают в нас парадигму, и она проявляется в нашей карме. А почему Гандхари такая?
 note: y706COmKRqU 8088: the asker names a fallen guru while saying she would rather not name anyone; the name is left out of q.
+## batch 5
+px_2seAuVh0 50:16 scout: Asker's words are garbled ('это же слово скрам ... фича это одно и то же'); the question cannot be reconstructed, his reply is about a place to visit.
+px_2seAuVh0 50:56 scout: The asker's question is not in the captions at all; only the middle of his answer (about the nagapatnis and surrender) is heard.
+_SveqK8_ZPY 1:27:11 scout: Asker's question about images and murtis of the gopis is garbled ('изображения и муки гоки ... они так в основном всё очень'); only his reply about scriptural authority is clear.
+_SveqK8_ZPY 1:23:04 lead: the scout rebuilt or inferred the question from garbled captions (note rule) :: Правда ли, что среди гопи есть близкие подруги Шримати Радхарани, четыре или восемь? Как это устроено?
+jVRVdUE1Ee4 58:47 scout: Asker's question is too garbled to restate: something about the colour of the body (golden) having meaning in the spiritual world and arranging lilas; his answer is that Yogamaya's helpers must be synchronized with Radha and Krishna to arrange their lilas, and body colour matters too.
+jVRVdUE1Ee4 1:06:16 lead: names in the question are a best reading of garbles (note rule) :: Кто царица Вриндавана, Радхешвари или Вриндавана-ишвари? Кто из них кого сделал правительницей, или это было потом?
+DzaCmIkbVM4 1:04:50 lead: the scout rebuilt or inferred the question from garbled captions (note rule) :: Они совершали аскезы, и это повторяется в каждой кальпе. Это те же самые существа или каждый раз другие?
+DzaCmIkbVM4 1:05:53 lead: the scout rebuilt or inferred the question from garbled captions (note rule) :: Говорится, что слугу духовного учителя поддерживают его всезнание и полномочия. Выходит, слуга духовно преображается уже тем, что служит учителю?
+LNNS57vkEeQ 1:52:09 lead: the closing question is cut off and was completed by the scout :: Мы шли в отношения, где чувствовали заботу и начинали доверять, а потом получали нож в спину. Теперь трудно довериться, когда получаем заботу. Как быть?
+fykng6my4_M 1:45:14 lead: the question is inferred from his own framing (note rule) :: Арджуна и боги знали, чего хочет Кришна: Он говорил им прямо, и они поверили. А как нам понять, чего Он хочет, когда Он перед нами не стоит?
+h66J694qgd4 1:40:17 scout: Asker's question is inaudible in the captions; only his reply (the end matters, levels of happiness differ) is captioned
+Siq1odL_vJM 1:46:45 scout: asker recalls three births (a brahmana whose son was called a shudra over unwashed tulasi) with no audible question and unclear who tells the story; he only confirms it is in Prahlada's biography
+R1ec8r-XTxo 1:32:53 scout: Asker says only 'вопрос один. Когда' and the captions cut off; his reply is a continuation of the earlier advice to pray, not an answer.
+7KjfCiQ84yo 1:26:54 scout: Schedule talk between hosts and him about what will be on the feast day; the speaker is unclear and he gives no real answer. The co-presenter's earlier long remarks are comments, not questions.
+e0Aa3VdD0Xk 1:51:45 lead: the subject (a fall) inferred from the lecture topic and his answer (note rule) :: Бхарата Махараджа освобождённая душа высокого уровня и видит всех существ в связи с Кришной. Как же тогда он мог упасть?
+08Ld8jWOUGM 1:37:17 scout: asker's question about some gopis who 'received' something and how they got it later is garbled; he answers about gopis who failed to reach the rasa dance one night and entered it on later nights
+PrT2IMMv13Y 1:13:02 scout: The text opens inside his answer to an audience member (who then says her name and her hard work with children); the question itself is before the text starts.
+pDHSHlanmNY 1:16:13 scout: One-line prompt ('А какая реакция Радки была?') in the middle of a story, most likely the co-presenter and not a hall question
+ZCpGfipski4 1:35:22 scout: Question about Narayana-kavacha is cut off after 'Она'; only the location answer (sixth canto, eighth chapter) is audible, not what was asked
+ZCpGfipski4 1:45:01 lead: a name read from the lecture topic for a garble («ретрострое») :: Мы любим оскорблять и в обществе преданных продолжаем это. Почему говорят не оскорблять «на всякий случай»: неужели кто-то из нас может оказаться Вритрасурой?
+ZCpGfipski4 1:48:31 lead: the opening may be his own words; no sign of an asker :: Если преданный продолжает вести себя неадекватно и оскорбляет других, правильно ли промолчать или всё же вмешаться и высказаться?
+mS07ybr7IdA 1:35:21 scout: First part of the same turn is a remark that Kunti was given a foster family because of her purity, with no clear question, and he does not answer it.
+mS07ybr7IdA 1:36:01 lead: a name restored from a garble with help of his answer :: Когда Акрура слушал сетования Кунти, он очень сильно проникся её состоянием. Почему он не проникся состоянием гопи, когда вёз Кришну?
+UgTFgwnk9YY 2:10:30 lead: the scout rebuilt or inferred the question from garbled captions (note rule) :: Много лет моя жизнь связана с управлением, и во мне копится внутренняя страсть. Как понять, ведёт ли меня Кришна этим заниматься или я пытаюсь от этого отмазаться?
+zr5EX84iXjw 1:51:38 scout: The question being answered was asked before the excerpt begins; only the tail of his answer is visible
+Nmxm64L2CK0 1:44:50 lead: may be his own recap, not the asker :: Правильно ли я понимаю, что мы тренируемся в общении с преданными, чтобы научиться правильно общаться с духовным учителем?
+JPCEyoZYRc4 1:19:14 scout: Yagya question for women framed by him as 'возникает вопрос' right after asking for questions; no asker or reader audible, possibly an unread chat question or his own rhetorical question
+MP2wTn__YNQ 1:34:05 lead: no referent («этими демонятами») in the row :: А что случилось потом с этими демонятами?
+note: Batch 5 (lecture tails, October-November 2026, 45 recordings): read every note that doubts speaker or wording and one sample per pack; rows rebuilt from garbles dropped by the note rule; host questions in hosted visits (pFhv8e1kaDw) kept as rows.
