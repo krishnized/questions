@@ -4626,11 +4626,19 @@
    "date": "21 ноября 2024",
    "iso": "2024-11-21",
    "upload": "20250111",
-   "status": "tail",
+   "status": "empty",
    "from": 2738,
    "chars": 3781,
    "why": "phrases",
-   "heading": "Прославление Говардхана-лилы. ШБ 10.24, лекция 2, Великая парикрама, 2024"
+   "heading": "Прославление Говардхана-лилы. ШБ 10.24, лекция 2, Великая парикрама, 2024",
+   "batch": "13",
+   "pack": "b13-00",
+   "part": 3880,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 10505
   },
   "skF5T3ft5f8": {
    "order": 287,
@@ -5281,11 +5289,19 @@
    "date": "18 сентября 2024",
    "iso": "2024-09-18",
    "upload": "20241119",
-   "status": "tail",
+   "status": "empty",
    "from": 3880,
    "chars": 4869,
    "why": "phrases",
-   "heading": "Как правильно бояться майи? ШБ 8.5.30, Чебоксары"
+   "heading": "Как правильно бояться майи? ШБ 8.5.30, Чебоксары",
+   "batch": "13",
+   "pack": "b13-00",
+   "part": 5022,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 13597
   },
   "I0RVuJXWSzU": {
    "order": 330,
@@ -5294,11 +5310,19 @@
    "date": "16 сентября 2024",
    "iso": "2024-09-16",
    "upload": "20241117",
-   "status": "tail",
+   "status": "empty",
    "from": 8234,
    "chars": 1573,
    "why": "phrases",
-   "heading": "Формула счастья в садхане, Йошкар-Ола"
+   "heading": "Формула счастья в садхане, Йошкар-Ола",
+   "batch": "13",
+   "pack": "b13-00",
+   "part": 1633,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 4421
   },
   "rDV8nikkZGA": {
    "order": 331,
@@ -5840,11 +5864,19 @@
    "date": "25 июля 2024",
    "iso": "2024-07-25",
    "upload": "20240730",
-   "status": "tail",
+   "status": "written",
    "from": 5060,
    "chars": 0,
    "why": "hand",
-   "heading": "Секрет нестарения. ШБ 3.25.20, Саратов"
+   "heading": "Секрет нестарения. ШБ 3.25.20, Саратов",
+   "batch": "13",
+   "pack": "b13-00",
+   "part": 4013,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 10865
   },
   "YeZq_MtR4oM": {
    "order": 365,
@@ -5921,11 +5953,19 @@
    "date": "14 июля 2024",
    "iso": "2024-07-14",
    "upload": "20240721",
-   "status": "tail",
+   "status": "empty",
    "from": 4659,
    "chars": 1797,
    "why": "phrases",
-   "heading": "На-всех-преданных Кришна. ШБ 1.11.3-5 воскресная лекция, Симферополь"
+   "heading": "На-всех-преданных Кришна. ШБ 1.11.3-5 воскресная лекция, Симферополь",
+   "batch": "13",
+   "pack": "b13-00",
+   "part": 1850,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 5009
   },
   "8URKhDYqrSg": {
    "order": 370,
@@ -6180,11 +6220,19 @@
    "date": "1 июля 2024",
    "iso": "2024-07-01",
    "upload": "20240705",
-   "status": "tail",
+   "status": "written",
    "from": 5480,
    "chars": 0,
    "why": "hand",
-   "heading": "Палка милости для телёнка-тинейджера. ШБ 10.13.53, Курск"
+   "heading": "Палка милости для телёнка-тинейджера. ШБ 10.13.53, Курск",
+   "batch": "13",
+   "pack": "b13-00",
+   "part": 4933,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 13356
   },
   "UFD8td6Med8": {
    "order": 385,
@@ -6782,11 +6830,19 @@
    "date": "11 мая 2024",
    "iso": "2024-05-11",
    "upload": "20240621",
-   "status": "tail",
+   "status": "empty",
    "from": 3537,
    "chars": 760,
    "why": "phrases",
-   "heading": "«Дорожная карта бхакти», ч.2 на фестивале «Бхакти-джанани», Алматы"
+   "heading": "«Дорожная карта бхакти», ч.2 на фестивале «Бхакти-джанани», Алматы",
+   "batch": "13",
+   "pack": "b13-00",
+   "part": 935,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 2532
   },
   "0o9S1L6bYJo": {
    "order": 419,
@@ -7202,11 +7258,19 @@
    "date": "1 марта 2024",
    "iso": "2024-03-01",
    "upload": "20240301",
-   "status": "tail",
+   "status": "empty",
    "from": 2716,
    "chars": 3582,
    "why": "phrases",
-   "heading": "Острые слова и добрые сердца. ШБ 3.1.20, Маяпур"
+   "heading": "Острые слова и добрые сердца. ШБ 3.1.20, Маяпур",
+   "batch": "13",
+   "pack": "b13-00",
+   "part": 3527,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 9550
   },
   "MbjzMC4Gxeg": {
    "order": 447,
@@ -7327,11 +7391,19 @@
    "date": "11 февраля 2024",
    "iso": "2024-02-11",
    "upload": "20240212",
-   "status": "tail",
+   "status": "written",
    "from": 5765,
    "chars": 4850,
    "why": "phrases",
-   "heading": "Жизнь и душа дхармы. БГ 12.8-12 на нама-хатте, Москва"
+   "heading": "Жизнь и душа дхармы. БГ 12.8-12 на нама-хатте, Москва",
+   "batch": "13",
+   "pack": "b13-00",
+   "part": 5016,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 13581
   },
   "h2WUBczhH9k": {
    "order": 456,
@@ -7976,11 +8048,19 @@
    "date": "1 декабря 2023",
    "iso": "2023-12-01",
    "upload": "20231205",
-   "status": "tail",
+   "status": "written",
    "from": 3570,
    "chars": 0,
    "why": "hand",
-   "heading": "Нама-хатта, Мельбурн"
+   "heading": "Нама-хатта, Мельбурн",
+   "batch": "13",
+   "pack": "b13-00",
+   "part": 5065,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 13714
   },
   "5ZRxgJQUP6o": {
    "order": 502,
@@ -21883,6 +21963,25 @@
    ],
    "chars": 119761,
    "tokens": 187383
+  },
+  "b13-00": {
+   "batch": "13",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/madana/scout/b13-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/madana/out/b13-00.json",
+   "ids": [
+    "DMS4JtbKUwc",
+    "MNL0TXCqNyg",
+    "I0RVuJXWSzU",
+    "Sb8o7TRE6SA",
+    "eMNSZACvs3k",
+    "ZwyckHmDTac",
+    "ESacLO8WN4k",
+    "oSzqgi9PWB4",
+    "M3JgeS6f40g",
+    "1hvrn550wmA"
+   ],
+   "chars": 35874,
+   "tokens": 97131
   }
  }
 }

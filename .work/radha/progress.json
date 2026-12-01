@@ -1075,11 +1075,19 @@
    "date": "30 ноября 2024",
    "iso": "2024-11-30",
    "upload": "20231205",
-   "status": "tail",
+   "status": "written",
    "from": 4060,
    "chars": 0,
    "why": "hand",
-   "heading": "ШАРАНАГАТИ: Путь к сердцу Кришны. 1-я лекция, Кишинёв"
+   "heading": "ШАРАНАГАТИ: Путь к сердцу Кришны. 1-я лекция, Кишинёв",
+   "batch": "6",
+   "pack": "b6-00",
+   "part": 14212,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 35757
   },
   "eLGo47r6cnI": {
    "order": 69,
@@ -1088,11 +1096,19 @@
    "date": "29 ноября 2023",
    "iso": "2023-11-29",
    "upload": "20231129",
-   "status": "tail",
+   "status": "written",
    "from": 3476,
    "chars": 20740,
    "why": "phrases",
-   "heading": "Ступени развития в Бхакти и о важности баланса в духовной жизни"
+   "heading": "Ступени развития в Бхакти и о важности баланса в духовной жизни",
+   "batch": "6",
+   "pack": "b6-00",
+   "part": 21455,
+   "rows": 6,
+   "answers": 6,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 53981
   },
   "BFUqIDtr7s8": {
    "order": 70,
@@ -1166,10 +1182,10 @@
    "order": 74,
    "title": "3. Как Нарада Муни вдохновил Вьясадеву записать \"Шримад-Бхагаватам\"",
    "sec": 10945,
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "11 июля 2024",
+   "iso": "2024-07-11",
+   "upload": "20240711",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null,
@@ -1179,10 +1195,10 @@
    "order": 75,
    "title": "2. Как Нарада Муни вдохновил Вьясадеву записать \"Шримад-Бхагаватам\"",
    "sec": 10332,
-   "date": "1 января 1970",
-   "iso": "1970-01-01",
-   "upload": "",
-   "status": "waiting",
+   "date": "11 июля 2024",
+   "iso": "2024-07-11",
+   "upload": "20240711",
+   "status": "nocaps",
    "from": null,
    "chars": null,
    "why": null,
@@ -2537,6 +2553,17 @@
    ],
    "chars": 118093,
    "tokens": 169242
+  },
+  "b6-00": {
+   "batch": "6",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/radha/scout/b6-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/radha/out/b6-00.json",
+   "ids": [
+    "9B-FcrbGBeU",
+    "eLGo47r6cnI"
+   ],
+   "chars": 35667,
+   "tokens": 89738
   }
  }
 }

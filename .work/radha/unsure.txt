@@ -32,3 +32,7 @@ lKnsIxzWo1A 1:09:39 scout: Asker requests practical advice, but what it is for (
 rLAeyw_dvLI 2:27:50 lead: his answer (repeated mistakes of seniors toward us) answers the asker's garbled Romanian re-ask, not the question as first worded; the pair does not match :: Вы говорили, что мы живём, чтобы нас корректировали, а теперь, что не наставникам исправлять других не стоит. Как думать, чтобы не контролировать других преданных и избавиться от такого настроения?
 note: Batch 5: 9B-FcrbGBeU hand-set from 4060 (in hand.json) and eLGo47r6cnI stay queued (--full).
 note: 0GwwYNvGyYw 7676: «гуру раздражительнее… думает, не меняет» was not his; cut to what he said of his shiksha-gurus' age. rLAeyw_dvLI 4465: «75/25» was «70-75 / 25-35». 7AbuZg00H40 6143: q cut to the audible part.
+## batch 6
+9B-FcrbGBeU 1:08:51 lead: a question about how the seminar will cover the topic, put off to the next days; no answer, no teaching :: Мне понятно прибежище в Кришне и в садху-вайшнаве, но хотелось бы услышать: как вы предполагаете это раскрыть?
+eLGo47r6cnI 58:06 scout: The question (about meat and health) lies before the text; only the tail of his answer is present, the asker's words are not audible.
+note: Batch 6, the last before the worker's halt (19:39, bot check): 9B-FcrbGBeU hand-set from 4060; eLGo47r6cnI. «Дисциплина и тайм-менеджмент» (3521) not in the captions, cut. ctx «Жена непреданного мужа», «Мать подростка» not said as such, null.
