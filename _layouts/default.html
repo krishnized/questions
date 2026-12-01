@@ -103,6 +103,12 @@
     .content h2 a { text-decoration-line: none; }
     .content h2 a:hover { text-decoration-line: underline; }
     .content h2 time { margin-left: auto; font: .95rem var(--sans); color: var(--mute); white-space: nowrap; }
+    /* A recording's questions as timecodes, to paste under its video: offered when the heading is pointed at */
+    .content h2 .tc { margin-left: auto; padding: 0; border: 0; background: none; font: .95rem var(--sans); color: var(--mute); cursor: pointer; opacity: 0; }
+    .content h2 .tc + time { margin-left: 0; }
+    .content h2:hover .tc, .content h2 .tc:focus-visible { opacity: 1; }
+    .content h2 .tc:hover { color: var(--ink); }
+    @media (hover: none) { .content h2 .tc { display: none; } }
     .content h1 { margin: 3.5rem 0 .2rem; font-size: 2.7rem; line-height: 1.05; }
     .content h1:first-child { margin-top: 2.5rem; }
     .content h3 { margin: 1.5rem 0 .5rem; font-size: 1.15rem; }
@@ -358,6 +364,30 @@
 
       // t=1h2m3s, t=125s, t=125; a number without a unit counts as seconds
       const secs = t => [...(t ?? '').matchAll(/(\d+)([hm]?)/g)].reduce((n, [, v, u]) => n + v * (u === 'h' ? 3600 : u === 'm' ? 60 : 1), 0);
+
+      // A recording's questions in the form YouTube reads as chapters (support.google.com/youtube/answer/9884579): the first
+      // stamp 0:00, three or more in ascending order, each at least ten seconds after the one before. Long questions are cut
+      // so that the whole stays within a video's description
+      const timecodes = s => {
+        const at = l => l.split(':').reduce((n, x) => n * 60 + +x, 0);
+        const all = rows.filter(r => r.s === s).map(r => [r.li.firstChild.textContent.trim(), r.li.querySelector('.text').textContent.replace(/\s+/g, ' ').trim()]);
+        const kept = all.filter(([l], i) => !i || at(l) - at(all[i - 1][0]) >= 10);
+        const room = Math.max(40, Math.min(100, Math.floor(4500 / (kept.length + 1)) - 9));
+        const cut = q => q.length <= room ? q : q.slice(0, q.lastIndexOf(' ', room - 1)).replace(/[\s,;:.—–-]+$/, '') + '…';
+        return (at(kept[0][0]) < 10 ? [] : ['0:00 Начало']).concat(kept.map(([l, q], i) => (!i && at(l) < 10 ? '0:00' : l) + ' ' + cut(q))).join('\n');
+      };
+      for (const s of sections) if (/youtu/.test(s.firstChild.querySelector('a')?.href)) {
+        const b = el('button', 'tc', 'таймкоды');
+        b.title = 'Скопировать вопросы с таймкодами, для описания видео';
+        (s.firstChild.querySelector('time') ?? s.firstChild.appendChild(document.createTextNode(''))).before(b);
+      }
+      content.addEventListener('click', async e => {
+        const b = e.target.closest('.tc');
+        if (!b) return;
+        await navigator.clipboard.writeText(timecodes(b.closest('section')));
+        b.textContent = 'скопировано';
+        setTimeout(() => b.textContent = 'таймкоды', 1500);
+      });
 
       const { default: sprae } = await import('https://cdn.jsdelivr.net/npm/sprae@13/dist/sprae.js');
       const state = sprae(document.body, {
