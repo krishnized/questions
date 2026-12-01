@@ -1,5 +1,19 @@
 {
  "id": "iVk1uZqmuS8",
- "rows": [],
+ "rows": [
+  {
+   "sec": 5617,
+   "label": "1:33:37",
+   "q": "Как отнеслись жители Вриндавана к тому, что Кришна родился? Такой информации я нигде не нашёл.",
+   "ctx": null,
+   "tags": [
+    "Кришна",
+    "Аватары"
+   ],
+   "a": "Прабхупада на такой же вопрос о скандале ответил: то, что Рохини жила во Вриндаване, не значит, что Васудева её не посещал, а может, она сама посещала его в темнице. Проблем не было.",
+   "a_at": 5680,
+   "source": "asker"
+  }
+ ],
  "format": "The asker rambles for two minutes with a long back-story and the answer is a story whose point must be inferred, while other voices interject without marks."
 }
