@@ -1,5 +1,20 @@
 {
  "id": "nXqcXHVTjF8",
- "rows": [],
- "format": "A day of the seminar given almost wholly as a monologue, with the one listener exchange a garbled yes-check and lines 493 to 567 too broken to read."
+ "rows": [
+  {
+   "sec": 470,
+   "label": "7:50",
+   "q": "Можно ли сказать, что самскара это изысканная, пышная форма предложения Господу, например, ребёнка или брака?",
+   "ctx": null,
+   "tags": [
+    "Поклонение",
+    "Брак",
+    "Дети"
+   ],
+   "a": "Да, именно так: самскара это цивилизованная, разумная форма такого предложения Господу.",
+   "a_at": 479,
+   "source": "asker"
+  }
+ ],
+ "format": "A day of a small-hall seminar where the listeners' words are mostly lost in noise or garbled, so only one question is audible in full and the others can be known only from his answers."
 }

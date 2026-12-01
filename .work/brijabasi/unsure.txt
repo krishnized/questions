@@ -180,3 +180,33 @@ VCorR9OjXj0 2:58 scout: asker inaudible; a listener seems to ask the Sanskrit me
 note: Batch 8 (third lead, 2026-12-01): the 9 captioned parts of the 2016 самскары seminar that the first lead set 'none', sent whole with addendum-caps.txt (the Whisper addendum's rules, its first paragraph said of YouTube captions). 0 rows: the 2016 auto-captions lose the hall; 6 hall turns are visible only as fragments, all dropped by the scouts and read by me (R4WkVZY0r0g 3668 cherry wood, 8-1gxjO-DIc 2997 a burial case, 5gIRHZIw54A 851, nXqcXHVTjF8 458 a yes-check, VCorR9OjXj0 178 a word's meaning, vgyObYMFX6E 1156): none can be restated without his answer.
 note: My own scan over the nine (asker cue words, every short line): every hit is his talk or his quiz to the hall (5gIRHZIw54A 948); R4WkVZY0r0g 2593 «можно ли подкладывать дрова» and nXqcXHVTjF8 614 «нужна ли такая экономия» are his own procedure and rhetoric. ZJFbxQH8r7k and cCIuUFmi1SA have sparse captions (about 6K characters for 26-28 minutes: a video, mantras and kirtan).
 note: The way to rows here is audio and Whisper (the 12 Whisper parts gave 72), not another reading of these captions.
+## batch 9
+8-1gxjO-DIc 18:22 scout: unclear whether a listener asks or he rhetorically asks why the body is washed beforehand; question and answer run together
+8-1gxjO-DIc 27:18 scout: listener's garbled check about who strikes the pyre; he defers it to later
+8-1gxjO-DIc 31:55 scout: garbled, speaker unclear: why the cord is on the right shoulder; the answer only describes it
+8-1gxjO-DIc 40:55 scout: likely his own topic opener ('who may perform it'), announced at 1525; no sign of a listener
+8-1gxjO-DIc 55:04 scout: asker garbled: quick checks (offered to Vishnu? by photo? by name?) answered yes/no, voices interleaved
+8-1gxjO-DIc 56:55 scout: unclear whether 'А потом после 10-го дня что?' is a listener or his own recap, he answers in the same breath
+8-1gxjO-DIc 1:01:32 scout: asker garbled ('через Голд'): a timing check answered 'no, 10-11 days after departure'
+8-1gxjO-DIc 1:03:39 scout: listener's check at the very end of the text, no answer in the transcript
+R4WkVZY0r0g 27:10 scout: short check «Это авторитетно?» about the Russian manual's middle variant, answered «Да»; not understandable alone
+R4WkVZY0r0g 29:36 scout: listener's confused check of the order of two mantras at the final offering, no clean question
+R4WkVZY0r0g 33:13 scout: «А матерям?» may be his own rhetorical turn rather than a listener; speaker unclear
+R4WkVZY0r0g 39:13 scout: garbled listener checks about taking unburnt wood for the next ceremony, no clear question
+R4WkVZY0r0g 54:30 scout: listener's remark that grain put out the flame, no stated question; he answers to throw little by little
+R4WkVZY0r0g 1:11:07 scout: garbled listener remark about salt (iodized?), he answers he does not know; question not recoverable
+R4WkVZY0r0g 1:12:29 scout: garbled listener question about kusha grass drying out, asker words unrecognisable
+R4WkVZY0r0g 1:28:17 scout: garbled listener question about a brahmana taking and carrying donations, unclear
+R4WkVZY0r0g 52:38 lead: speakers run together («Ну, кроме дрова. Дрова влияет. Сила. Нет…»): cannot tell who asks; the reply only points to his coming talk on wood :: Что влияет на качество огня?
+5gIRHZIw54A 11:28 scout: unclear whether 'а кто её может читать?' is a listener or his own rhetorical question; speakers mixed
+5gIRHZIw54A 13:55 scout: asker inaudible; only his answer on tending the wood while pouring ghee shows something was asked
+5gIRHZIw54A 24:41 scout: listener's check of the formula after each name (идам ... на мама), answered 'по идее, да'; a detail check
+5gIRHZIw54A 26:40 scout: asker garbled ('почему он там пуджу проводит'), unclear what is asked
+5gIRHZIw54A 34:46 scout: asker garbled: the object of 'этот набор' is unknown, so the question is not understandable on its own
+5gIRHZIw54A 40:12 scout: asker garbled: object of 'ставить' unclear; answered 'да' then the order by seniority
+5gIRHZIw54A 42:12 scout: asker garbled: question about circling the fire before closing, unintelligible
+nXqcXHVTjF8 8:59 scout: asker inaudible: the listener's words are lost in noise; only his answer ('then we should also economize on Deity worship and trips to India', samskaras are not an expensive ceremony) shows that the cost of samskaras was raised
+nXqcXHVTjF8 11:55 scout: asker inaudible: the question is garbled ('оминная реальность'), seems to ask whether samskaras imply a lavish ceremony; he answers 'not necessarily', most are fire ceremonies and lavish, but not all
+note: Batch 9 (fourth lead, 2026-12-01): Whisper transcripts of the captioned seminar parts that batch 8 found empty. kBbZDpmn1vQ (2.1), vgyObYMFX6E (2.2) and cCIuUFmi1SA (6.5) are duplicates (inside 2b0wKNZdg74 and F2Qh_0KCuaw; reasons in progress.json), not scouted. The other six sent whole with addendum.txt.
+note: Every kept row read beside the transcript. 8-1gxjO-DIc 2832 holds two turns of one asker pressing one point (2836 city funerals, 2994 the burial case the batch-8 scouts dropped from the captions); its answer is set at 3065, his main point.
+note: Hall turns the batch-8 scouts dropped, read again in Whisper: R4WkVZY0r0g 3668 is now row 3656 (cherry wood); 8-1gxjO-DIc 2997 is in row 2832; nXqcXHVTjF8 458 is now row 470; 5gIRHZIw54A 851 still inaudible; VCorR9OjXj0 178 is his own explanation of «сат-крия»; vgyObYMFX6E 1156 is 2b0wKNZdg74 about 2496, a garbled exchange on a fallen brahmana with no recoverable question.

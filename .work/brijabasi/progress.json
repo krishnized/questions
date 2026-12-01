@@ -616,14 +616,14 @@
    "from": 0,
    "chars": 0,
    "why": "hand",
-   "batch": "8",
-   "pack": "b8-00",
-   "part": 6590,
+   "batch": "9",
+   "pack": "b9-02",
+   "part": 12824,
    "rows": 0,
    "answers": 0,
    "nulls": 0,
    "drops": 0,
-   "tokens": 9609
+   "tokens": 21828
   },
   "8I31dghTIsU": {
    "order": 37,
@@ -706,18 +706,18 @@
    "date": "7 октября 2016",
    "iso": "2016-10-07",
    "upload": "20161007",
-   "status": "empty",
+   "status": "written",
    "from": 0,
    "chars": 0,
    "why": "hand",
-   "batch": "8",
-   "pack": "b8-01",
-   "part": 29498,
-   "rows": 0,
-   "answers": 0,
+   "batch": "9",
+   "pack": "b9-01",
+   "part": 35832,
+   "rows": 6,
+   "answers": 6,
    "nulls": 0,
-   "drops": 1,
-   "tokens": 45701
+   "drops": 8,
+   "tokens": 83902
   },
   "R4WkVZY0r0g": {
    "order": 43,
@@ -727,18 +727,18 @@
    "date": "7 октября 2016",
    "iso": "2016-10-07",
    "upload": "20161007",
-   "status": "empty",
+   "status": "written",
    "from": 0,
    "chars": 0,
    "why": "hand",
-   "batch": "8",
-   "pack": "b8-00",
-   "part": 45635,
-   "rows": 0,
-   "answers": 0,
+   "batch": "9",
+   "pack": "b9-00",
+   "part": 55367,
+   "rows": 14,
+   "answers": 14,
    "nulls": 0,
-   "drops": 1,
-   "tokens": 66545
+   "drops": 9,
+   "tokens": 112279
   },
   "5gIRHZIw54A": {
    "order": 44,
@@ -748,18 +748,18 @@
    "date": "7 октября 2016",
    "iso": "2016-10-07",
    "upload": "20161007",
-   "status": "empty",
+   "status": "written",
    "from": 0,
    "chars": 0,
    "why": "hand",
-   "batch": "8",
-   "pack": "b8-01",
-   "part": 12748,
-   "rows": 0,
-   "answers": 0,
+   "batch": "9",
+   "pack": "b9-01",
+   "part": 19270,
+   "rows": 5,
+   "answers": 5,
    "nulls": 0,
-   "drops": 1,
-   "tokens": 19750
+   "drops": 7,
+   "tokens": 45121
   },
   "HMEYe6HdlI8": {
    "order": 45,
@@ -929,18 +929,10 @@
    "date": "6 октября 2016",
    "iso": "2016-10-06",
    "upload": "20161006",
-   "status": "empty",
-   "from": 0,
+   "status": "duplicate",
+   "from": null,
    "chars": 0,
-   "why": "hand",
-   "batch": "8",
-   "pack": "b8-02",
-   "part": 14007,
-   "rows": 0,
-   "answers": 0,
-   "nulls": 0,
-   "drops": 1,
-   "tokens": 18534
+   "why": "the next 22 minutes of 2b0wKNZdg74 (2.3), from its 22:20 (Whisper, 2026-12-01: 45% of its 5-word shingles meet 2b0wKNZdg74's, 994 of 1055 at one shift of +1340 s, in every 2 minutes)"
   },
   "kBbZDpmn1vQ": {
    "order": 54,
@@ -950,18 +942,10 @@
    "date": "6 октября 2016",
    "iso": "2016-10-06",
    "upload": "20161006",
-   "status": "empty",
-   "from": 0,
+   "status": "duplicate",
+   "from": null,
    "chars": 0,
-   "why": "hand",
-   "batch": "8",
-   "pack": "b8-02",
-   "part": 14258,
-   "rows": 0,
-   "answers": 0,
-   "nulls": 0,
-   "drops": 0,
-   "tokens": 18866
+   "why": "the first 22 minutes of 2b0wKNZdg74 (2.3), from its 0:10 (Whisper, 2026-12-01: 56% of its 5-word shingles meet 2b0wKNZdg74's, 1237 of 1261 at one shift of +10 s, in every 2 minutes)"
   },
   "gMByLW242dc": {
    "order": 55,
@@ -1005,18 +989,10 @@
    "date": "6 октября 2016",
    "iso": "2016-10-06",
    "upload": "20161006",
-   "status": "empty",
-   "from": 0,
+   "status": "duplicate",
+   "from": null,
    "chars": 0,
-   "why": "hand",
-   "batch": "8",
-   "pack": "b8-01",
-   "part": 6906,
-   "rows": 0,
-   "answers": 0,
-   "nulls": 0,
-   "drops": 0,
-   "tokens": 10699
+   "why": "the homa of F2Qh_0KCuaw (6.7) from about its 17:00 on another recording (Whisper, 2026-12-01: the same mantra lists and the same exchange over bananas at a shift of +1016 to +1020 s; 71 of 78 shared shingles at that shift; mostly mantras and silence)"
   },
   "9sGAULT8540": {
    "order": 58,
@@ -1141,18 +1117,18 @@
    "date": "5 октября 2016",
    "iso": "2016-10-05",
    "upload": "20161005",
-   "status": "empty",
+   "status": "written",
    "from": 0,
    "chars": 0,
    "why": "hand",
-   "batch": "8",
-   "pack": "b8-02",
-   "part": 14074,
-   "rows": 0,
-   "answers": 0,
+   "batch": "9",
+   "pack": "b9-02",
+   "part": 16363,
+   "rows": 1,
+   "answers": 1,
    "nulls": 0,
-   "drops": 1,
-   "tokens": 18622
+   "drops": 2,
+   "tokens": 27851
   },
   "GU_2hGeuWC4": {
    "order": 66,
@@ -1200,14 +1176,14 @@
    "from": 0,
    "chars": 0,
    "why": "hand",
-   "batch": "8",
-   "pack": "b8-02",
-   "part": 14391,
+   "batch": "9",
+   "pack": "b9-02",
+   "part": 15543,
    "rows": 0,
    "answers": 0,
    "nulls": 0,
-   "drops": 1,
-   "tokens": 19042
+   "drops": 0,
+   "tokens": 26456
   },
   "YgAGJ-uKW3I": {
    "order": 69,
@@ -2663,6 +2639,81 @@
     ]
    },
    "tokens": 75063
+  },
+  "b9-00": {
+   "batch": "9",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b9-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b9-00.json",
+   "ids": [
+    "R4WkVZY0r0g"
+   ],
+   "chars": 55367,
+   "windows": {
+    "R4WkVZY0r0g": [
+     [
+      0,
+      5332
+     ]
+    ]
+   },
+   "tokens": 112279
+  },
+  "b9-01": {
+   "batch": "9",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b9-01.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b9-01.json",
+   "ids": [
+    "8-1gxjO-DIc",
+    "5gIRHZIw54A"
+   ],
+   "chars": 55102,
+   "windows": {
+    "8-1gxjO-DIc": [
+     [
+      0,
+      3828
+     ]
+    ],
+    "5gIRHZIw54A": [
+     [
+      0,
+      2668
+     ]
+    ]
+   },
+   "tokens": 129023
+  },
+  "b9-02": {
+   "batch": "9",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/scout/b9-02.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/brijabasi/out/b9-02.json",
+   "ids": [
+    "nXqcXHVTjF8",
+    "VCorR9OjXj0",
+    "ZJFbxQH8r7k"
+   ],
+   "chars": 44730,
+   "windows": {
+    "nXqcXHVTjF8": [
+     [
+      0,
+      1314
+     ]
+    ],
+    "VCorR9OjXj0": [
+     [
+      0,
+      1312
+     ]
+    ],
+    "ZJFbxQH8r7k": [
+     [
+      0,
+      1602
+     ]
+    ]
+   },
+   "tokens": 76135
   }
  }
 }
