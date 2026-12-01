@@ -86,3 +86,69 @@ note: Lead read all 8 rows of batch 2 beside the captions.
 note: G5XUMhO09v0 3533: answer set to null: his reply to the motive question turns to the body and asanas; the later «на слушании того, что произносишь» answers a follow-up whose speaker cannot be told.
 note: VmmX1qBP4I4: duplicate of HlOZ-9khe8s (the same Gita 10.31 class in Иркутск, old captions; «А ты придёшь как Мара или как Рама?» 190 s apart).
 note: Nine starts set by hand (hand.json) where tail.py gave none; his invitations «Пожалуйста, вопросы.», «пожалуйста может быть вопрос есть какие-то», «начну отвечать на ваши вопросы» are not in its phrases.
+## batch 3
+cDv_Dv5z4_0 2:04:50 lead: a topic he takes from the notes for the lecture; his hygiene talk 250 s later is no answer to «как изгонять духов»; the same note is answered in u0uFF_rrN98 5645 and nVz35_XkZ6k 8206 :: Как изгонять духов?
+cDv_Dv5z4_0 2:04:59 lead: put off here; answered in u0uFF_rrN98 8410 :: Кто вы такой и где вы учились?
+u0uFF_rrN98 31:19 scout: possible note about chocolate ('вот по шоколад'), question not audible; he continues about coffee and cocoa
+u0uFF_rrN98 41:10 scout: note with a mantra ending 'мритьор мукшиия мамритат'; only his answer is audible, the question itself is not
+u0uFF_rrN98 1:07:53 scout: note on beekeeping products garbled ('чем являются продукты пчеловодства поесть'); he says he has almost answered already
+u0uFF_rrN98 1:17:48 scout: note about 8 March ('даёшь 8 марта') only partly audible; he speaks of emancipation and men's degradation
+u0uFF_rrN98 1:22:58 scout: note about a book garbled; he says only 'ну я ее читал'
+u0uFF_rrN98 1:43:24 scout: note about the Bible garbled ('библия почему бы светать'); he speaks of distortions and no parampara in Christianity
+u0uFF_rrN98 1:44:43 scout: he reacts to a note whose text is not audible (Christian faith as emotion); no question to quote
+u0uFF_rrN98 1:55:40 scout: note with recurring dreams read in full but the actual question is not in the captions; he answers about the half of the night
+u0uFF_rrN98 1:58:35 scout: note asking for a few words about himself and where he studied; he passes over it, the same topic is answered at 8400
+u0uFF_rrN98 2:01:33 scout: he reacts to a note about gold and gems ('вы правы, я понимаю о чем вы говорите'); the note itself is not audible
+u0uFF_rrN98 2:04:17 scout: astrologer's statement about the date of conception, no question in the captions; he agrees
+u0uFF_rrN98 2:05:21 scout: long note: personal data plus many Christian-history items (Alexander Men's dates, the flood, Caiaphas, Herod); he declines ('про себя рассказать не скажу'); the personal items come back at 8400
+u0uFF_rrN98 40:16 lead: not taken up: he reads the next note or turns away; no answer :: Почему нельзя заниматься уринотерапией, пить мочу?
+u0uFF_rrN98 40:25 lead: not taken up: he reads the next note or turns away; no answer :: Нужно ли вырвать зуб мудрости?
+u0uFF_rrN98 1:08:48 lead: not taken up: he asks what is meant and finds the asker has left :: Существует ли материализация адептов?
+u0uFF_rrN98 1:24:35 lead: not taken up: read in the same note as the rape question, he answers only that :: Существуют ли призраки и привидения? Расскажите о них.
+u0uFF_rrN98 1:32:10 lead: the answer is only «по телефону позвонить, узнаете», a pointer to numbers read out earlier: nothing for a reader :: Существуют ли центры, ашрамы и монастыри, где изучают Веды? Можно ли узнать о них подробнее?
+u0uFF_rrN98 1:54:47 lead: not taken up: he turns it into a joke (a rhymed prediction) :: Что такое поэтический дар и дар предсказания, что грозит обладателю и не повредит ли это?
+u0uFF_rrN98 1:56:47 lead: not taken up: only «я слышал об этом, даже не только слышал», then back to the first note :: Слышали ли вы про тайное правительство Земли, которое держит в руках все финансовые потоки и моделирует войны и другие события?
+u0uFF_rrN98 1:58:27 lead: not taken up: «мы уже говорили об этом» (5645 here; nVz35_XkZ6k 8206) :: Каким образом избавиться от вселившихся сущностей?
+u0uFF_rrN98 2:19:59 lead: not taken up: a few garbled words, then the next note :: Как Веды объясняют поведение домашних животных?
+cbx2OQzXTP0 42:11 scout: He answers an inaudible hall remark about wanting positive dreams ('вам не хочется слушать я вас не заставляю'); the remark itself is not in the captions and is a complaint, not a clear question
+cbx2OQzXTP0 1:42:28 scout: He says many notes asked to tell about raising children, but only as a topic request; no note is read out and no question text is audible, so a row would rebuild the question from his answer
+nVz35_XkZ6k 2:19:08 scout: a note 'следствие какого греха?' is read but its subject is garbled ('не кризис детства'); only his answer about headaches gives a hint, which must not be used to rebuild the question
+nVz35_XkZ6k 2:16:15 lead: what the note asks is garbled (the scout read «матерки»; his reply says «ботинки»): cannot tell what was asked :: Матерки, это плохо или нормально?
+Ry-xPQk9nI4 1:37:51 scout: He invites questions at 5847, then answers about self-criticism versus envy, but no asker's words or his repetition of the question are in the captions; the question could only be rebuilt from his answer
+Ry-xPQk9nI4 1:42:15 scout: Passage on anger versus envy reads like an answer to an inaudible hall question, but no question text or restatement appears; could equally be his own talk
+note: batch 3: the public course «День 1-4» (five recordings) and the seminar «Моя зависть», whole, at the owner's word to take courses and seminars first. Rows only where the note he reads or his repeat of it is in the captions. Lead policy: a note he did not take up (read past, asker gone, joked away, «мы уже говорили») is dropped; one he answered where the captions do not give his point keeps a null answer. Every kept row read beside the captions with word times (wt.py); row times checked against the first word of the note.
+note: U15bszlvmTs «Все лекции семинара в одном ролике» is the five «День 1-4» recordings in order: duplicate. QQsfV6N-FTw and LWbAQD8LGKY (10-11 h) are compilations of separate uploads (41% covered by recordings on disk): held, null in hand.json.
+## batch 4
+jzN8kaVLeK8 1:05:24 scout: his story about Prabhupada and the Mayapur land dispute opens with «да но потом», answering an unheard question; the question is not captured
+jzN8kaVLeK8 1:07:31 scout: someone asks for more detail on the five-day fast (Bhishma-panchaka); only his reply «уж куда подробней» is captured, not the asker
+XLEqV8nlFxQ 1:16:36 scout: captions say 'несколько вопросов' but no question text is audible, only broken fragments
+XLEqV8nlFxQ 1:23:07 scout: 'поэтому вопрос откуда просто желание' is too garbled to read as a restated question, topic not recoverable without using his answer
+XLEqV8nlFxQ 1:25:59 scout: only the fragment 'как это вяжется' is audible; the question (apparently about demons and mystic powers) exists only in his answer
+ecVJFRV791g 1:18:37 scout: the excerpt opens inside his answer on preaching and neophytes; the question lies before the excerpt and is not audible
+ecVJFRV791g 1:20:37 scout: after «если еще вопрос» he answers about the subtle body and false ego; the question is not captured
+ecVJFRV791g 1:26:24 scout: a remark (apparently about chanting the maha-mantra and meat eating) is audible but too garbled to read as a question; speaker uncertain
+ecVJFRV791g 1:32:51 scout: he starts «да есть да у меня всегда есть такие штуки» (favourite verses); the question is not captured
+ecVJFRV791g 1:38:08 scout: his denial that cats and dogs must not be in the house answers an unheard question; only his reply is captured
+3XGhNmG6hHc 1:29:29 scout: asker audible only as a fragment («давно не говорили что человек до просвещение»); the question about the effect of hearing or chanting the name is visible only through his answer
+3XGhNmG6hHc 1:45:16 scout: asker audible but garbled (six Goswamis of Vrindavan, Rupa Goswami as chief, «он считал»); no clear question captured
+3XGhNmG6hHc 1:52:37 scout: asker is heard only as «я алкоголик» before his reply; her actual question (apparently on taking a guru, no husband) is not captured
+3XGhNmG6hHc 1:58:59 scout: the bull-and-miller story follows an inaudible prompt («извиняю», «ты не помнишь нашу историю»); nothing of the question is captured
+3XGhNmG6hHc 2:04:10 scout: after «еще есть вопрос» his reply opens «позитивно это означает»; the question is not captured
+qV2m70mEOBs 54:53 scout: after 'есть вопросы' the asker's turn is garbled noise; the topic (envy of joyful worldly people) is visible only in his answer
+xuUMzrVes2s 1:25:42 scout: after «может быть есть вопрос» his reply starts mid-thought on community and engaging idle people; the question is not captured
+O-0rtYUFIp4 1:25:44 scout: 'Как должны быть?' is a lone fragment, cannot tell whether he or someone in the hall says it
+QB-IvUoJ6Ss 1:19:57 scout: asker audible («Вы сказали, что не все религии ведут к Богу»), but only a premise is captured, no actual question; he answers «Что? А? А какова их цель?»
+QB-IvUoJ6Ss 1:14:58 lead: cannot tell an asker from his own rhetorical question: it follows his talk on religions with no handover, he repeats it at once and goes on :: Как правильно объяснить человеку, что такое обусловленная душа?
+bsLa4XtLPWE 1:12:39 scout: 'еще есть вопрос' is only the call for a question; the asker is not audible and the topic (astrology, ayurveda, dependence on demigods) appears only in his answer
+ZtBko2W1vLw 2:37:37 scout: someone is told «у тебя очень много вопросов», then a garbled answer on natural versus artificial love follows; the speaker is not clearly him and no question is captured
+note: batch 4: 11 lecture tails (10 by tail.py, QB-IvUoJ6Ss hand-set). 10 have old captions: no asker audible anywhere (21 answer-places dropped by the scouts). The one row is from the only new-caption lecture, an audible asker.
+## batch 5
+nTUoMsk-oLo 1:28:35 scout: 'можно распространить?' about his own recordings; unclear whether he or an asker speaks, and his answer is contradictory in the captions
+nTUoMsk-oLo 1:46:35 scout: answer addressed to 'ты' (depends on your karma, how much work), but the question is not in the captions
+nTUoMsk-oLo 3:59:33 scout: advice on calming a worried mother after press reports; the question itself is not in the captions
+nTUoMsk-oLo 4:16:43 scout: he recounts a forum exchange about 2003 and 'what do you mean they will accept'; not clearly a question from the hall
+nTUoMsk-oLo 4:31:55 scout: 'ты меня спросил', he defers to the treating doctor; the question is not in the captions
+nTUoMsk-oLo 4:33:04 scout: dialogue with one person seeking confirmation for a decision; the opening question is not in the captions
+nTUoMsk-oLo 5:36:02 scout: he summarises a letter in three jokey lines ('Папа, я созрел, что делать'); not a question put in the hall
+nTUoMsk-oLo 2:19:53 lead: question rebuilt from his answer: the asker is audible only as «Я борюсь вот с этим, хочу ваше мнение»; «презирать» is his word :: Я борюсь с привычкой презирать других людей. Как вы к этому относитесь, какое у вас мнение?
+note: batch 5: «Откровенная беседа в кругу преданных» from 4900 (141K characters, one pack). A small circle, yet askers are captioned almost never: 8 answer-places, no question in the captions. SJ2jRxK7BV4 (Krasnoyarsk seminar) read and left: a meeting and stories, no asker phrase.
