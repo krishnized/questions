@@ -93,3 +93,25 @@ note: 46L2Z203UVw 2702: «садхану делать ради любви и п�
 note: S3Yx5od4z3w 3681: «они были преданными: гнев в аскезе без бхакти» not his.
 note: TX8vMe7_vR0 2724: «Кришна уже внимателен и отвечает взаимностью» turned his point (no answer is also His answer) around; «книги» not his. fO9YcHmXviw 2370: «чистая бхакти» not his; q named no qualities.
 note: BRUYzLLLfmM 2291: the Bhaktisiddhanta sentence follows a second, garbled turn and may be the asker's; cut.
+## batch 8
+0UYKJvIQ7d8 35:18 scout: asker inaudible: garbled fragments after the call for questions, then his long talk on India and contentment
+0UYKJvIQ7d8 51:59 scout: asker inaudible: garbled comment from the hall about scientists, no readable question; his reply is a talk on manipulation and independent thinking
+cGVGzrLBxDs 1:03:12 scout: asker inaudible: question garbled beyond reading; only his answer that plants and animals create no new karma is clear
+cGVGzrLBxDs 1:03:52 scout: asker inaudible: only a fragment 'tell me about God' is readable, then the recording ends
+note: kept on judgement: Nj3DbiP6dWg 3206, the asker's audible words are only «подскажите просто, Вишвакарма» after a 30 s gap; the row says no more than that
+note: every row read beside the transcript; 3 answers and 1 question rewritten
+## batch 7
+LL8Cw53eNM0 33:10 scout: asker inaudible: only «що до комару?» is transcribed; his answer on altar mantras follows
+LL8Cw53eNM0 36:28 scout: asker inaudible: a gap in the transcript; his reply opens «так, як ви кажете», so something was asked just before
+LL8Cw53eNM0 40:38 scout: asker inaudible: only «Солонів яку?» is audible, possibly a question about pickles or his own aside; he goes on about garlic and onion
+LL8Cw53eNM0 50:26 scout: asker inaudible: after «ще якісь запитання» only «матеріальної цілі» is audible; he answers that everything, material things too, should be offered to Krishna
+s-eh6XiKSJ0 33:12 scout: asker inaudible: the turn starts mid-sentence and is a garbled comment on mercy in the maha-mantra with no clear question; his walk through the mantra follows
+kEl3dd-whRQ 1:08:08 scout: asker inaudible: the question is missing; his reply opens «Я відповіді не давав, я просто сказав, що треба пам'ятати про це» and goes on to people being good by nature and hating the sin, not the sinner
+2siJPw8nwuE 56:54 scout: cannot tell whether «Несправедливо, так?» is a listener's question or his own setup before «милість несправедлива»
+xtxnOgSYhhM 39:42 scout: asker inaudible: only «Ви самі виробові?» is transcribed; his answer about effort and Krishna's mercy (the charanamrita and the vessel) shows something was asked
+xtxnOgSYhhM 48:32 scout: cannot tell who asks «Це коротке питання. Ви ретерпувався?»: possibly his question to someone in the hall; no answer on the topic follows
+ZQmxjvegMww 36:12 scout: question about Kubja put to a co-presenter (Madhava), who answers it; not his answer
+note: lead added 2siJPw8nwuE 2475 (lift or stairs): the scout missed a Russian-speaking asker's question; written into out/b7-00.json and checked again
+note: kept on judgement: ZQmxjvegMww 1662, the asker's words loop in Whisper but «зазвичай ... очищається» and «що вона відчула хіть?» are heard, and he restates the question naming Kubja
+note: kept on judgement: N_8Yds9BeMY 2627, only «а з чуства долга і з чуства [?]» is heard after a greeting; the garbled word is left out of the question
+note: every row read beside the transcript; 15 answers and 4 questions rewritten (translation faults listed in the runbook)

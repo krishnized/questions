@@ -690,10 +690,18 @@
    "date": "31 января 2021",
    "iso": "2021-01-31",
    "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "written",
+   "from": 1692,
+   "chars": 0,
+   "why": "hand",
+   "batch": "7",
+   "pack": "b7-00",
+   "part": 15720,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 4,
+   "tokens": 33787
   },
   "eQuHWC6si0E": {
    "order": 35,
@@ -703,10 +711,18 @@
    "date": "27 января 2021",
    "iso": "2021-01-27",
    "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "written",
+   "from": 2733,
+   "chars": 0,
+   "why": "hand",
+   "batch": "7",
+   "pack": "b7-00",
+   "part": 2790,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 5997
   },
   "EaWncjAfpNE": {
    "order": 36,
@@ -737,10 +753,18 @@
    "date": "22 января 2021",
    "iso": "2021-01-22",
    "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "written",
+   "from": 1824,
+   "chars": 0,
+   "why": "hand",
+   "batch": "7",
+   "pack": "b7-00",
+   "part": 10732,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 23066
   },
   "kEl3dd-whRQ": {
    "order": 38,
@@ -750,10 +774,18 @@
    "date": "17 января 2021",
    "iso": "2021-01-17",
    "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "written",
+   "from": 3777,
+   "chars": 0,
+   "why": "hand",
+   "batch": "7",
+   "pack": "b7-00",
+   "part": 10020,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 21536
   },
   "2siJPw8nwuE": {
    "order": 39,
@@ -763,10 +795,18 @@
    "date": "16 января 2021",
    "iso": "2021-01-16",
    "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "written",
+   "from": 2250,
+   "chars": 0,
+   "why": "hand",
+   "batch": "7",
+   "pack": "b7-00",
+   "part": 13042,
+   "rows": 4,
+   "answers": 4,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 28031
   },
   "xtxnOgSYhhM": {
    "order": 40,
@@ -776,10 +816,18 @@
    "date": "11 января 2021",
    "iso": "2021-01-11",
    "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "written",
+   "from": 2244,
+   "chars": 0,
+   "why": "hand",
+   "batch": "7",
+   "pack": "b7-00",
+   "part": 6187,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 13298
   },
   "ZQmxjvegMww": {
    "order": 41,
@@ -789,10 +837,18 @@
    "date": "6 января 2021",
    "iso": "2021-01-06",
    "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "written",
+   "from": 1540,
+   "chars": 0,
+   "why": "hand",
+   "batch": "7",
+   "pack": "b7-00",
+   "part": 11441,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 24590
   },
   "lHXX9Dsud_s": {
    "order": 42,
@@ -815,10 +871,18 @@
    "date": "9 декабря 2020",
    "iso": "2020-12-09",
    "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "written",
+   "from": 2126,
+   "chars": 11648,
+   "why": "hand",
+   "batch": "7",
+   "pack": "b7-00",
+   "part": 12110,
+   "rows": 4,
+   "answers": 4,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 26028
   },
   "elsQaMA_9B0": {
    "order": 44,
@@ -849,10 +913,18 @@
    "date": "17 октября 2020",
    "iso": "2020-10-17",
    "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "written",
+   "from": 1983,
+   "chars": 14605,
+   "why": "phrases",
+   "batch": "8",
+   "pack": "b8-00",
+   "part": 15203,
+   "rows": 1,
+   "answers": 1,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 32495
   },
   "gr-I4wAISbE": {
    "order": 46,
@@ -883,10 +955,18 @@
    "date": "23 сентября 2020",
    "iso": "2020-09-23",
    "upload": "20200923",
-   "status": "nocaps",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "written",
+   "from": 3050,
+   "chars": 0,
+   "why": "hand",
+   "batch": "8",
+   "pack": "b8-00",
+   "part": 8020,
+   "rows": 2,
+   "answers": 2,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 17142
   },
   "hnvvbc_Ynhg": {
    "order": 48,
@@ -1056,10 +1136,18 @@
    "date": null,
    "iso": null,
    "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "written",
+   "from": 2450,
+   "chars": 0,
+   "why": "hand",
+   "batch": "8",
+   "pack": "b8-00",
+   "part": 16517,
+   "rows": 3,
+   "answers": 3,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 35304
   },
   "cGVGzrLBxDs": {
    "order": 57,
@@ -1069,10 +1157,18 @@
    "date": null,
    "iso": null,
    "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null
+   "status": "empty",
+   "from": 3672,
+   "chars": 1484,
+   "why": "phrases",
+   "batch": "8",
+   "pack": "b8-00",
+   "part": 1638,
+   "rows": 0,
+   "answers": 0,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 3501
   }
  },
  "packs": {
@@ -1187,6 +1283,36 @@
    ],
    "chars": 79628,
    "tokens": 139432
+  },
+  "b7-00": {
+   "batch": "7",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/adi/scout/b7-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/adi/out/b7-00.json",
+   "ids": [
+    "LL8Cw53eNM0",
+    "eQuHWC6si0E",
+    "s-eh6XiKSJ0",
+    "kEl3dd-whRQ",
+    "2siJPw8nwuE",
+    "xtxnOgSYhhM",
+    "ZQmxjvegMww",
+    "N_8Yds9BeMY"
+   ],
+   "chars": 82042,
+   "tokens": 176332
+  },
+  "b8-00": {
+   "batch": "8",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/adi/scout/b8-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/adi/out/b8-00.json",
+   "ids": [
+    "0UYKJvIQ7d8",
+    "Nj3DbiP6dWg",
+    "PEM0Ud8auxE",
+    "cGVGzrLBxDs"
+   ],
+   "chars": 41378,
+   "tokens": 88442
   }
  }
 }

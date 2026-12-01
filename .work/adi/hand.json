@@ -158,5 +158,45 @@
  "xt6bU-3yApA": [
   null,
   "uk: no invitation, no asker after 40%; ends with his thanks at 3732"
+ ],
+ "LL8Cw53eNM0": [
+  1692,
+  "uk: «чи є якісь у вас запитання, коментарі, доповнення?» at 1812 (30 of 58 min)"
+ ],
+ "eQuHWC6si0E": [
+  2733,
+  "uk: no invitation; «Дякую вам. Хотів запитати» at 2853, two minutes before the end"
+ ],
+ "s-eh6XiKSJ0": [
+  1824,
+  "uk, ukscan silent: «Заперечення, запитання, підтвердження, коментарі, прояви екстазу.» at 1944"
+ ],
+ "kEl3dd-whRQ": [
+  3777,
+  "uk: «Чи є, може, якісь запитання?» at 3897; a mid-talk «Якісь запитання щодо цього?» at 3490 drew none"
+ ],
+ "2siJPw8nwuE": [
+  2250,
+  "uk, ukscan silent: no invitation heard; the talk ends about 2370, an asker's addition from 2396, «лифт ... по ступенькам» at 2476"
+ ],
+ "xtxnOgSYhhM": [
+  2244,
+  "uk: «Запитання, коментарі, доповнення?» at 2364"
+ ],
+ "ZQmxjvegMww": [
+  1540,
+  "uk: «Питання, доповнення?» at 1659; Whisper loops («або очищається») on the first asker"
+ ],
+ "N_8Yds9BeMY": [
+  2126,
+  "uk, tail.py's start kept: «Я хотела спросить» (Russian) at 2245, «Вопрос в чатах» at 2448"
+ ],
+ "Nj3DbiP6dWg": [
+  3050,
+  "ru, tail.py none: «кто хочет поговорить можем поговорить вопросы ответы» at 3170"
+ ],
+ "PEM0Ud8auxE": [
+  2450,
+  "ru, tail.py none: no invitation heard; an asker «в начале лекции вы сказали» at 2572, «Мне хотелось бы спросить вас» at 3300"
  ]
 }
