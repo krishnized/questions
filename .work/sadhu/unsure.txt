@@ -133,3 +133,26 @@ note: 5TmDDDc6vYk = aHTt6NMtLDM: the same Omsk session uploaded twice («Час�
 note: hand-set starts of second looks: Lpigi4zLhJI 1830 (the host's «вот один вопрос значит здесь даже сейчас уже писали» at 30:52, after «вот собственно все что я хотел сказать»; tail.py gave 44:42), 7nc16uYB0r8 1590 (his «вопросы какие то есть» 26:57, a hall question at 27:10 and 37:18; tail.py gave 38:12)
 note: host-led conversations: uk84SHsA3_U, axC7l57lrA4 got a lead's line in the scout file (hnote.py): the host's own questions are rows, per the runbook's first part; sj30vw1kPuY and U-KIG6yOJm0 the scout judged so itself (host addresses him by his civil name). In axC7l57lrA4 the first lead's scout had dropped two host questions after the old start (52:39, 54:38): left as they were
 note: mtp_dX2PDXs: a round table of several lecturers; both questions in the window dropped by the scout (another participant answers, or nothing shows he does)
+## batch 6
+anJsDOgaoI0 34:02 scout: question about the Turkic tradition of naming ancestors comes from a host or co-presenter, not the audience, and the answerer is not identified as him
+anJsDOgaoI0 37:05 scout: co-presenter question about who starts traditions, addressed to a panelist; no positive sign that he is the one answering
+vy8xKHYHCcc 7:53 scout: Question about where the wish to change others comes from; cannot tell whether the host asks it or he poses it rhetorically before answering.
+vy8xKHYHCcc 18:16 scout: Passage on fortune-tellers and predictions has no explicit question; unclear whether the host asks or he continues his own answer.
+vy8xKHYHCcc 4:41 lead: the subscriber's question is garbled in the captions («пишет эти три раза подряд»), and his answer is cut: nothing to restate :: А если разочарования уже случились три раза подряд? Прокомментируйте.
+akMfBzGaetI 1:15:44 scout: He begins on two ways of influencing society (preaching; sankirtana); the question that prompted it is not in the captions
+akMfBzGaetI 1:19:37 scout: His answer (all scriptures speak of Hare Krishna; why some come at once, others slowly) refers to 'this question', but the question is not audible
+akMfBzGaetI 1:39:50 scout: An asker seems to follow up on reading and distributing books, but the captions are too garbled to make out the question
+akMfBzGaetI 1:45:01 scout: Asker says he read that the staff is a constant reminder, but the actual question is garbled and the reply is fragments about paramahamsas and neophytes
+akMfBzGaetI 1:45:53 scout: His answer on the words pandit and mahatma starts here; the question behind it is not audible
+akMfBzGaetI 1:44:20 lead: the question («каким образом происходит этот процесс передачи?») names nothing without his previous answer, and his reply is garbled :: Каким образом происходит этот процесс передачи?
+ryGv5WAek80 56:16 scout: His answer about good gurukulas in Russia implies a question that is not audible in the captions.
+7o-ciH_NXEA 39:50 scout: participant remark about exchange of love between natures, perhaps ending in a confirming question; no clear question and the speaker is unclear
+pvG4B2BfZVU 39:44 scout: short 'а как это сделать' inside his own answer; speaker unclear, may be his rhetorical question
+pvG4B2BfZVU 49:56 scout: garbled sentence about helping the transition; cannot tell whether the host asks or he continues
+LEE26qG2DDc 35:03 lead: the asker's key word is garbled («вещества»); the scout took «творчества» from his answer, which the rules forbid :: В отношениях трудно проявить творчество. Как его культивировать?
+2KXUtrf6NQs 1:37:03 scout: asker announces a question but the captions give only a comment on non-Vaishnava communities and simple life; no clear question
+2KXUtrf6NQs 1:47:51 scout: short garbled interjection before his 'конечно'; cannot make out the question
+note: second pass (2026-12-01): batch 6 is the 14 recordings that were 'none' and now have a tail (tail.py of 2026-12-01 14:30), plus vy8xKHYHCcc set by hand
+note: hand-set starts: RCGnTJwZGNc 3230 (tail.py's 9:39 is talk, «задать честный вопрос»; the questions begin at 54:08 «у нас осталось несколько минут я постараюсь ответить на какие-то насущные вопросы»), 7o-ciH_NXEA 1140 (a hall question at 19:48 «правильно поняла», a lone hit 12 minutes before tail.py's chain at 32:05), xDnblsWUnss and vy8xKHYHCcc from 0 (a broadcast where the host asks him throughout and relays viewers' questions; the runbook's first part listed both as missed by design; vy8xKHYHCcc was 'none', 1 hit)
+note: host-led conversations given the lead's line (hnote.py): xDnblsWUnss, vy8xKHYHCcc, pvG4B2BfZVU, rxx9nuHPZ58: the host's own questions are rows
+note: vy8xKHYHCcc: captions badly broken (2021 broadcast); answers resting on fragments cut to what the lines carry, 2 nulls kept where the host's question is clear
