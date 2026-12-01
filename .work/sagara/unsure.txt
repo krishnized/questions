@@ -353,3 +353,38 @@ note: x-gQ9147fJE 3065: «сама жизнь убивает бесчислен�
 note: kJMj7vIys88 3303: «предложил, значит и решай» not his; he cites a principle «предлагаешь – делай… бери ответственность» and says Прабхупада used it. 4886: order and wording set to his.
 note: EYYushMML2w 4018: q cut to what the asker asks; «низкой самооценки» was the scout's reading.
 note: New 'none' in batch 9's plan (7): mU9pZNJjGrg, Fz36obcWn-o, 4rcUxkGurmM are misses, set in hand.json (queued for batch 10); xnAudu-Vy1E, eZgDNBnL0YA (parts 1 of 2), kFWDUA-b7qw (Артха-ретрит 4, ends in thanks), gX5ladSegTs (festival opening) have no questions.
+## batch 11
+JHETMnyffDs 1:07:07 lead: about one named teacher's travel and an entry ban; the name from the captions alone :: Есть ли надежда, что Нарисимха Махарадж приедет в Россию или в соседние безвизовые страны? Читала, что в этом году он будет в Италии на Садху-санге.
+WrPs3ehCOXc 1:14:45 scout: 'Это в том же эпизоде Дворкин ... апельсина запретить?' is most likely his own question to the speaker of the preceding story, not an audience question.
+WrPs3ehCOXc 1:16:07 lead: the question rests on a name the scout restored from his story («щемасунберу пробу»); the answer is a recollection of where and when :: Вы были в Москве, когда Шьямасундару прабху пригласили на один из юбилеев? Удавалось ли вам с ним общаться?
+note: b11 (second lead, the last pack, below full size, prep without --full): 9 recordings; read both flagged rows, two rows per recording with two or more rows, every one-row recording, and every note.
+note: 4rsrFtUkk-c 4777: a third party's name (a prabhu whose lecture the asker heard) taken out of q. 5129: a hall voice joins at 4964; the answer to the cook's question is in the lecturer's voice (Radharani's kitchen, as in SwKVgnSDd6o): kept.
+note: smv6-5IaQto 2503: his guru's practice kept as his guru's, not widened to every guru; Fz36obcWn-o 3207: q cut to the 7.19 part his answer addresses.
+## batch 10
+mU9pZNJjGrg 1:23:26 scout: closing banter about the venue of the next retreat, several voices without marks, answers are jokes (Monaco), unclear who speaks
+H3-kP_HqivE 1:13:37 scout: observation that green is blue plus yellow, not phrased as a question; he confirms and elaborates
+H3-kP_HqivE 1:14:59 scout: objection that some places have no trees, not phrased as a question; he agrees it is hard there
+7F0RD0_vIpY 53:00 scout: Procedural question about the pair exercise ('what if I have no problems?'), answered only with an instruction to speak about a task; speaker unclear.
+7F0RD0_vIpY 59:04 scout: 'What if all is fine but nothing delights?' answered by a bare 'тоже хорошо'; speakers run together in a lively exchange, cannot tell who answers.
+OK6J-JweQP4 1:26:32 scout: Joking aside mid-lecture whether he has already chanted 35 million; his reply is only 'навряд ли', no substance.
+OK6J-JweQP4 1:23:21 lead: scout note: garbled, speculative question, wording reconstructed :: Три имени Рамы равны Кришне. А как сравнить с Кришной имя Господа Чайтаньи?
+expfAcdtBeg 1:25:46 scout: excerpt opens mid-dialogue about BG 6.30 (He does not lose me); the question itself began before the text and its start is not visible
+expfAcdtBeg 1:30:59 lead: scout note: the asker does not put a question in words; «Как это понять?» implied :: Говорят, что в духовном мире, не видя Кришну, страдают в миллион раз сильнее, почти невыносимо, но это приносит счастье. Как это понять?
+IsswrSMoocI 1:08:00 lead: scout note: the asker's wording garbled, question reconstructed from what is audible :: Почему Шрила Прабхупада перевёл тринадцатую главу как «наслаждающийся» и «сознание»? С природой понятно, а о сознании у меня лишь намётки, объясните подробнее.
+7K4m3Wz_gSA 31:34 lead: several speakers, no handover or address naming him; the scout kept it by style :: Распространять книги страшно: ощущаешь себя телом, могут пнуть или забрать в милицию. Можно ли молиться или на что-то медитировать, чтобы не отождествляться с телом и ходить бесстрашно?
+7K4m3Wz_gSA 38:21 lead: several speakers, no sign he answers; the asker describes an incident and never asks :: Несколько дней назад двое мужчин пригрозили мне милицией, когда я предлагал книги. Я понимаю, что Кришна меня чему-то учит, но страх присутствует. Что с ним делать?
+tI2hnehWxxM 11:28 lead: the asker voices a doubt and never asks; the question form is his restatement :: В моей сфере демоны, думаю, не поймут бескорыстного служения и будут им злоупотреблять. Всегда ли надо действовать бескорыстно и как не дать злоупотреблять нашей добротой?
+wEN1GL_7t5E 30:34 scout: Demonstration exercise: a participant describes his own problem and the lecturer replies only with repeated questions; the participant asks nothing.
+wEN1GL_7t5E 39:45 scout: Observation round he invited: asker's 'did you want to bring him to awareness?' got only a bare 'yes', then the asker went on with his own remarks.
+rF28QrqiYjo 1:47:49 scout: Asker addresses Oleg Anatolyevich by civil name; the transcript never ties that name to Sagara, and other panelists add to the answer, so his authorship is unconfirmed
+rF28QrqiYjo 2:01:48 scout: Question put to all panelists; the host asked for one volunteer and the speaker who answered cannot be identified as Sagara
+7N51IqSMSXU 1:05:33 scout: He relays a request from two days earlier to repeat the five steps of BG 15.5; no asker is audible in this stretch.
+pT_wqnrxQQs 51:04 lead: a check of understanding («Я правильно понимаю?»); «и то, и то» is named only in his answer :: Получается, строгого разграничения нет и в одном человеке есть и то, и то? Я правильно понимаю?
+1aqf9Br8eF4 1:32:11 scout: Aside whether the boy in his Mayapur story was a certain Vasya; his two-line reply has no substance.
+note: b10 (second lead, after the worker's bot-check stop at 19:39): 29 recordings; read the 21 flagged rows, at least two rows per written recording beside the asker's turn and the whole answer stretch, and every scout note; clauses checked with g.py.
+note: Duplicates set before prep: gRglAmwPsdQ = rF28QrqiYjo (the «Милосердие» panel uploaded twice, 95% of 5-word shingles), L7W-GWceJag (120 min) = fZ13KU7mCXY + 7F0RD0_vIpY (its two parts, 90-95%): the parts kept.
+note: Hand-set (tail.py 'none'): H3-kP_HqivE, JHETMnyffDs, 7K4m3Wz_gSA, wEN1GL_7t5E, 7N51IqSMSXU, IEoVN6HxUdY (6 of 13 new 'none'); mU9pZNJjGrg, 4rcUxkGurmM, Fz36obcWn-o from b9.
+note: rF28QrqiYjo 6865 kept on a sign: the asker addresses «Бхакти Расаяна Сагара Махарадж» and the answer opens with Prabhupada's words and «наша позиция»; the answer is Prabhupada's statement, attributed.
+note: Answers cut to the captions: clauses not said («Нарада» for Кашьяпа Муни, «сама жизнь убивает», «круг 6-7 минут», «договор», «ко льву в клетку», «поступки чистого преданного не понять», «надёжнее признаки из стиха», which may invert his «по этим признакам нельзя судить»); his «мне кажется», his own measurement of 3,5 seconds, Bhaktivinoda's and Prabhupada's statements attributed.
+note: IEoVN6HxUdY 3447: a reply that is only a quip («если Бог забирает лучших, мне предстоит долгая жизнь»): null. NYnbj1jOzJ0 3789, 3934, L461vZeVeDM 3822: q cut to the part he answers.
+note: mycxrX48v3o 3042 (verify: under half of its word stems): «гандхарвы и ракшасы» not in the asker's turn, cut to her words.

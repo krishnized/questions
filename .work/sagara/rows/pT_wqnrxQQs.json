@@ -1,0 +1,19 @@
+{
+ "id": "pT_wqnrxQQs",
+ "rows": [
+  {
+   "sec": 3134,
+   "label": "52:14",
+   "q": "Преданные погружаются в депрессию, и непонятно, что делать. Одна матаджи оставила прощальную записку и ушла из жизни. Как помогать и как заранее предотвращать такое?",
+   "ctx": null,
+   "tags": [
+    "Психология",
+    "Смерть"
+   ],
+   "a": null,
+   "a_at": null,
+   "source": "asker"
+  }
+ ],
+ "format": "The recording is part 1 of 2 and ends mid-answer to the depression question, so that answer is null."
+}
