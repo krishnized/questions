@@ -16,7 +16,7 @@
     {%- assign head_desc = page.description | default: site.tagline -%}
   {%- endif %}
 {% include meta.html %}
-  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/sprae@13/dist/sprae.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/sprae@13.9.6/dist/sprae.js">
   {% if page.avatar %}<link rel="icon" href="{{ page.avatar }}">{% endif %}
   <script>document.documentElement.className = 'js'</script>
   <style>
@@ -38,7 +38,6 @@
     .js .content:not(.ready, .stream), .js .content:not(.ready) + .empty { display: none; }
     /* While a page is arriving, a section shows once it is whole; what stands after the last one is still being read */
     .js .content.stream:not(.ready) > :not(section, h1) { display: none; }
-    .js .bar:has(+ .content:not(.ready)) .jump { display: none; }        /* the section picker has nothing to offer yet */
     /* Where the browser holds the view steady while content above it changes height, a section off screen is not laid out:
        it stands in as a placeholder sized from its number of shown rows. A smooth scroll across placeholders would miss
        its section, so there section links jump */
@@ -216,9 +215,9 @@
         <input type="search" placeholder="Поиск по вопросам и темам" autocomplete="off" :value="q" :change="v => q = v" :onhashchange.window="sync()" :fx="route(q)">
         <output class="found" :hidden="!q.trim() || !shown.size"><span :text="shown.size"></span> <span :text="noun"></span></output>
       </label>
-      <select class="jump" aria-label="Перейти к разделу" :hidden="sections.length < 2" :value="active?.id" :onchange="location.hash = this.value">
+      <select class="jump" aria-label="Перейти к разделу" hidden :hidden="sections.length < 2" :value="active?.id" :onchange="location.hash = this.value">
         <option :each="s in open.filter(s => !s.group)" :value="s.id" :text="s.lead ? s.lead + ', ' + s.title : s.title"></option>
-        <optgroup :each="g in Array.from(groups)" :label="g[0].textContent"><option :each="s in g[1]" :value="s.id" :text="s.title"></option></optgroup>
+        <optgroup :each="g in [...groups]" :label="g[0].textContent"><option :each="s in g[1]" :value="s.id" :text="s.title"></option></optgroup>
       </select>
     </div>
     <div class="content" :onclick="pick" :fx="highlight(q), size(shown)"><script>{
@@ -389,7 +388,7 @@
         setTimeout(() => b.textContent = 'таймкоды', 1500);
       });
 
-      const { default: sprae } = await import('https://cdn.jsdelivr.net/npm/sprae@13/dist/sprae.js');
+      const { default: sprae } = await import('https://cdn.jsdelivr.net/npm/sprae@13.9.6/dist/sprae.js');
       const state = sprae(document.body, {
         // A tag link (#Тег) or the main page's search (?q=) opens the page filtered. Starting empty, route() would strip the hash before sync() read it
         q: new URLSearchParams(location.search).get('q') ?? asTag(decodeURIComponent(location.hash)),
