@@ -34,3 +34,62 @@ Mb9sMeO7k9k 1:03:41 scout: asker inaudible: the question after the handover to t
 Mb9sMeO7k9k 55:54 lead: the etymology of the Ukrainian word «невігластво», answered from a dictionary; cannot be written in Russian without the Ukrainian word, and the answer read from the dictionary is half garbled :: Что значит слово «невежество»? Какова его этимология?
 note: Russian rows read by the lead beside the transcript: all 8 of batch 4. ZEg1Xi8U2rw 3266 folds the asker's follow-up at 3517 into the row (same point pressed).
 note: ZEg1Xi8U2rw 3964 answer set to null: who answers is unclear: after the question, his voice and a listener's comment on «женщина майя для мужчин» run together without speaker marks
+## batch 5
+BVcr7A_K4yI 41:22 scout: cannot tell whether the question about Prahlada having left this world came from the audience or from him rhetorically; same line as his own invitation, no pause or handover audible
+Ky9grTvEIkQ 40:50 scout: asker inaudible: after the call for questions only garbled fragments (Ягані, Восім) and a Whisper repetition loop at 2472; not certain a question was asked
+Ky9grTvEIkQ 52:35 scout: asker inaudible: only garbled fragments (Кефір, Кище) before his answer about anarthas disappearing gradually
+tIjkfsdTPmc 55:40 scout: speaker unclear: 'why is so little written about Gadadhara Pandita?' may be his own rhetorical question, answered at once with 'because...'
+tIjkfsdTPmc 1:08:16 scout: asker inaudible: chat question read aloud and cut off ('at what level do we ... with devotees, so that ... Anandamaya'), too garbled to render
+tIjkfsdTPmc 1:14:36 scout: asker inaudible: a chat question from a named person is announced but its text is garbled; only his answer on suffering during discipline survives
+tIjkfsdTPmc 1:15:57 scout: asker inaudible: a chat message from a named person is announced and the text is missing; he answers about Svarupa Damodara
+ksChV5iMvFE 1:01:53 lead: asker inaudible: after the greeting at 3714 the words are his (Jiva Gosvami's comment and his own «тепер виникає питання»); the question itself is not heard :: Только Джива Госвами комментирует это: они медитировали на эту форму, и Господь пришёл в ней. Почему же они медитировали на Кришну с восемью руками?
+c6QBzC-UEIo 1:40:49 scout: short question 'is that the one from Hari-bhakti-sudhodaya?': speaker and referent unclear, may be his own aside
+c6QBzC-UEIo 1:24:59 lead: the devotee asked about is unnamed and absent: the question cannot be understood alone; he redirects to that devotee :: Тот преданный уже в этой жизни живёт во Вриндаване. Как он служил Туласи и о чём её просил, ведь и мы утром молимся о служении преданным и жизни во Вриндаване?
+ouT41ZnAzoA 1:09:21 scout: asker inaudible: three questions about freeing oneself from suffering were asked before the text opens; only his reference to them is heard
+ouT41ZnAzoA 1:19:29 scout: an objection to his earlier example (Rama and the acquaintance with the Maserati), no question put; he answers it from 4811
+LyCBmuMZ4Dk 58:50 scout: garbled: someone asks whether one may say 'beautiful soul' aloud to a person, a side-remark on the first question; no clear question and his reply is a joke
+LyCBmuMZ4Dk 1:25:12 scout: asker inaudible: only 'Вопрос такой' and 'Дякую' survive; his answer mentions a son killed by eight maharathas and a person who cannot go on after suffering
+note: tIjkfsdTPmc 4321: розум/інтелект rendered ум/интеллект; he says the Russian books have ум и разум, so разум. 4755: «Его не эксплуатируют» for «мы не хотим эксплуатировать Кришну». 5522: the several forms are Baladeva Vidyabhushana's word, not his; «форма не меняется» was ambiguous, left out.
+note: c6QBzC-UEIo 5225: «просить для всех бхакти» not in his words, cut. 5736: «по лучшему тарифу» reworded to his scale of marks.
+note: I-AKl4BWNdw 3588: q had «вредно искать в других плохое», inferred; her words are «стараюсь видеть в других хорошее». a: «без критики нет роста» not in his words, cut.
+note: LyCBmuMZ4Dk 3684: «бхакти смягчает сердце» not in his words; replaced by his «бхакти не в том, чтобы не чувствовать».
+note: BVcr7A_K4yI 2868: «прибежище Нрисимхадева и Прахлады» not in his words; he names only Krishna's protection, and the steps are from the 11th canto.
+note: Ky9grTvEIkQ 2959: «параллели» with something unsaid cut from q. BtVnmvNAMfs 3812: «не нашёл» for «никто не даёт комментариев». 3988: the asker's «обгадитись» is Russian «обогатиться» (his answer is about wealth not being forbidden).
+note: ksChV5iMvFE 3110 kept as paraphrase: he relays the question in words («Прабху питає про 12 дефектів аскези», 3110; «я відповів на запитання про 12 дефектів», 3545), not rebuilt from his answer. 3565: «посмотрите на меня» is his joke, cut.
+note: iXHJr72-mAI 2996: «остатки вкуса», «до ништхи» not in his words. 3242: «даже неидеально» softened his «даже плохо»; «замечать удачное» not his. 3639: «быть счастливым» not his; the 10 verses are Gopal Krishna Maharaja's advice. ouT41ZnAzoA 4524: «анартхами» for his «намабхаса или намапарадха».
+## batch 6
+46L2Z203UVw 1:00:17 scout: asker inaudible: nothing audible after 'Можна задавати?'; only his remark that everything, family life too, must be paid for, and that mercy is the universal currency
+Q9mz7XhCuyo 1:00:07 scout: asker inaudible: the text opens inside his answer (Christ, suffering, the Imitation of Christ); the question lies before the cut
+Q9mz7XhCuyo 1:02:03 scout: asker inaudible: only 'I did not hear what you said before the conclusion' is audible; the question answered next (medicine and vaccines) is not
+Q9mz7XhCuyo 1:07:13 scout: asker inaudible: only 'Сатурн' and 'Генеш?' are audible, then a Whisper loop; he answers about Ganesha's head and Krishna's protection
+Q9mz7XhCuyo 1:10:39 scout: asker inaudible: nothing audible after 'Ще хтось, щось?'; he answers on whether karma passes from father to son
+V_W4ksmORAM 45:56 lead: speaker uncertain (may be his own aside), and his reply is a joke :: Почему Шрила Прабхупада не приехал в Кривой Рог?
+YdeQrnmgLF8 52:51 scout: asker inaudible: only his reply is audible (Yamaraja as chief prosecutor, mercy as his main mood, an idea for research); the line at 3190 may be his own question to the room
+YdeQrnmgLF8 58:15 scout: speaker unclear: the kshanti discussion (forgiveness or patience, versus dharya) has no handover or marks and may be his own explanation with a rhetorical question; 'Дякую' at 3569 hints at an asker
+sO-LoErKKZM 38:32 scout: cannot tell whether «how do we know we need large doses» is an audience follow-up or his own continuation of the medical analogy
+sO-LoErKKZM 44:09 scout: asker inaudible; his answer compares kirtan and japa (the vow of sixteen rounds), but the question itself is not in the transcript
+sO-LoErKKZM 36:54 lead: asker inaudible: only his restatement «Чому не щось одне?» survives; what «одно» is follows only from his answer :: Почему не что-то одно?
+NkOFNwwkWQo 57:57 scout: asker inaudible; after a silent gap his answer is about palmistry marks (fish, chakra, conch) on the hand and on baby Nimai's feet, the question is not in the transcript
+gbBNHVFpoRU 45:39 scout: asker inaudible; his answer is about Balarama and Duryodhana, the question itself is not in the transcript
+gbBNHVFpoRU 49:07 scout: asker inaudible; his answer is about fear of samsara or bad association as a motive for devotional service (Prahlada, Parikshit), question not in the transcript
+gbBNHVFpoRU 56:23 scout: asker inaudible after a caption loop; he speaks of suffering as the weakest motive and of healthy fear, unclear whether a new question or a return to the 2947 thread
+gbBNHVFpoRU 59:08 scout: asker inaudible; his answer (Jiva Goswami's paper, Bhaktisiddhanta's shoes and cars) concerns using material facilities in service, the question is not in the transcript
+gbBNHVFpoRU 51:59 lead: the subject of the question is garbled («на протисі»); naming him (Bhaktisiddhanta) would come from the answer :: Правда ли, что он читал Шекспира, чтобы овладеть английским языком?
+LTNXimaWASw 48:08 lead: who says what unclear: three minutes mixing Russian and Ukrainian; who forbids her questions is not said (the church only follows from his answer) :: Как относиться к тому, что не разрешают задавать вопросы? Разве вопросы задавать нельзя?
+fO9YcHmXviw 46:32 scout: asker inaudible: only his gloss on the ninth quality (love for holy places such as Vrindavan or temples) is audible
+fO9YcHmXviw 46:57 scout: speaker and question unclear: a restatement of his own point about qualities that come automatically versus those to be worked on; his reply is fragmentary
+fO9YcHmXviw 53:50 scout: asker inaudible: only his reply 'all nine are needed, in your chosen order' is audible
+fO9YcHmXviw 1:02:05 scout: speaker unclear: 'how long, years, weeks, months?' may be his own question to the room in the exercise; he answers between five and twenty-five years
+BRUYzLLLfmM 44:13 scout: asker inaudible: the turn about Advaita Acharya and Shiva being concerned for people is garbled and ends only with 'Можете, будь ласка?', no clear question
+P4nKyXed_TU 54:26 scout: short exchange about the year of publication (1999, 22 years); what the book is is not audible and speakers are mixed
+P4nKyXed_TU 1:12:39 scout: cannot tell whether «Який ви будете використовувати завтра?» is an audience question or his own to the hall after he lists methods of improving japa
+note: LTNXimaWASw 2579: ctx «Для интернет-трансляции» is not an asker description, nulled; «Джаганнатха и Ганга известны всем» not in his words. 2888 dropped.
+note: V_W4ksmORAM 2756, sO-LoErKKZM 2214 dropped. sO-LoErKKZM 3134: «видеть цель значит помогать расти» not his; садху as he explains it.
+note: NkOFNwwkWQo 2430: the premiers and India were the asker's examples, not his answer; «престиж» not the asker's word. gbBNHVFpoRU 3119 dropped.
+note: P4nKyXed_TU 2504: «отчасти правы обе стороны» not his. 3306: q did not say the translation is his; «машинный перевод выдавал нелепости», «годы споров» not his.
+note: phyZ743El_I 2259: «настоящий результат любовь к Кришне» for his «повторение Харе Кришна». 3086: «деньги у Кришны есть» not his. 3403: book examples not verified, cut.
+note: qwc604rbXv4 2272: «брахманы делятся знанием и вкусом» not his.
+note: 46L2Z203UVw 2702: «садхану делать ради любви и просить о ней» not his.
+note: S3Yx5od4z3w 3681: «они были преданными: гнев в аскезе без бхакти» not his.
+note: TX8vMe7_vR0 2724: «Кришна уже внимателен и отвечает взаимностью» turned his point (no answer is also His answer) around; «книги» not his. fO9YcHmXviw 2370: «чистая бхакти» not his; q named no qualities.
+note: BRUYzLLLfmM 2291: the Bhaktisiddhanta sentence follows a second, garbled turn and may be the asker's; cut.
