@@ -1502,11 +1502,14 @@
    "date": "22 июля 2026",
    "iso": "2026-07-22",
    "upload": "20260915",
-   "status": "tail",
+   "status": "scouting",
    "from": 3170,
    "chars": 0,
    "why": "hand",
-   "heading": "Возвращение Уддхавы. ШБ 3.2.6. Садху-санга. Пушкари"
+   "heading": "Возвращение Уддхавы. ШБ 3.2.6. Садху-санга. Пушкари",
+   "batch": "11",
+   "pack": "b11-00",
+   "part": 3222
   },
   "gX5ladSegTs": {
    "order": 79,
@@ -1528,11 +1531,14 @@
    "date": "22 июля 2026",
    "iso": "2026-07-22",
    "upload": "20260913",
-   "status": "tail",
+   "status": "scouting",
    "from": 4382,
    "chars": 9895,
    "why": "phrases",
-   "heading": "Красота Вишну-Мурти. ШБ 10.13.47-48. Минск. Белоруссия"
+   "heading": "Красота Вишну-Мурти. ШБ 10.13.47-48. Минск. Белоруссия",
+   "batch": "11",
+   "pack": "b11-00",
+   "part": 10245
   },
   "8yDYSov1yA8": {
    "order": 81,
@@ -1541,11 +1547,14 @@
    "date": "20 июля 2026",
    "iso": "2026-07-20",
    "upload": "20260912",
-   "status": "tail",
+   "status": "scouting",
    "from": 2987,
    "chars": 12604,
    "why": "phrases",
-   "heading": "Смерть и обусловленная душа. Шримад-Бхагаватам 5.14.33 Сочи"
+   "heading": "Смерть и обусловленная душа. Шримад-Бхагаватам 5.14.33 Сочи",
+   "batch": "10",
+   "pack": "b10-04",
+   "part": 13124
   },
   "Z0jUKcS_QoY": {
    "order": 82,
@@ -1575,11 +1584,14 @@
    "date": "19 июля 2026",
    "iso": "2026-07-19",
    "upload": "20260910",
-   "status": "tail",
+   "status": "scouting",
    "from": 3890,
-   "chars": 0,
+   "chars": 14402,
    "why": "hand",
-   "heading": "Артха-Ретрит 2026. Встреча 6. Ретрит-дача Аваковых. Абхазия"
+   "heading": "Артха-Ретрит 2026. Встреча 6. Ретрит-дача Аваковых. Абхазия",
+   "batch": "10",
+   "pack": "b10-04",
+   "part": 14029
   },
   "7EWAmAvKf3c": {
    "order": 84,
@@ -1622,11 +1634,14 @@
    "date": "17 июля 2026",
    "iso": "2026-07-17",
    "upload": "20260907",
-   "status": "tail",
+   "status": "scouting",
    "from": 5040,
    "chars": 0,
    "why": "hand",
-   "heading": "Лотосные Стопы Кришны. Артха-Ретрит 2026. Встреча 3 Абхазия"
+   "heading": "Лотосные Стопы Кришны. Артха-Ретрит 2026. Встреча 3 Абхазия",
+   "batch": "11",
+   "pack": "b11-00",
+   "part": 12454
   },
   "eqkS2RzlM2Q": {
    "order": 87,
@@ -1635,11 +1650,14 @@
    "date": "17 июля 2026",
    "iso": "2026-07-17",
    "upload": "20260904",
-   "status": "tail",
+   "status": "scouting",
    "from": 1700,
    "chars": 13517,
    "why": "phrases",
-   "heading": "ШБ 2.6.35. Артха-Ретрит. Встреча 2. Дача Аваковых. Абхазия"
+   "heading": "ШБ 2.6.35. Артха-Ретрит. Встреча 2. Дача Аваковых. Абхазия",
+   "batch": "10",
+   "pack": "b10-04",
+   "part": 14035
   },
   "jsIdsnw6g6E": {
    "order": 88,
@@ -1669,11 +1687,14 @@
    "date": "12 июля 2026",
    "iso": "2026-07-12",
    "upload": "20260902",
-   "status": "tail",
+   "status": "scouting",
    "from": 2964,
    "chars": 15127,
    "why": "phrases",
-   "heading": "В чём ценность Вайшнавов? БГ 10.9. Москва Храм на Куусинена"
+   "heading": "В чём ценность Вайшнавов? БГ 10.9. Москва Храм на Куусинена",
+   "batch": "10",
+   "pack": "b10-04",
+   "part": 15689
   },
   "tkdoT8EMwhU": {
    "order": 90,
@@ -1757,12 +1778,15 @@
    "sec": 4527,
    "date": "8 июля 2026",
    "iso": "2026-07-08",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Благоприятное общение. Шримад-Бхагаватам 2.10.41 Ижевск"
+   "upload": "20260827",
+   "status": "scouting",
+   "from": 2367,
+   "chars": 21826,
+   "why": "phrases",
+   "heading": "Благоприятное общение. Шримад-Бхагаватам 2.10.41 Ижевск",
+   "batch": "10",
+   "pack": "b10-03",
+   "part": 22654
   },
   "H3-kP_HqivE": {
    "order": 95,
@@ -1770,12 +1794,15 @@
    "sec": 5596,
    "date": "6 июля 2026",
    "iso": "2026-07-06",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Волоски Господа и забота Кришны. ШБ 2.6.5. Пермь"
+   "upload": "20260826",
+   "status": "scouting",
+   "from": 4400,
+   "chars": 0,
+   "why": "hand",
+   "heading": "Волоски Господа и забота Кришны. ШБ 2.6.5. Пермь",
+   "batch": "10",
+   "pack": "b10-04",
+   "part": 13640
   },
   "kc5IwMjFDUg": {
    "order": 96,
@@ -1783,11 +1810,11 @@
    "sec": 4170,
    "date": "5 июля 2026",
    "iso": "2026-07-05",
-   "upload": "",
-   "status": "waiting",
+   "upload": "20260825",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null,
+   "chars": 0,
+   "why": "none",
    "heading": "Милость Господа Чайтаньи. ЧЧ АЛ 8.12-16. 2из2. Пермь, с ББ Кешава Свами"
   },
   "o7uPa0KCe5c": {
@@ -1796,11 +1823,11 @@
    "sec": 3379,
    "date": "5 июля 2026",
    "iso": "2026-07-05",
-   "upload": "",
-   "status": "waiting",
+   "upload": "20260824",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null,
+   "chars": 0,
+   "why": "none",
    "heading": "Милость Господа Чайтаньи. ЧЧ АЛ 8.12-16. 1из2. Пермь, с ББ Кешава Свами"
   },
   "fZ13KU7mCXY": {
@@ -1809,12 +1836,15 @@
    "sec": 3488,
    "date": "3 июля 2026",
    "iso": "2026-07-03",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Духовное предпринимательство. Часть 2 из 2. Краснотурьинск"
+   "upload": "20260906",
+   "status": "scouting",
+   "from": 2069,
+   "chars": 15365,
+   "why": "phrases",
+   "heading": "Духовное предпринимательство. Часть 2 из 2. Краснотурьинск",
+   "batch": "10",
+   "pack": "b10-04",
+   "part": 15833
   },
   "7F0RD0_vIpY": {
    "order": 99,
@@ -1822,12 +1852,15 @@
    "sec": 3726,
    "date": "3 июля 2026",
    "iso": "2026-07-03",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Духовное предпринимательство. Часть 1 из 2. Краснотурьинск"
+   "upload": "20260905",
+   "status": "scouting",
+   "from": 780,
+   "chars": 28232,
+   "why": "turns",
+   "heading": "Духовное предпринимательство. Часть 1 из 2. Краснотурьинск",
+   "batch": "10",
+   "pack": "b10-02",
+   "part": 29287
   },
   "L7W-GWceJag": {
    "order": 100,
@@ -1835,12 +1868,13 @@
    "sec": 7210,
    "date": "3 июля 2026",
    "iso": "2026-07-03",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Духовное предпринимательство: деньги, вера и умение. Краснотурьинск"
+   "upload": "20260823",
+   "status": "duplicate",
+   "from": 5795,
+   "chars": 15372,
+   "why": "phrases",
+   "heading": "Духовное предпринимательство: деньги, вера и умение. Краснотурьинск",
+   "dup_of": "fZ13KU7mCXY"
   },
   "JHETMnyffDs": {
    "order": 101,
@@ -1848,12 +1882,15 @@
    "sec": 4353,
    "date": "2 июля 2026",
    "iso": "2026-07-02",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Шрадха – Основа Веры. БГ 9.3. Часть 2 из 2. Краснотурьинск"
+   "upload": "20260823",
+   "status": "scouting",
+   "from": 3940,
+   "chars": 0,
+   "why": "hand",
+   "heading": "Шрадха – Основа Веры. БГ 9.3. Часть 2 из 2. Краснотурьинск",
+   "batch": "11",
+   "pack": "b11-00",
+   "part": 4302
   },
   "cqKio1PhXeA": {
    "order": 102,
@@ -1861,12 +1898,15 @@
    "sec": 4967,
    "date": "2 июля 2026",
    "iso": "2026-07-02",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Шрадха – Основа Веры. БГ 9.3. Часть 1 из 2. Краснотурьинск"
+   "upload": "20260822",
+   "status": "scouting",
+   "from": 3439,
+   "chars": 16028,
+   "why": "phrases",
+   "heading": "Шрадха – Основа Веры. БГ 9.3. Часть 1 из 2. Краснотурьинск",
+   "batch": "10",
+   "pack": "b10-03",
+   "part": 16511
   },
   "OK6J-JweQP4": {
    "order": 103,
@@ -1874,12 +1914,15 @@
    "sec": 6076,
    "date": "30 июня 2026",
    "iso": "2026-06-30",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Счастье в Сознании Кришны. Бхагавад-гита 9.2. Екатеринбург"
+   "upload": "20260821",
+   "status": "scouting",
+   "from": 1618,
+   "chars": 45443,
+   "why": "phrases+both",
+   "heading": "Счастье в Сознании Кришны. Бхагавад-гита 9.2. Екатеринбург",
+   "batch": "10",
+   "pack": "b10-00",
+   "part": 46947
   },
   "mycxrX48v3o": {
    "order": 104,
@@ -1887,12 +1930,15 @@
    "sec": 4747,
    "date": "29 июня 2026",
    "iso": "2026-06-29",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Бог Солнца и Путь к Бессмертию. ШБ 12.11.27-50 Екатеринбург"
+   "upload": "20260820",
+   "status": "scouting",
+   "from": 2280,
+   "chars": 25197,
+   "why": "turns+both",
+   "heading": "Бог Солнца и Путь к Бессмертию. ШБ 12.11.27-50 Екатеринбург",
+   "batch": "10",
+   "pack": "b10-02",
+   "part": 26193
   },
   "expfAcdtBeg": {
    "order": 105,
@@ -1900,12 +1946,15 @@
    "sec": 6353,
    "date": "29 июня 2026",
    "iso": "2026-06-29",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Как помнить о Кришне всегда? БГ 6.30. Екатеринбург"
+   "upload": "20260819",
+   "status": "scouting",
+   "from": 5144,
+   "chars": 12997,
+   "why": "phrases",
+   "heading": "Как помнить о Кришне всегда? БГ 6.30. Екатеринбург",
+   "batch": "10",
+   "pack": "b10-04",
+   "part": 13529
   },
   "aBxvM8y2LCI": {
    "order": 106,
@@ -1976,12 +2025,15 @@
    "sec": 4996,
    "date": "26 июня 2026",
    "iso": "2026-06-26",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Тяжелый Кришна. ШБ 10.3.27, ШБ 10.7.27. Тюмень"
+   "upload": "20260814",
+   "status": "scouting",
+   "from": 4280,
+   "chars": 7506,
+   "why": "phrases",
+   "heading": "Тяжелый Кришна. ШБ 10.3.27, ШБ 10.7.27. Тюмень",
+   "batch": "11",
+   "pack": "b11-00",
+   "part": 7809
   },
   "kl4nHf1pK0M": {
    "order": 110,
@@ -1989,12 +2041,15 @@
    "sec": 5073,
    "date": "26 июня 2026",
    "iso": "2026-06-26",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Освобождение От Двойственности. «ПБГ». БГ 10.8. Тюмень"
+   "upload": "20260813",
+   "status": "scouting",
+   "from": 2280,
+   "chars": 28787,
+   "why": "turns+both",
+   "heading": "Освобождение От Двойственности. «ПБГ». БГ 10.8. Тюмень",
+   "batch": "10",
+   "pack": "b10-01",
+   "part": 29852
   },
   "OQQTCYRz5sc": {
    "order": 111,
@@ -2002,11 +2057,11 @@
    "sec": 4013,
    "date": "25 июня 2026",
    "iso": "2026-06-25",
-   "upload": "",
-   "status": "waiting",
+   "upload": "20260812",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null,
+   "chars": 0,
+   "why": "none",
    "heading": "Тринаварта и Кришна. ШБ 10.7.26. Тюмень"
   },
   "IsswrSMoocI": {
@@ -2015,12 +2070,15 @@
    "sec": 4529,
    "date": "25 июня 2026",
    "iso": "2026-06-25",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Пурушоттама-йога. «Поэзия Бхагавад-гиты» 15. БГ 15.5 Тюмень"
+   "upload": "20260811",
+   "status": "scouting",
+   "from": 2280,
+   "chars": 23162,
+   "why": "turns+both",
+   "heading": "Пурушоттама-йога. «Поэзия Бхагавад-гиты» 15. БГ 15.5 Тюмень",
+   "batch": "10",
+   "pack": "b10-00",
+   "part": 24039
   },
   "b4loS_WtcuE": {
    "order": 113,
@@ -2028,11 +2086,11 @@
    "sec": 3417,
    "date": "24 июня 2026",
    "iso": "2026-06-24",
-   "upload": "",
-   "status": "waiting",
+   "upload": "20260810",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null,
+   "chars": 0,
+   "why": "none",
    "heading": "Тайна Святого Имени. Встреча 2. Часть 2 из 2. Курган"
   },
   "DvqxxKOIFLo": {
@@ -2041,11 +2099,11 @@
    "sec": 3726,
    "date": "24 июня 2026",
    "iso": "2026-06-24",
-   "upload": "",
-   "status": "waiting",
+   "upload": "20260809",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null,
+   "chars": 0,
+   "why": "none",
    "heading": "Тайна Святого Имени. Встреча 2. Часть 1 из 2. Курган"
   },
   "7K4m3Wz_gSA": {
@@ -2054,12 +2112,15 @@
    "sec": 3358,
    "date": "23 июня 2026",
    "iso": "2026-06-23",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Санкиртана-ягья Махараджа Бархишата. ШБ 4.29.11. 2/2 Курган"
+   "upload": "20260808",
+   "status": "scouting",
+   "from": 1600,
+   "chars": 0,
+   "why": "hand",
+   "heading": "Санкиртана-ягья Махараджа Бархишата. ШБ 4.29.11. 2/2 Курган",
+   "batch": "10",
+   "pack": "b10-03",
+   "part": 21531
   },
   "YWdvM0c3re8": {
    "order": 116,
@@ -2067,12 +2128,15 @@
    "sec": 3856,
    "date": "23 июня 2026",
    "iso": "2026-06-23",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Санкиртана-ягья Махараджа Бархишата. ШБ 4.29.11. 1/2 Курган"
+   "upload": "20260807",
+   "status": "scouting",
+   "from": 2340,
+   "chars": 15696,
+   "why": "phrases",
+   "heading": "Санкиртана-ягья Махараджа Бархишата. ШБ 4.29.11. 1/2 Курган",
+   "batch": "10",
+   "pack": "b10-03",
+   "part": 16352
   },
   "BWfPPBr4w6o": {
    "order": 117,
@@ -2122,12 +2186,15 @@
    "sec": 4546,
    "date": "23 июня 2026",
    "iso": "2026-06-23",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Камасутра и Камашастра. Секс и брак. ШБ 3.23.11. Челябинск"
+   "upload": "20260804",
+   "status": "scouting",
+   "from": 2909,
+   "chars": 17451,
+   "why": "phrases+both",
+   "heading": "Камасутра и Камашастра. Секс и брак. ШБ 3.23.11. Челябинск",
+   "batch": "10",
+   "pack": "b10-03",
+   "part": 18017
   },
   "WrPs3ehCOXc": {
    "order": 120,
@@ -2135,12 +2202,15 @@
    "sec": 5183,
    "date": "22 июня 2026",
    "iso": "2026-06-22",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Шрила Прабхупада-Лиламрита. Глава 34. ПБГ. Челябинск"
+   "upload": "20260803",
+   "status": "scouting",
+   "from": 4080,
+   "chars": 10803,
+   "why": "turns",
+   "heading": "Шрила Прабхупада-Лиламрита. Глава 34. ПБГ. Челябинск",
+   "batch": "11",
+   "pack": "b11-00",
+   "part": 11333
   },
   "CaQgkhqOEnQ": {
    "order": 121,
@@ -2148,12 +2218,15 @@
    "sec": 3814,
    "date": "22 июня 2026",
    "iso": "2026-06-22",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Одно обещание Кардама Муни. ШБ 3.23.10. Челябинск"
+   "upload": "20260802",
+   "status": "scouting",
+   "from": 2694,
+   "chars": 12010,
+   "why": "phrases",
+   "heading": "Одно обещание Кардама Муни. ШБ 3.23.10. Челябинск",
+   "batch": "10",
+   "pack": "b10-04",
+   "part": 12505
   },
   "W8ASd8ROxrY": {
    "order": 122,
@@ -2161,12 +2234,15 @@
    "sec": 5189,
    "date": "21 июня 2026",
    "iso": "2026-06-21",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Наука Самоосознания. Бхагавад-гита 12.13-14. Челябинск"
+   "upload": "20260801",
+   "status": "scouting",
+   "from": 3759,
+   "chars": 15497,
+   "why": "phrases",
+   "heading": "Наука Самоосознания. Бхагавад-гита 12.13-14. Челябинск",
+   "batch": "10",
+   "pack": "b10-03",
+   "part": 15950
   },
   "tI2hnehWxxM": {
    "order": 123,
@@ -2174,12 +2250,15 @@
    "sec": 3623,
    "date": "21 июня 2026",
    "iso": "2026-06-21",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Семинар «Обретение силы». День 2. Фестиваль «Аркаим»"
+   "upload": "20260731",
+   "status": "scouting",
+   "from": 605,
+   "chars": 32850,
+   "why": "phrases",
+   "heading": "Семинар «Обретение силы». День 2. Фестиваль «Аркаим»",
+   "batch": "10",
+   "pack": "b10-01",
+   "part": 34068
   },
   "HGhkfD0JqPM": {
    "order": 124,
@@ -2187,12 +2266,15 @@
    "sec": 3262,
    "date": "21 июня 2026",
    "iso": "2026-06-21",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Все добродетели ариев. ШБ 3.33.7. Фестиваль «Аркаим»"
+   "upload": "20260730",
+   "status": "scouting",
+   "from": 2568,
+   "chars": 7737,
+   "why": "phrases",
+   "heading": "Все добродетели ариев. ШБ 3.33.7. Фестиваль «Аркаим»",
+   "batch": "10",
+   "pack": "b10-03",
+   "part": 7976
   },
   "A0KGpq4JXxs": {
    "order": 125,
@@ -2200,12 +2282,15 @@
    "sec": 3473,
    "date": "20 июня 2026",
    "iso": "2026-06-20",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Семинар «Обретение силы». День 1 Часть 2/2 Фестиваль Аркаим"
+   "upload": "20260729",
+   "status": "scouting",
+   "from": 1657,
+   "chars": 19372,
+   "why": "phrases",
+   "heading": "Семинар «Обретение силы». День 1 Часть 2/2 Фестиваль Аркаим",
+   "batch": "10",
+   "pack": "b10-01",
+   "part": 20071
   },
   "wEN1GL_7t5E": {
    "order": 126,
@@ -2213,12 +2298,15 @@
    "sec": 3759,
    "date": "20 июня 2026",
    "iso": "2026-06-20",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Семинар «Обретение силы». День 1 Часть 1/2 Фестиваль Аркаим"
+   "upload": "20260728",
+   "status": "scouting",
+   "from": 1380,
+   "chars": 0,
+   "why": "hand",
+   "heading": "Семинар «Обретение силы». День 1 Часть 1/2 Фестиваль Аркаим",
+   "batch": "10",
+   "pack": "b10-02",
+   "part": 25767
   },
   "jYYrSoPj4lY": {
    "order": 127,
@@ -2247,12 +2335,15 @@
    "sec": 7927,
    "date": "19 июня 2026",
    "iso": "2026-06-19",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Герои среди нас. Панельная дискуссия «Милосердие». Аркаим, с Манибандху прабху"
+   "upload": "20260901",
+   "status": "scouting",
+   "from": 4987,
+   "chars": 34604,
+   "why": "phrases",
+   "heading": "Герои среди нас. Панельная дискуссия «Милосердие». Аркаим, с Манибандху прабху",
+   "batch": "10",
+   "pack": "b10-01",
+   "part": 35724
   },
   "smv6-5IaQto": {
    "order": 129,
@@ -2260,12 +2351,15 @@
    "sec": 3276,
    "date": "19 июня 2026",
    "iso": "2026-06-19",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Антистресс и свобода от желаний. ПБГ. Фестиваль «Аркаим»"
+   "upload": "20260726",
+   "status": "scouting",
+   "from": 2261,
+   "chars": 11529,
+   "why": "phrases",
+   "heading": "Антистресс и свобода от желаний. ПБГ. Фестиваль «Аркаим»",
+   "batch": "11",
+   "pack": "b11-00",
+   "part": 11883
   },
   "v_SyIjWkmVM": {
    "order": 130,
@@ -2273,12 +2367,15 @@
    "sec": 3203,
    "date": "19 июня 2026",
    "iso": "2026-06-19",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Преданные – Живые Тиртхи. ШБ 1.13.10. Фестиваль «Аркаим»"
+   "upload": "20260725",
+   "status": "scouting",
+   "from": 3022,
+   "chars": 1630,
+   "why": "phrases",
+   "heading": "Преданные – Живые Тиртхи. ШБ 1.13.10. Фестиваль «Аркаим»",
+   "batch": "10",
+   "pack": "b10-00",
+   "part": 1679
   },
   "gRglAmwPsdQ": {
    "order": 131,
@@ -2286,12 +2383,13 @@
    "sec": 7926,
    "date": "19 июня 2026",
    "iso": "2026-06-19",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Панельная дискуссия «Милосердие». Фестиваль «Аркаим»"
+   "upload": "20260723",
+   "status": "duplicate",
+   "from": 4987,
+   "chars": 34615,
+   "why": "phrases",
+   "heading": "Панельная дискуссия «Милосердие». Фестиваль «Аркаим»",
+   "dup_of": "rF28QrqiYjo"
   },
   "G99gaBfuEtw": {
    "order": 132,
@@ -2299,11 +2397,11 @@
    "sec": 1714,
    "date": "18 июня 2026",
    "iso": "2026-06-18",
-   "upload": "",
-   "status": "waiting",
+   "upload": "20260724",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null,
+   "chars": 0,
+   "why": "none",
    "heading": "Генерал. Открытие фестиваля «Аркаим», с Манибандху прабху"
   },
   "7N51IqSMSXU": {
@@ -2312,12 +2410,15 @@
    "sec": 5103,
    "date": "17 июня 2026",
    "iso": "2026-06-17",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Как обрести истинное счастье? Бхагавад-гита 18.54. Уфа"
+   "upload": "20260723",
+   "status": "scouting",
+   "from": 2010,
+   "chars": 0,
+   "why": "hand",
+   "heading": "Как обрести истинное счастье? Бхагавад-гита 18.54. Уфа",
+   "batch": "10",
+   "pack": "b10-02",
+   "part": 29622
   },
   "fRdlvpjMbg4": {
    "order": 134,
@@ -2325,11 +2426,11 @@
    "sec": 5357,
    "date": "16 июня 2026",
    "iso": "2026-06-16",
-   "upload": "",
-   "status": "waiting",
+   "upload": "20260722",
+   "status": "none",
    "from": null,
-   "chars": null,
-   "why": null,
+   "chars": 0,
+   "why": "none",
    "heading": "Природа конфликта и критики. Бхагавад-гита 12.13-14. Уфа"
   },
   "pT_wqnrxQQs": {
@@ -2338,12 +2439,15 @@
    "sec": 3752,
    "date": "15 июня 2026",
    "iso": "2026-06-15",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Пурушоттама-йога. «Поэзия Бхагавад-гиты». Глава 15. 1/2 Уфа"
+   "upload": "20260720",
+   "status": "scouting",
+   "from": 2915,
+   "chars": 8075,
+   "why": "phrases",
+   "heading": "Пурушоттама-йога. «Поэзия Бхагавад-гиты». Глава 15. 1/2 Уфа",
+   "batch": "10",
+   "pack": "b10-02",
+   "part": 8376
   },
   "Spb_R5PbRng": {
    "order": 136,
@@ -2351,12 +2455,15 @@
    "sec": 4607,
    "date": "13 июня 2026",
    "iso": "2026-06-13",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Прити Лакшанам. Поволжье. Россия. Вечерняя лекция"
+   "upload": "20260719",
+   "status": "scouting",
+   "from": 3918,
+   "chars": 6508,
+   "why": "phrases",
+   "heading": "Прити Лакшанам. Поволжье. Россия. Вечерняя лекция",
+   "batch": "11",
+   "pack": "b11-00",
+   "part": 6877
   },
   "6_nu0HvtmmE": {
    "order": 137,
@@ -2364,12 +2471,15 @@
    "sec": 3736,
    "date": "13 июня 2026",
    "iso": "2026-06-13",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Танец Господа. Прити Лакшанам. Утренняя лекция"
+   "upload": "20260717",
+   "status": "scouting",
+   "from": 3091,
+   "chars": 6747,
+   "why": "phrases",
+   "heading": "Танец Господа. Прити Лакшанам. Утренняя лекция",
+   "batch": "11",
+   "pack": "b11-00",
+   "part": 6963
   },
   "IEoVN6HxUdY": {
    "order": 138,
@@ -2377,12 +2487,15 @@
    "sec": 3536,
    "date": "12 июня 2026",
    "iso": "2026-06-12",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Пурушоттама-йога. «Поэзия Бхагавад-гиты». Глава 15. 2/2 Уфа"
+   "upload": "20260721",
+   "status": "scouting",
+   "from": 2880,
+   "chars": 0,
+   "why": "hand",
+   "heading": "Пурушоттама-йога. «Поэзия Бхагавад-гиты». Глава 15. 2/2 Уфа",
+   "batch": "10",
+   "pack": "b10-04",
+   "part": 7351
   },
   "1aqf9Br8eF4": {
    "order": 139,
@@ -2390,12 +2503,15 @@
    "sec": 5680,
    "date": "12 июня 2026",
    "iso": "2026-06-12",
-   "upload": "",
-   "status": "waiting",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Святое Имя Кришны. День 2. Прити Лакшанам. Поволжье. Россия"
+   "upload": "20260715",
+   "status": "scouting",
+   "from": 569,
+   "chars": 45975,
+   "why": "phrases",
+   "heading": "Святое Имя Кришны. День 2. Прити Лакшанам. Поволжье. Россия",
+   "batch": "10",
+   "pack": "b10-00",
+   "part": 47308
   },
   "6FAYJ29zUFQ": {
    "order": 140,
@@ -61518,6 +61634,96 @@
    ],
    "chars": 119710,
    "tokens": 166800
+  },
+  "b10-00": {
+   "batch": "10",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/scout/b10-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/out/b10-00.json",
+   "ids": [
+    "OK6J-JweQP4",
+    "IsswrSMoocI",
+    "v_SyIjWkmVM",
+    "1aqf9Br8eF4"
+   ],
+   "chars": 119973,
+   "tokens": 135957
+  },
+  "b10-01": {
+   "batch": "10",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/scout/b10-01.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/out/b10-01.json",
+   "ids": [
+    "kl4nHf1pK0M",
+    "tI2hnehWxxM",
+    "A0KGpq4JXxs",
+    "rF28QrqiYjo"
+   ],
+   "chars": 119715,
+   "tokens": 182791
+  },
+  "b10-02": {
+   "batch": "10",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/scout/b10-02.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/out/b10-02.json",
+   "ids": [
+    "7F0RD0_vIpY",
+    "mycxrX48v3o",
+    "wEN1GL_7t5E",
+    "7N51IqSMSXU",
+    "pT_wqnrxQQs"
+   ],
+   "chars": 119245,
+   "tokens": 155345
+  },
+  "b10-03": {
+   "batch": "10",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/scout/b10-03.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/out/b10-03.json",
+   "ids": [
+    "L461vZeVeDM",
+    "cqKio1PhXeA",
+    "7K4m3Wz_gSA",
+    "YWdvM0c3re8",
+    "e-kJf1m04k0",
+    "W8ASd8ROxrY",
+    "HGhkfD0JqPM"
+   ],
+   "chars": 118991,
+   "tokens": 160950
+  },
+  "b10-04": {
+   "batch": "10",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/scout/b10-04.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/out/b10-04.json",
+   "ids": [
+    "8yDYSov1yA8",
+    "mU9pZNJjGrg",
+    "eqkS2RzlM2Q",
+    "NYnbj1jOzJ0",
+    "H3-kP_HqivE",
+    "fZ13KU7mCXY",
+    "expfAcdtBeg",
+    "CaQgkhqOEnQ",
+    "IEoVN6HxUdY"
+   ],
+   "chars": 119735
+  },
+  "b11-00": {
+   "batch": "11",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/scout/b11-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/sagara/out/b11-00.json",
+   "ids": [
+    "Fz36obcWn-o",
+    "4rsrFtUkk-c",
+    "4rcUxkGurmM",
+    "JHETMnyffDs",
+    "g3Fip4efGYk",
+    "WrPs3ehCOXc",
+    "smv6-5IaQto",
+    "Spb_R5PbRng",
+    "6_nu0HvtmmE"
+   ],
+   "chars": 75088
   }
  }
 }
