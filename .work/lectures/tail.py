@@ -3,14 +3,15 @@ usage: tail.py <dir with subs/*.ru-orig.json3> [-v] [--turns] [video id ...]   (
   -> <dir>/tails.json {id: {from, end, chars, hits, why}}, one line printed per recording
   --turns (off by default): a third candidate for captions with speaker marks, an invitation («какие будут вопросы?») that
   TURN_MIN or more `>>` follow within BIN seconds, wherever it falls after the skip ('invited'). Without it an invitation
-  counts only in the last 40%, and one caught inside a longer phrase («у нас будут ли вопросы») counts as a plain hit.
+  weighs as the rule below says.
 
 A lecture runs: chanting, the talk, then questions from the hall. The bare word «вопрос» does not mark the turn: a talk is
 full of «вопрос в том», «вопросы экономики». What marks it are phrases in the asker's or the host's voice: «у меня такой
 вопрос», «вопрос из интернета», «спасибо за вопрос», «примите мои поклоны», «есть вопросы?». Hits less than GAP apart form
-a chain; the questions begin at the first hit of the earliest chain with at least MIN hits of two or more different
-phrases (in the last 40% of the
-recording two hits or one invitation suffice), after the first ten minutes or tenth, whichever is less (chanting, the
+a chain. A hit weighs 1, an invitation 2, and in the last 40% of a recording an asker's own phrase 2 as well; the questions
+begin at the first hit from which its chain weighs 3 in two or more different phrases (an invitation and an asker after
+it; three plain hits), or, in the last 40%, weighs 2 (one invitation, one asker's phrase, two plain hits); all this after
+the first ten minutes or tenth, whichever is less (chanting, the
 host's opening, «вопросы оставьте на конец»). Captions that carry speaker marks (`>>`) get a second
 candidate: four or more changes in each of three five-minute stretches after a quiet stretch; the earlier one wins.
 A title that names the recording a Q&A (subs/meta.tsv, 4th column) sends it whole. The scout sees the recording from
@@ -20,40 +21,48 @@ import bisect, glob, json, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'cccp', 'bin'))
 from j3 import words
 
-BIN, GAP, MIN, SKIP, LEAD, TURN_MIN = 300, 720, 3, 600, 120, 3
+BIN, GAP, SKIP, LEAD, TURN_MIN = 300, 720, 600, 120, 3
 VERBOSE = TURNS = False
 QA = re.compile(r'вопрос\w*\s*[-/\\,и ]+\s*ответ|ответы? на вопрос|отвеча\w+ на вопрос|q\s*&\s*a', re.I)
 W = r'(?:[\w-]+ )'                                       # one word and its space
-# an invitation or a read-out: qualifies a chain of any length in the last 40% of a recording (one question, then «время вышло»)
+# an invitation or a read-out: it weighs 2, so that one is enough in the last 40% of a recording (one question, then «время вышло»)
 NOUN = r'(?:дополнени\w+|комментари\w+|замечани\w+|возражени\w+|пожелани\w+|предложени\w+|жалоб\w*|вдохновени\w+|реализаци\w+|сомнени\w+)'
-INV = (r'\b(?:есть|будут|остались|имеются) (?:ли |еще |у вас |у кого-то |какие-то |какие то |какие-нибудь |какие |какое-то |несколько |пару |пара |парочку |вайшнавы |преданные |друзья |дополнения |дополнение |комментарии |замечания |возражения )*вопрос|\bвопросы (?:есть|будут|у вас|у нас будут|комментарии|замечания|дополнения)'   # «есть ли у вас дополнения, вопросы?»
-       rf'|\b(?:задавайте|задайте|позадавать) {W}{{0,2}}вопрос|\b(?:пришел|пришло|поступил|поступило|прислали|пишут) {W}{{0,2}}вопрос'
+INV = (r'\b(?:есть|будут|остались|имеются) (?:ли |еще |у вас |у кого-то |какие-то |какие то |какие-нибудь |какие |какое-то |несколько |пару |пара |парочку |один-два |один |два |хотя бы один |у преданных |у кого-нибудь |у кого нибудь |вайшнавы |преданные |друзья |дополнения |дополнение |комментарии |замечания |возражения )*вопрос|\bвопросы (?:есть|будут|у вас|у нас будут|комментарии|замечания|дополнения)'   # «есть ли у вас дополнения, вопросы?»
+       rf'|(?<!не )\b(?:задавайте|задайте|позадавать) (?!себе ){W}{{0,2}}вопрос|\b(?:пришел|пришло|поступил|поступило|прислали|пишут) {W}{{0,2}}вопрос'
        rf'|\b(?:пойдем|перейдем|переходим|давайте|приступим) {W}{{0,2}}(?:к|по) вопрос|\bв чате\b'
        r'|\b(?:слышали|повторю|повторить) (?:\w+ )?вопрос'
        r'|\bкакие(?:-то| то|-нибудь| нибудь)? вопросы (?:(?:может|быть|еще) )*(?:есть|будут|остались|друзья|дорогие|или дополнения|или комментарии|и дополнения)'
-       r'|\b(?:может|может быть|если) (?:(?:есть|у вас|у кого-то|какие-то|какие то|какое-то|несколько|вайшнавы|преданные|еще) )+(?:вопрос|дополнени|несогласи|сомнени|протест|возражени)'
+       r'|\b(?:может|может быть|если) (?:(?:есть|у вас|у кого-то|у кого-нибудь|у преданных|пару|пара|парочку|один-два|один|хотя бы один|какие-то|какие то|какое-то|несколько|вайшнавы|преданные|еще) )+(?:вопрос|дополнени|несогласи|сомнени|протест|возражени)'
        # a list of three or more with «вопросы» in it: «дополнения, вдохновения, вопросы», «вопросы, пожелания, жалобы, предложения»
        rf'|\b(?:{NOUN} )+вопросы(?: {NOUN})+|\b(?:{NOUN} ){{2,}}вопросы\b|\bвопросы(?: {NOUN}){{2,}}'
        r'|\bу вас вопрос (?:или|и) (?:комментари|дополнени|замечани)'     # «у вас вопрос или комментарий?»
-       r'|\b(?:пожалуйста|теперь) (?:ваши )?вопросы\b')                  # «Пожалуйста, вопросы.», «Теперь вопросы.»   # «какие-то вопросы, может, есть?», «какие вопросы, друзья мои?»                     # he repeats a hall question for the room
-CUE = re.compile('|'.join([
+       r'|\b(?:пожалуйста|теперь) (?:ваши )?вопросы\b|\bна ваши вопросы\b')                  # «Пожалуйста, вопросы.», «Теперь вопросы.»   # «какие-то вопросы, может, есть?», «какие вопросы, друзья мои?»                     # he repeats a hall question for the room
+# what an asker or a host says in his own voice: in the last 40% of a recording one of these is enough
+ASKER = [
     rf'\bу (?:меня|нас) {W}{{0,3}}вопрос',       # у меня (такой, простой, возникает) вопрос; у нас вопрос из интернета
-    rf'\bу (?:него|нее) (?!(?:(?!вопрос)[\w-]+ ){{0,3}}?(?:возник|должн)){W}{{0,3}}вопрос',   # not the talk's «у него возникают вопросы»
     r'\bу (?:вас|тебя) (?:был |были |есть |какие-то |какие то |какие |еще |такой |у )+вопрос',   # not «у вас может возникнуть вопрос»: the talk
     r'\b(?:мой|моя|свой|ваш|твой|следующий|последний|еще один|первый вопрос от) вопрос',
     r'\bвопрос\w* (?:из|от|с|в) (?:интернет|чат|зал|записк|ютуб|телеграм|комментари|онлайн|трансляци|эфир)',
     rf'\bспасибо {W}{{0,2}}за {W}{{0,2}}(?:вопрос|лекци|семинар|урок|ответ|занятие)',
-    r'\b(?:хороший|интересный|важный|глубокий|замечательный|прекрасный|правильный|практичный) вопрос',
-    rf'\bзадать {W}{{0,2}}вопрос',
     rf'\b(?:можно|могу|хочу|хотел\w*|разрешите) {W}{{0,2}}(?:спросить|задать)',
-    rf'\b(?:примите|прими) {W}{{0,2}}поклон',
     r'\bмои (?:\w+ )?поклоны',
     r'\bвопрос такой\b',
     r'\bвот первый вопрос\b',                    # he opens the notes: «давайте посмотрим, вот первый вопрос»
     r'\bвопрос (?:номер|под номером) ',
+    r'\bможно (?:еще )?(?:один )?вопрос',
+    r'\bправильно (?:ли )?(?:я )?(?:понимаю|понял|поняла)\b',
+    r'\bскажите пожалуйста\b',
+    r'\bвы (?:говорили|сказали|упомянули|упоминали)\b(?! бы\b)',   # the asker returns to the talk: «вы сказали, что…»
+]
+# heard in a talk about as often as from the hall (a third of their hits fall in the talk): they count beside other hits only
+PLAIN = [
+    rf'\bу (?:него|нее) (?!(?:(?!вопрос)[\w-]+ ){{0,3}}?(?:возник|должн)){W}{{0,3}}вопрос',   # not the talk's «у него возникают вопросы»
+    r'\b(?:хороший|интересный|важный|глубокий|замечательный|прекрасный|правильный|практичный) вопрос',
+    rf'\bзадать (?!себе |им |ему |ей ){W}{{0,2}}вопрос',
+    rf'\b(?:примите|прими) {W}{{0,2}}поклон',
     rf'\b(?:зачитаю|зачитаем|прочитаю|прочитаем) {W}{{0,2}}вопрос',
-    INV,
-]))
+]
+CUE = re.compile('|'.join(f"(?P<{k}>{'|'.join(v)})" for k, v in (('asker', ASKER), ('plain', PLAIN), ('inv', [INV]))))
 
 
 def tail(f, title=''):
@@ -72,17 +81,20 @@ def tail(f, title=''):
     for m in CUE.finditer(text):
         t = at[bisect.bisect_right(offs, m.start()) - 1][1]       # the second of the word the match starts in
         if t < min(SKIP, 0.1 * end): continue
-        hits.append((t, bool(inv.fullmatch(m[0])), m[0].strip())); VERBOSE and print(f'  {int(t) // 60}:{int(t) % 60:02d} {m[0]}')
+        hits.append((t, m.lastgroup, m[0].strip())); VERBOSE and print(f'  {int(t) // 60}:{int(t) % 60:02d} {m[0]}')
         if inv.search(m[0]): invited.append(t)
     chains, cur = [], []
     for h in hits:
         if cur and h[0] - cur[-1][0] > GAP: chains.append(cur); cur = []
         cur.append(h)
     if cur: chains.append(cur)
-    # early in a recording a chain needs MIN hits of two phrases at least (a story repeats one line: «не хочешь отвечать на
-    # мой вопрос» three times); in its last 40% two hits, or one invitation, are enough
-    c = next((ch[0][0] for ch in chains if len(ch) >= MIN and len({p for *_, p in ch}) >= 2
-              or ch[0][0] >= 0.6 * end and (len(ch) >= 2 or any(i for _, i, _ in ch))), None)
+    # early in a recording a start needs a weight of 3 in two phrases at least (a story repeats one line: «не хочешь отвечать
+    # на мой вопрос» three times); in its last 40%, where a wrong start costs little text, a weight of 2
+    def begins(ch):
+        late = ch[0][0] >= 0.6 * end
+        w = sum(2 if kind == 'inv' or late and kind == 'asker' else 1 for _, kind, _ in ch)
+        return w >= 2 if late else w >= 3 and len({p for *_, p in ch}) >= 2
+    c = next((ch[k][0] for ch in chains for k in range(len(ch)) if begins(ch[k:])), None)
     # speaker marks, where the captions have them (YouTube's recognizer adds them from about 2023)
     n = int(end // BIN) + 1; marks = [0] * n
     for t, w in ws: marks[int(t // BIN)] += '>>' in w

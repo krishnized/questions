@@ -11,6 +11,11 @@
   lec.py tok    <slug> <pack>=<tokens> ...  record scout tokens
   lec.py apply  <slug> <N> [edits.json]     rows/<id>.json, progress, unsure.txt; edits = {id: {sec: {"drop": why} or
                                              {"q"|"a"|"ctx"|"tags": new}}, "notes": [..]}
+  lec.py again  <slug> [id ...]             a second look: every scouted recording whose tail (tails.json, after tail.py
+                                             has changed) now starts five minutes or more before the start its scout was
+                                             sent is queued once more, for the part before that start only (prep takes it
+                                             with the other tails); apply puts the new rows before the first old one. Its
+                                             section stays on the page meanwhile
   lec.py md     <slug>                      write <slug>.md from every written recording, newest first
   lec.py status <slug>                      counts
 
@@ -90,7 +95,7 @@ if cmd == 'plan':
         vid, sec, _, title = l.rstrip('\n').split('\t')[:4]
         rec = P['recordings'].setdefault(vid, {})
         rec.update(order=k, title=title, sec=int(sec))
-        if rec.get('status') in ('scouting', 'written', 'empty', 'duplicate'): continue   # 'duplicate': set by hand or a lecturer's script
+        if rec.get('status') in ('scouting', 'written', 'empty', 'duplicate') or 'again' in rec: continue   # 'duplicate': set by hand or a lecturer's script
         up = meta.get(vid, [vid, ''])[1]
         if 'heading' not in rec or not rec.get('upload') and up:
             rec['heading'], rec['date'], rec['iso'] = heading(title, up or '19700101'); rec['upload'] = up
@@ -102,6 +107,16 @@ if cmd == 'plan':
     print(dict(Counter(r['status'] for r in P['recordings'].values())))
     for vid, r in sorted(P['recordings'].items(), key=lambda x: x[1]['order']):
         if len(sys.argv) > 3: print(vid, r['status'], '|', r['heading'], '|', r['date'], '|', r['title'][:70])
+
+elif cmd == 'again':
+    P, tails = load(PROG), load(f'{D}/tails.json', {})
+    for vid, rec in sorted(P['recordings'].items(), key=lambda x: x[1]['order']):
+        tl = tails.get(vid)
+        if rec.get('status') not in ('written', 'empty') or not tl or tl['from'] is None or not rec.get('from') or rec.get('to'): continue
+        if tl['from'] > rec['from'] - 300 or sys.argv[3:] and vid not in sys.argv[3:]: continue
+        rec.update(again=rec['from'], to=rec['from'] + T.LEAD, status='tail', why=tl['why']); rec['from'] = tl['from']
+        print(vid, f"again from {label(rec['from'])} to {label(rec['to'])} | {rec['heading']}")
+    save(PROG, P)
 
 elif cmd == 'prep':
     full = '--full' in sys.argv; sys.argv = [a for a in sys.argv if a != '--full']
@@ -235,11 +250,15 @@ elif cmd == 'apply':
             r = {k: e.get(k, x[k]) for k in ('sec', 'label', 'q', 'ctx', 'tags', 'a', 'a_at', 'source')}
             if 'ctx' not in e and any(f.startswith('ctx not in captions') for f in x['flags']): r['ctx'] = None   # only what the captions say
             rows.append(r)
-        save(f'{W}/rows/{vid}.json', {'id': vid, 'rows': rows, 'format': c['format']})
         pk = P['packs'][rec['pack']]; part = rec.get('part') or len('\n'.join(f'[{t}] {l}' for t, l in seen(vid, rec)))
+        drops, tokens = len(c['dropped']) + sum('drop' in e for e in ed.values()), round(pk['tokens'] * part / pk['chars']) if pk.get('tokens') else None
+        if 'again' in rec:                              # a second look: its rows go before the first old one, the counts add up
+            old = load(f'{W}/rows/{vid}.json', {'rows': []})['rows']; del rec['again'], rec['to']
+            rows = [r for r in rows if r['sec'] < min([x['sec'] for x in old], default=10**9) - 30] + old
+            drops += rec.get('drops') or 0; tokens = (tokens or 0) + (rec.get('tokens') or 0) or None
+        save(f'{W}/rows/{vid}.json', {'id': vid, 'rows': rows, 'format': c['format']})
         rec.update(status='written' if rows else 'empty', rows=len(rows), answers=sum(bool(r['a']) for r in rows),
-                   nulls=sum(not r['a'] for r in rows), drops=len(c['dropped']) + sum('drop' in e for e in ed.values()),
-                   tokens=round(pk['tokens'] * part / pk['chars']) if pk.get('tokens') else None)
+                   nulls=sum(not r['a'] for r in rows), drops=drops, tokens=tokens)
     block += [f'note: {n}' for n in E.get('notes', [])]
     U = f'{W}/unsure.txt'; old = open(U, encoding='utf-8').read() if os.path.exists(U) else ''
     keep = re.split(r'(?m)^(?=## batch )', old); keep = [b for b in keep if b.strip() and not b.startswith(f'## batch {N}\n')]
@@ -249,7 +268,7 @@ elif cmd == 'apply':
 
 elif cmd == 'md':
     P = load(PROG); out = ['---'] + LEC['front'] + ['---', '']
-    recs = [(v, r) for v, r in P['recordings'].items() if r.get('status') == 'written']
+    recs = [(v, r) for v, r in P['recordings'].items() if r.get('status') == 'written' or 'again' in r and r.get('rows')]   # a second look keeps its section
     recs.sort(key=lambda x: x[1]['order']); recs.sort(key=lambda x: x[1]['iso'] or '', reverse=True)   # undated last, in listing order
     n = 0
     for vid, rec in recs:
