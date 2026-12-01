@@ -470,7 +470,7 @@
         },
 
         // YouTube links open in the modal player; the displayed timecode is authoritative, t= is the fallback.
-        // The dialog takes the focus, not the video in it: a frame from another site keeps every key it is given, Esc among them
+        // The dialog takes the focus, not the video in it (see below)
         play(e) {
           const a = e.target.closest('a[href*="youtu"]');
           if (!a) return;
@@ -486,6 +486,19 @@
           this.video = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&start=${start}`;
         },
       });
+      // The video is a frame of another site: with the focus in it every key is its own, and Esc never reaches the page. So the
+      // dialog holds the focus, and takes it back when a click in the video has moved it there (the frame has to let go of it
+      // first, or Firefox leaves it there). No event tells of that click in every browser, so while the player is open the
+      // dialog looks. Not after Tab (the player is then worked from the keyboard), not in full screen (there the keys are the
+      // player's), not where no pointer hovers: a touch screen has no Esc to press
+      const player = state.player, frame = player.firstChild;
+      let tabbed = false, watch;
+      const back = () => (frame.blur(), player.focus());
+      const hold = () => document.activeElement === frame && !tabbed && !document.fullscreenElement && matchMedia('(any-hover: hover)').matches && back();
+      player.addEventListener('focus', () => { tabbed = false; watch ||= setInterval(hold, 250); });
+      player.addEventListener('close', () => watch = clearInterval(watch));
+      player.addEventListener('keydown', e => tabbed ||= e.key === 'Tab');
+      document.addEventListener('fullscreenchange', () => player.open && (document.fullscreenElement ? frame.focus() : back()));
       content.classList.add('ready');
       // Layout changed under the browser's initial anchor jump; redo it. Sections off screen stand at an estimated height, so the
       // place moves as the ones around it are drawn: for a few frames, put it back whenever it has moved
