@@ -14,8 +14,12 @@
   lec.py again  <slug> [id ...]             a second look: every scouted recording whose tail (tails.json, after tail.py
                                              has changed) now starts five minutes or more before the start its scout was
                                              sent is queued once more, for the part before that start only (prep takes it
-                                             with the other tails); apply puts the new rows before the first old one. Its
-                                             section stays on the page meanwhile
+                                             with the other tails); apply adds the rows that begin before the old start
+                                             (from there on the first scout's rows stand; what the second scout finds there
+                                             goes to unsure.txt) and may be run again. Its section stays on the page
+                                             meanwhile. A recording whose
+                                             start a lead set in .work/<slug>/hand.json is left alone: a reading outranks
+                                             the tool's guess
   lec.py md     <slug>                      write <slug>.md from every written recording, newest first
   lec.py status <slug>                      counts
 
@@ -109,10 +113,10 @@ if cmd == 'plan':
         if len(sys.argv) > 3: print(vid, r['status'], '|', r['heading'], '|', r['date'], '|', r['title'][:70])
 
 elif cmd == 'again':
-    P, tails = load(PROG), load(f'{D}/tails.json', {})
+    P, tails, hand = load(PROG), load(f'{D}/tails.json', {}), load(f'{W}/hand.json', {})
     for vid, rec in sorted(P['recordings'].items(), key=lambda x: x[1]['order']):
         tl = tails.get(vid)
-        if rec.get('status') not in ('written', 'empty') or not tl or tl['from'] is None or not rec.get('from') or rec.get('to'): continue
+        if rec.get('status') not in ('written', 'empty') or not tl or tl['from'] is None or not rec.get('from') or rec.get('to') or vid in hand: continue
         if tl['from'] > rec['from'] - 300 or sys.argv[3:] and vid not in sys.argv[3:]: continue
         rec.update(again=rec['from'], to=rec['from'] + T.LEAD, status='tail', why=tl['why']); rec['from'] = tl['from']
         print(vid, f"again from {label(rec['from'])} to {label(rec['to'])} | {rec['heading']}")
@@ -252,11 +256,15 @@ elif cmd == 'apply':
             rows.append(r)
         pk = P['packs'][rec['pack']]; part = rec.get('part') or len('\n'.join(f'[{t}] {l}' for t, l in seen(vid, rec)))
         drops, tokens = len(c['dropped']) + sum('drop' in e for e in ed.values()), round(pk['tokens'] * part / pk['chars']) if pk.get('tokens') else None
-        if 'again' in rec:                              # a second look: its rows go before the first old one, the counts add up
-            old = load(f'{W}/rows/{vid}.json', {'rows': []})['rows']; del rec['again'], rec['to']
-            rows = [r for r in rows if r['sec'] < min([x['sec'] for x in old], default=10**9) - 30] + old
-            drops += rec.get('drops') or 0; tokens = (tokens or 0) + (rec.get('tokens') or 0) or None
-        save(f'{W}/rows/{vid}.json', {'id': vid, 'rows': rows, 'format': c['format']})
+        fmt = c['format']
+        if 'again' in rec:                              # a second look: only rows before the old start are new, the counts add up
+            old = load(f'{W}/rows/{vid}.json', {'rows': []})
+            was = rec.setdefault('was', {'secs': [r['sec'] for r in old['rows']], 'drops': rec.get('drops') or 0, 'tokens': rec.get('tokens') or 0})   # kept, so that apply can be run again
+            new = [r for r in rows if r['sec'] < rec['again'] - 1 and r['sec'] not in was['secs']]
+            block += [f"{vid} {r['label']} second look: at or after the old start, left to the first scout :: {r['q']}" for r in rows if r not in new]
+            rows = new + [r for r in old['rows'] if r['sec'] in was['secs']]
+            drops += was['drops']; tokens = (tokens or 0) + was['tokens'] or None; fmt = old.get('format', fmt)
+        save(f'{W}/rows/{vid}.json', {'id': vid, 'rows': rows, 'format': fmt})
         rec.update(status='written' if rows else 'empty', rows=len(rows), answers=sum(bool(r['a']) for r in rows),
                    nulls=sum(not r['a'] for r in rows), drops=drops, tokens=tokens)
     block += [f'note: {n}' for n in E.get('notes', [])]
