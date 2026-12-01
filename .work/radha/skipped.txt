@@ -11,11 +11,7 @@ D_Vx43Ci974 98 min, 0 hits | Человеческая и божественна�
 QUtFDrh03AE 81 min, 1 hits | Гуру: посол духовного мира
 a0iSBMY9YE4 84 min, 0 hits | Милость Гуру: священная ответственность ученика
 
-## no Russian captions (NOCAPS in the worker log): 54
-MM5wnGQQM1c 237 min | 7. Гопалатапани упанишад. Шлоки 7-11
-e2VfEyt9Oqo 206 min | 6. Гопалатапани упанишад. Шлоки 5 и 6
-SVC9DgwtVZw 238 min | 5. Гопалатапани упанишад. Шлока 5
-D3xY8823orw 208 min | 4. Гопалатапани упанишад. Шлоки 3 и 4
+## no Russian captions (NOCAPS in the worker log): 50
 naGsVq0tzZk 231 min | 3. Гопалатапани упанишад. Шлоки 1 и 2.
 aN0q4gZZXJo 229 min | 1. Значение слова "Упанишад"
 Go3x4ysBmQ0 246 min | 2. Гопалатапани упанишад. Мангалачарана.

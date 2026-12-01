@@ -28,14 +28,19 @@
    "date": "17 августа 2026",
    "iso": "2026-08-17",
    "upload": "20260817",
-   "status": "scouting",
+   "status": "written",
    "from": 7706,
    "chars": 50665,
    "why": "phrases",
    "heading": "Гопалатапани упанишад. Шлоки 2.1–3: Сущность акама-бхакти – беспричинная преданность Гопи Кришне, часть 16",
    "batch": "14",
    "pack": "b14-02",
-   "part": 53723
+   "part": 53723,
+   "rows": 10,
+   "answers": 10,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 73266
   },
   "hyBiZKmBY8Q": {
    "order": 2,
@@ -44,14 +49,19 @@
    "date": "22 июля 2026",
    "iso": "2026-07-22",
    "upload": "20260722",
-   "status": "scouting",
+   "status": "written",
    "from": 6840,
    "chars": 74536,
    "why": "hand",
    "heading": "Гопалатапани упанишад. Шлоки 2.1–5: Любовные диалоги трансцендентального Купидона с его преданными, часть 15",
    "batch": "14",
    "pack": "b14-00",
-   "part": 84964
+   "part": 84964,
+   "rows": 18,
+   "answers": 18,
+   "nulls": 0,
+   "drops": 2,
+   "tokens": 136658
   },
   "szHmndBHilQ": {
    "order": 3,
@@ -60,14 +70,19 @@
    "date": "27 июня 2026",
    "iso": "2026-06-27",
    "upload": "20260627",
-   "status": "scouting",
+   "status": "written",
    "from": 8506,
    "chars": 48312,
    "why": "phrases",
    "heading": "Гопалатапани упанишад. Шлоки 41-48: Осознание Шри Кришны как Верховного Господа, часть 14",
    "batch": "14",
    "pack": "b14-02",
-   "part": 50873
+   "part": 50873,
+   "rows": 8,
+   "answers": 8,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 69379
   },
   "rXHo7FMKr-U": {
    "order": 4,
@@ -97,14 +112,19 @@
    "date": "16 июня 2026",
    "iso": "2026-06-16",
    "upload": "20260616",
-   "status": "scouting",
+   "status": "written",
    "from": 8931,
    "chars": 51873,
    "why": "phrases",
    "heading": "Гопалатапани упанишад. Шлоки 34-40: Процесс свадхьяи и 5 составляющих садханы, часть 13",
    "batch": "14",
    "pack": "b14-01",
-   "part": 54856
+   "part": 54856,
+   "rows": 15,
+   "answers": 15,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 81300
   },
   "q4CoRvkVu7Y": {
    "order": 6,
@@ -113,14 +133,19 @@
    "date": "25 мая 2026",
    "iso": "2026-05-25",
    "upload": "20260525",
-   "status": "scouting",
+   "status": "written",
    "from": 8036,
    "chars": 44444,
    "why": "phrases",
    "heading": "Гопалатапани упанишад. Шлоки 27-28: Гопал Мантра как защитное око Господа, часть 12",
    "batch": "14",
    "pack": "b14-03",
-   "part": 46918
+   "part": 46918,
+   "rows": 10,
+   "answers": 10,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 79854
   },
   "cGh4DOvK0UA": {
    "order": 7,
@@ -150,14 +175,19 @@
    "date": "25 апреля 2026",
    "iso": "2026-04-25",
    "upload": "20260425",
-   "status": "scouting",
+   "status": "written",
    "from": 8538,
    "chars": 45352,
    "why": "phrases",
    "heading": "Гопалатапани упанишад. Шлоки 16-21: Как Господь открывает Себя Своим преданным, часть 10",
    "batch": "14",
    "pack": "b14-03",
-   "part": 48191
+   "part": 48191,
+   "rows": 17,
+   "answers": 16,
+   "nulls": 1,
+   "drops": 0,
+   "tokens": 82020
   },
   "GHiblh2bgq0": {
    "order": 9,
@@ -229,14 +259,19 @@
    "date": "3 апреля 2026",
    "iso": "2026-04-03",
    "upload": "20260403",
-   "status": "scouting",
+   "status": "written",
    "from": 7355,
    "chars": 60330,
    "why": "phrases",
    "heading": "Гопалатапани упанишад. Шлока 15: Сильное желание, рати, достичь Господа, часть 9",
    "batch": "14",
    "pack": "b14-01",
-   "part": 64065
+   "part": 64065,
+   "rows": 17,
+   "answers": 17,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 94949
   },
   "uE9YCF8yJLE": {
    "order": 13,
@@ -342,11 +377,19 @@
    "date": "16 января 2026",
    "iso": "2026-01-16",
    "upload": "20260116",
-   "status": "nocaps",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Гопалатапани упанишад. Шлоки 7-11, часть 7"
+   "status": "written",
+   "from": 7620,
+   "chars": 24695,
+   "why": "hand",
+   "heading": "Гопалатапани упанишад. Шлоки 7-11, часть 7",
+   "batch": "15",
+   "pack": "b15-00",
+   "part": 58310,
+   "rows": 9,
+   "answers": 9,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 78343
   },
   "e2VfEyt9Oqo": {
    "order": 19,
@@ -355,11 +398,19 @@
    "date": "10 января 2026",
    "iso": "2026-01-10",
    "upload": "20260110",
-   "status": "nocaps",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Гопалатапани упанишад. Шлоки 5 и 6, часть 6"
+   "status": "written",
+   "from": 6279,
+   "chars": 46194,
+   "why": "phrases",
+   "heading": "Гопалатапани упанишад. Шлоки 5 и 6, часть 6",
+   "batch": "15",
+   "pack": "b15-00",
+   "part": 48688,
+   "rows": 11,
+   "answers": 11,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 65415
   },
   "SVC9DgwtVZw": {
    "order": 20,
@@ -368,11 +419,19 @@
    "date": "10 января 2026",
    "iso": "2026-01-10",
    "upload": "20260110",
-   "status": "nocaps",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Гопалатапани упанишад. Шлока 5, часть 5"
+   "status": "written",
+   "from": 8690,
+   "chars": 94808,
+   "why": "hand",
+   "heading": "Гопалатапани упанишад. Шлока 5, часть 5",
+   "batch": "15",
+   "pack": "b15-01",
+   "part": 41735,
+   "rows": 10,
+   "answers": 10,
+   "nulls": 0,
+   "drops": 1,
+   "tokens": 62806
   },
   "ndwMchjRhYs": {
    "order": 21,
@@ -402,11 +461,19 @@
    "date": "5 декабря 2025",
    "iso": "2025-12-05",
    "upload": "20251205",
-   "status": "nocaps",
-   "from": null,
-   "chars": null,
-   "why": null,
-   "heading": "Гопалатапани упанишад. Шлоки 3 и 4, часть 4"
+   "status": "written",
+   "from": 6890,
+   "chars": 40376,
+   "why": "phrases",
+   "heading": "Гопалатапани упанишад. Шлоки 3 и 4, часть 4",
+   "batch": "15",
+   "pack": "b15-01",
+   "part": 42863,
+   "rows": 9,
+   "answers": 9,
+   "nulls": 0,
+   "drops": 0,
+   "tokens": 64503
   },
   "naGsVq0tzZk": {
    "order": 23,
@@ -3357,6 +3424,28 @@
    ],
    "chars": 95109,
    "tokens": 161874
+  },
+  "b15-00": {
+   "batch": "15",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/radha/scout/b15-00.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/radha/out/b15-00.json",
+   "ids": [
+    "MM5wnGQQM1c",
+    "e2VfEyt9Oqo"
+   ],
+   "chars": 106998,
+   "tokens": 143758
+  },
+  "b15-01": {
+   "batch": "15",
+   "file": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/radha/scout/b15-01.txt",
+   "out": "/private/tmp/claude-501/-Users-div-projects--krishnized-questions/1ab19f00-ed2c-4aef-be08-f4b9275be76b/scratchpad/radha/out/b15-01.json",
+   "ids": [
+    "SVC9DgwtVZw",
+    "D3xY8823orw"
+   ],
+   "chars": 84598,
+   "tokens": 127309
   }
  }
 }
