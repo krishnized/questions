@@ -21,6 +21,8 @@ PAGES = [('prabhupada.md', 'Шрила Прабхупада', True), ('vrajendra
          ('vatsala.md', 'Ватсала дас', False), ('radha.md', 'Радха Говинда дас', False), ('sarvagya.md', 'Сарвагья дас', False),
          ('lakshmi.md', 'Лакшми Нараяна', False), ('adi.md', 'Ади Пуруша дас', False), ('brijabasi.md', 'Бриджабаси дас', False)]
 # A page joins when it is published: a question must not cite a page the site does not have
+# what search engines and chats show under the page's name
+DESC = 'Сто вопросов, которые слушатели чаще всего задают вайшнавским наставникам, и как на каждый отвечают разные наставники.'
 MONTHS = 'января февраля марта апреля мая июня июля августа сентября октября ноября декабря'.split()
 
 HEAD = re.compile(r'^## \[([^\]]+)\]\([^)]*\)(?: (\d{1,2}) ([а-я]+) (\d{4}))?')
@@ -112,7 +114,7 @@ def page(qs):
             body.append(f'> {quotes[ref]["text"]}\n>\n> {book} [{verse}]({quotes[ref]["url"]})\n')
         for r in q['rows']: body += [f'{r["head"]} — _{r["src"]}_: {r["text"]}'] + ([r['answer']] if r['answer'] else [])
         body.append('\n')
-    return '\n'.join(['---', 'title: Частые вопросы', 'questions:', *front, '---', '', *body]).rstrip('\n') + '\n'
+    return '\n'.join(['---', 'title: Частые вопросы', f'description: {DESC}', 'questions:', *front, '---', '', *body]).rstrip('\n') + '\n'
 
 
 def recording(key):

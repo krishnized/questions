@@ -1,10 +1,64 @@
+{%- comment -%} The first line: pages with `lead: true` and the pinned one. The others open under «Другие авторы». {%- endcomment -%}
+{%- assign line1 = "" -%}{%- assign line2 = "" -%}{%- assign n2 = 0 -%}{%- assign total = 0 -%}
+{%- capture nl %}
+{% endcapture -%}
+{%- assign h2 = nl | append: "## " -%}
+{%- assign authors = site.pages | where_exp: "p", "p.author" | sort: "author" -%}
+{%- comment -%} Order: a page with `pin: true` first, then by seniority (`since`, the year of his initiation: the earliest first), then by the number of questions. A key is "pin, 3000 − since, count, index". {%- endcomment -%}
+{%- assign keys = "" | split: "" -%}
+{%- for p in authors -%}
+  {%- assign body = p.content | prepend: nl -%}
+  {%- assign md = body | split: "* [" | size | minus: 1 -%}
+  {%- assign n = body | split: '<li><a href="http' | size | minus: 1 | plus: md -%}
+  {%- assign total = total | plus: n -%}
+  {%- assign key = n | prepend: "0000000" | slice: -7, 7 -%}
+  {%- assign senior = "0000" -%}{%- if p.since -%}{%- assign senior = 3000 | minus: p.since | prepend: "0000" | slice: -4, 4 -%}{%- endif -%}
+  {%- assign key = key | prepend: senior -%}
+  {%- if p.pin -%}{%- assign key = key | prepend: "1" -%}{%- else -%}{%- assign key = key | prepend: "0" -%}{%- endif -%}
+  {%- assign key = key | append: "|" | append: forloop.index0 -%}
+  {%- assign keys = keys | push: key -%}
+{%- endfor -%}
+{%- assign keys = keys | sort | reverse -%}
+{%- for key in keys -%}
+  {%- assign i = key | split: "|" | last | plus: 0 -%}
+  {%- assign p = authors[i] -%}
+  {%- comment -%}
+    A page's content is raw markdown or rendered HTML depending on build order; count both forms.
+    Videos are h2 sections, questions are list items opening with a timecode link.
+  {%- endcomment -%}
+  {%- assign body = p.content | prepend: nl -%}
+  {%- assign md = body | split: h2 | size | minus: 1 -%}
+  {%- assign videos = body | split: "<h2" | size | minus: 1 | plus: md -%}
+  {%- assign md = body | split: "* [" | size | minus: 1 -%}
+  {%- assign n = body | split: '<li><a href="http' | size | minus: 1 | plus: md -%}
+  {%- assign m10 = n | modulo: 10 -%}{%- assign m100 = n | modulo: 100 -%}
+  {%- if m100 >= 11 and m100 <= 14 -%}{%- assign word = "вопросов" -%}
+  {%- elsif m10 == 1 -%}{%- assign word = "вопрос" -%}
+  {%- elsif m10 >= 2 and m10 <= 4 -%}{%- assign word = "вопроса" -%}
+  {%- else -%}{%- assign word = "вопросов" -%}{%- endif -%}
+  {%- if n >= 1000 -%}
+    {%- assign rest = n | modulo: 1000 | prepend: "00" | slice: -3, 3 -%}
+    {%- capture n %}{{ n | divided_by: 1000 }}&#8239;{{ rest }}{% endcapture -%}
+  {%- endif %}
+  {%- capture item %}
+  <li><a href="{{ p.url | remove_first: '/' | remove: '.html' }}">
+    {% if p.avatar %}<img class="avatar" src="{{ p.avatar }}" alt="">{% else %}<span class="avatar" aria-hidden="true">{{ p.author | slice: 0 }}</span>{% endif %}
+    <span><span class="name">{{ p.author }}</span>{% if p.aka %}<span class="aka">{{ p.aka }}</span>{% endif %}</span>
+    <span class="count">{{ videos }} {{ p.units | default: "видео" }}, {{ n }} {{ word }}</span>
+  </a></li>
+  {%- endcapture -%}
+  {%- if p.lead or p.pin -%}{%- assign line1 = line1 | append: item -%}
+  {%- else -%}{%- assign line2 = line2 | append: item -%}{%- assign n2 = n2 | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
 <!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }}</title>
-  <meta name="description" content="Ответы наставников на вопросы слушателей.">
+  {%- capture head_title %}{{ page.title }}: {{ site.tagline }}{% endcapture -%}
+  {%- assign rest = total | modulo: 1000 | prepend: "00" | slice: -3, 3 -%}
+  {%- capture head_desc %}Вайшнавские наставники отвечают на вопросы слушателей о сознании Кришны и бхакти-йоге. Вопросов: {{ total | divided_by: 1000 }} {{ rest }}, к каждому краткий ответ и ссылка на то место записи, где он дан.{% endcapture %}
+{% include meta.html %}
   <style>
     :root {
       --blue: #2557d6;
@@ -105,57 +159,6 @@
       <output></output>
     </label>
     <div class="hits" hidden></div>
-    {%- comment -%} The first line: pages with `lead: true` and the pinned one. The others open under «Другие авторы». {%- endcomment -%}
-    {%- assign line1 = "" -%}{%- assign line2 = "" -%}{%- assign n2 = 0 -%}
-    {%- capture nl %}
-{% endcapture -%}
-    {%- assign h2 = nl | append: "## " -%}
-    {%- assign authors = site.pages | where_exp: "p", "p.author" | sort: "author" -%}
-    {%- comment -%} Order: a page with `pin: true` first, then by seniority (`since`, the year of his initiation: the earliest first), then by the number of questions. A key is "pin, 3000 − since, count, index". {%- endcomment -%}
-    {%- assign keys = "" | split: "" -%}
-    {%- for p in authors -%}
-      {%- assign body = p.content | prepend: nl -%}
-      {%- assign md = body | split: "* [" | size | minus: 1 -%}
-      {%- assign n = body | split: '<li><a href="http' | size | minus: 1 | plus: md -%}
-      {%- assign key = n | prepend: "0000000" | slice: -7, 7 -%}
-      {%- assign senior = "0000" -%}{%- if p.since -%}{%- assign senior = 3000 | minus: p.since | prepend: "0000" | slice: -4, 4 -%}{%- endif -%}
-      {%- assign key = key | prepend: senior -%}
-      {%- if p.pin -%}{%- assign key = key | prepend: "1" -%}{%- else -%}{%- assign key = key | prepend: "0" -%}{%- endif -%}
-      {%- assign key = key | append: "|" | append: forloop.index0 -%}
-      {%- assign keys = keys | push: key -%}
-    {%- endfor -%}
-    {%- assign keys = keys | sort | reverse -%}
-    {%- for key in keys -%}
-      {%- assign i = key | split: "|" | last | plus: 0 -%}
-      {%- assign p = authors[i] -%}
-      {%- comment -%}
-        A page's content is raw markdown or rendered HTML depending on build order; count both forms.
-        Videos are h2 sections, questions are list items opening with a timecode link.
-      {%- endcomment -%}
-      {%- assign body = p.content | prepend: nl -%}
-      {%- assign md = body | split: h2 | size | minus: 1 -%}
-      {%- assign videos = body | split: "<h2" | size | minus: 1 | plus: md -%}
-      {%- assign md = body | split: "* [" | size | minus: 1 -%}
-      {%- assign n = body | split: '<li><a href="http' | size | minus: 1 | plus: md -%}
-      {%- assign m10 = n | modulo: 10 -%}{%- assign m100 = n | modulo: 100 -%}
-      {%- if m100 >= 11 and m100 <= 14 -%}{%- assign word = "вопросов" -%}
-      {%- elsif m10 == 1 -%}{%- assign word = "вопрос" -%}
-      {%- elsif m10 >= 2 and m10 <= 4 -%}{%- assign word = "вопроса" -%}
-      {%- else -%}{%- assign word = "вопросов" -%}{%- endif -%}
-      {%- if n >= 1000 -%}
-        {%- assign rest = n | modulo: 1000 | prepend: "00" | slice: -3, 3 -%}
-        {%- capture n %}{{ n | divided_by: 1000 }}&#8239;{{ rest }}{% endcapture -%}
-      {%- endif %}
-      {%- capture item %}
-      <li><a href="{{ p.url | remove_first: '/' | remove: '.html' }}">
-        {% if p.avatar %}<img class="avatar" src="{{ p.avatar }}" alt="">{% else %}<span class="avatar" aria-hidden="true">{{ p.author | slice: 0 }}</span>{% endif %}
-        <span><span class="name">{{ p.author }}</span>{% if p.aka %}<span class="aka">{{ p.aka }}</span>{% endif %}</span>
-        <span class="count">{{ videos }} {{ p.units | default: "видео" }}, {{ n }} {{ word }}</span>
-      </a></li>
-      {%- endcapture -%}
-      {%- if p.lead or p.pin -%}{%- assign line1 = line1 | append: item -%}
-      {%- else -%}{%- assign line2 = line2 | append: item -%}{%- assign n2 = n2 | plus: 1 -%}{%- endif -%}
-    {%- endfor %}
     <ul>{{ line1 }}
     </ul>
     {%- if n2 > 0 %}
@@ -183,7 +186,7 @@
   <a class="om" href="https://krishnized.com/">ॐ</a>
   <script type="module">
     const main = document.querySelector('main'), box = document.querySelector('.search'), input = box.querySelector('input'), out = box.querySelector('output'), hits = document.querySelector('.hits');
-    const norm = s => s.toLowerCase().replace(/ё/g, 'е').replace(/\s+/g, ' ');
+{% include words.js %}
     const el = (tag, cls, text = '') => Object.assign(document.createElement(tag), { className: cls, textContent: text });
     const plural = n => { const d = n % 10, h = n % 100; return d === 1 && h !== 11 ? 'вопрос' : d >= 2 && d <= 4 && (h < 12 || h > 14) ? 'вопроса' : 'вопросов'; };
     const PER = 5;        // rows shown per lecturer; the rest are one click away on his own page
@@ -204,7 +207,9 @@
       const first = [...c.childNodes].find(n => n.nodeType !== 3 || n.data.trim());
       const who = first?.tagName === 'EM' ? (first.remove(), first.textContent.trim()) : '';
       const q = c.textContent.replace(/^\s*:\s*/, '').replace(/\s+/g, ' ').trim();
-      return { label: time.textContent.trim(), href: time.getAttribute('href'), q, who, ans, tags, sec, hay: norm([q, who, ans, sec, ...tags].join(' ')), tagHay: tags.map(norm) };
+      const hay = norm([q, who, ans, sec, ...tags].join(' '));
+      learn(hay);
+      return { label: time.textContent.trim(), href: time.getAttribute('href'), q, who, ans, tags, sec, hay, tagHay: tags.map(norm) };
     };
     const load = async a => {
       const doc = new DOMParser().parseFromString(await (await fetch(a.href + '.html')).text(), 'text/html');
@@ -218,22 +223,20 @@
     let loading;
     const ready = () => loading ??= Promise.all(authors.map(a => load(a).then(() => show(), () => { a.rows = []; a.failed = true; show(); })));
 
-    // "#Тег" filters by tag (exact, else by prefix); anything else is plain text
-    const matcher = q => q.startsWith('#') ? (t => r => r.tagHay.some(x => x === t) || r.tagHay.some(x => x.startsWith(t)))(q.slice(1)) : r => r.hay.includes(q);
-    const marked = (text, q) => {
-      const p = el('span', ''), t = norm(text);
-      if (!q || q.startsWith('#') || t.length !== text.length) return p.textContent = text, p;
-      let i = 0;
-      for (let j = t.indexOf(q); j >= 0; j = t.indexOf(q, i)) { p.append(text.slice(i, j), el('mark', '', text.slice(j, j + q.length))); i = j + q.length; }
+    // "#Тег" filters by tag (exact, else by prefix); anything else is a search by words
+    const matcher = (q, ts) => ts ? r => hit(ts, r.hay) : (t => r => r.tagHay.some(x => x === t) || r.tagHay.some(x => x.startsWith(t)))(q.slice(1));
+    const marked = (text, ts) => {
+      const p = el('span', ''); let i = 0;
+      for (const [a, b] of ts ? spots(text, ts) : []) { if (a < i) continue; p.append(text.slice(i, a), el('mark', '', text.slice(a, b))); i = b; }
       p.append(text.slice(i));
       return p;
     };
     // A row as shown on this page: time, question, who and where, answer in brief
-    const item = (r, q = '') => {
+    const item = (r, ts) => {
       const li = el('li', ''), t = el('a', 'time', r.label), d = el('div', ''); t.href = r.href;
-      d.appendChild(el('p', 'text')).append(marked(r.q, q));
+      d.appendChild(el('p', 'text')).append(marked(r.q, ts));
       d.append(el('p', 'who', [r.who && '— ' + r.who, r.sec].filter(Boolean).join(', ')));
-      if (r.ans) d.appendChild(el('p', 'ans')).append(marked(r.ans, q));
+      if (r.ans) d.appendChild(el('p', 'ans')).append(marked(r.ans, ts));
       li.append(t, d);
       return li;
     };
@@ -242,16 +245,16 @@
       main.classList.toggle('searching', q.length > 1);
       hits.hidden = q.length < 2; out.textContent = '';
       if (q.length < 2) return;
-      const hit = matcher(q); let total = 0;
+      const ts = q.startsWith('#') ? null : terms(q), match = matcher(q, ts); let total = 0;
       hits.replaceChildren();
       for (const a of authors) {
         if (!a.rows) continue;
-        const found = a.rows.filter(hit); total += found.length;
+        const found = a.rows.filter(match); total += found.length;
         if (!found.length) continue;
         const h = el('h3', ''), link = el('a', '', a.name); link.href = a.href + '?q=' + encodeURIComponent(input.value.trim());
         h.append(link, el('span', '', found.length + ' ' + plural(found.length)));
         const ol = el('ol', 'rows');
-        for (const r of found.slice(0, PER)) ol.append(item(r, q));
+        for (const r of found.slice(0, PER)) ol.append(item(r, ts));
         hits.append(h, ol);
         if (found.length > PER) { const m = el('a', 'more', `Все ${found.length} у автора →`); m.href = link.href; hits.append(m); }
       }

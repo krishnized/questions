@@ -1,0 +1,16 @@
+  {%- comment -%} What search engines and chats read of a page: `head_title` and `head_desc` are set by the layout. The address
+  is the one without `.html`, which the site's own links use. {%- endcomment -%}
+  {%- capture here %}{{ site.url }}{{ site.baseurl }}{{ page.url | remove: ".html" }}{% endcapture %}
+  <title>{{ head_title | strip }}</title>
+  <meta name="description" content="{{ head_desc | strip | escape }}">
+  <link rel="canonical" href="{{ here }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="{{ head_title | strip | escape }}">
+  <meta property="og:description" content="{{ head_desc | strip | escape }}">
+  <meta property="og:url" content="{{ here }}">
+  {%- if page.avatar %}
+  <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/{{ page.avatar }}">
+  {%- endif %}
+  <meta name="twitter:card" content="summary">

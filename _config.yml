@@ -1,3 +1,9 @@
+# Where the site lives and what it is: canonical addresses, the sitemap and the cards that chats show for a link are built from these
+url: https://krishnized.com
+baseurl: /questions
+title: Вопросы и ответы
+tagline: вайшнавские наставники о сознании Кришны и бхакти-йоге
+
 plugins:
   - jekyll-optional-front-matter
 

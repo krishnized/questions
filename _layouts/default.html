@@ -3,7 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }}{% if page.author %}, {{ page.author }}{% endif %}</title>
+  {%- comment -%} A lecturer's page is named by him, with the civil name people search by; its description counts what is on it. {%- endcomment -%}
+  {%- if page.author -%}
+    {%- capture who %}{{ page.author }}{% if page.aka %} ({{ page.aka }}){% endif %}{% endcapture -%}
+    {%- assign rows = content | split: '<li><a href="http' | size | minus: 1 -%}
+    {%- assign units = content | split: "<h2" | size | minus: 1 -%}
+    {%- if rows >= 1000 %}{% assign rest = rows | modulo: 1000 | prepend: "00" | slice: -3, 3 %}{% capture rows %}{{ rows | divided_by: 1000 }} {{ rest }}{% endcapture %}{% endif -%}
+    {%- capture head_title %}{{ who }}: {{ page.title | downcase }}{% endcapture -%}
+    {%- capture head_desc %}{{ who }} отвечает на вопросы. Вопросов: {{ rows }}, {{ page.units | default: "видео" }}: {{ units }}. К каждому краткий ответ и ссылка на то место, где он дан.{% endcapture -%}
+  {%- else -%}
+    {%- capture head_title %}{{ page.title }}: {{ site.tagline }}{% endcapture -%}
+    {%- assign head_desc = page.description | default: site.tagline -%}
+  {%- endif %}
+{% include meta.html %}
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/sprae@13/dist/sprae.js">
   {% if page.avatar %}<link rel="icon" href="{{ page.avatar }}">{% endif %}
   <script>document.documentElement.className = 'js'</script>
   <style>
@@ -210,7 +223,7 @@
     import sprae from 'https://cdn.jsdelivr.net/npm/sprae@13/dist/sprae.js';
 
     const content = document.querySelector('.content');
-    const norm = s => s.toLowerCase().replace(/ё/g, 'е');
+{% include words.js %}
     const el = (tag, cls, text = '') => Object.assign(document.createElement(tag), { className: cls, textContent: text });
 
     // Section ids used to carry an "s-" prefix; keep old links working
@@ -313,11 +326,15 @@
     });
     const tagSet = new Set(rows.flatMap(r => r.tags)), whoSet = new Set(rows.map(r => r.who));
     const asTag = q => (q = q.trim(), q.startsWith('#') && tagSet.has(norm(q.slice(1))) ? q : '');
-    // "#Tag" filters by tag, "@Имя" by the name under the question (exact when it exists, else by prefix); anything else is plain text search
+    // The rows' words are gathered on the first search, not while the page loads
+    let read = false;
+    const asked = q => { if (!read) { for (const r of rows) learn(r.hay); read = true; } return terms(q); };
+    // "#Tag" filters by tag, "@Имя" by the name under the question (exact when it exists, else by prefix); anything else is a search by words
     const matcher = q => {
       q = norm(q.trim());
+      if (!q) return () => true;
       if (q.startsWith('@')) { const who = q.slice(1), exact = who && whoSet.has(who); return r => exact ? r.who === who : r.who.startsWith(who); }
-      if (!q.startsWith('#')) return r => r.hay.includes(q);
+      if (!q.startsWith('#')) { const ts = asked(q); return r => hit(ts, r.hay); }
       const tag = q.slice(1), exact = tagSet.has(tag);
       return r => r.tags.some(t => exact ? t === tag : t.startsWith(tag));
     };
@@ -393,11 +410,11 @@
         hl.clear();
         q = norm(q.trim());
         if (!q) return;
-        const hit = matcher(q);
+        const match = matcher(q), ts = /^[#@]/.test(q) ? null : asked(q);
         for (const r of rows) {
-          if (!hit(r)) continue;
+          if (!match(r)) continue;
           if (q.startsWith('#')) {
-            for (const a of r.li.querySelectorAll('.tags a')) if (hit({ tags: [norm(a.textContent)] })) hl.add(range(a.firstChild, 0, a.firstChild.length));
+            for (const a of r.li.querySelectorAll('.tags a')) if (match({ tags: [norm(a.textContent)] })) hl.add(range(a.firstChild, 0, a.firstChild.length));
             continue;
           }
           if (q.startsWith('@')) {
@@ -406,11 +423,7 @@
             continue;
           }
           const walker = document.createTreeWalker(r.li, NodeFilter.SHOW_TEXT);
-          for (let n; n = walker.nextNode();) {
-            const t = norm(n.data);
-            if (t.length !== n.data.length) continue;
-            for (let i = t.indexOf(q); i >= 0; i = t.indexOf(q, i + q.length)) hl.add(range(n, i, i + q.length));
-          }
+          for (let n; n = walker.nextNode();) for (const [a, b] of spots(n.data, ts)) hl.add(range(n, a, b));
         }
       },
 
