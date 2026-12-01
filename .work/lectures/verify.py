@@ -31,8 +31,8 @@ def iso(d):
 def caps(vid):
     f = (glob.glob(f'{S}/{SLUG}/subs/{vid}*.json3') or [None])[0]
     if not f: return None
-    return [(e['tStartMs'] / 1000, ''.join(s.get('utf8', '') for s in e.get('segs', []))) for e in json.load(open(f, encoding='utf-8'))['events']
-            if ''.join(s.get('utf8', '') for s in e.get('segs', [])).strip()]
+    line = lambda e: ' '.join(w for s in e.get('segs', []) if (w := s.get('utf8', '').strip()))   # YouTube's words carry a leading space, Whisper's (asr.py) none
+    return [(e['tStartMs'] / 1000, line(e)) for e in json.load(open(f, encoding='utf-8'))['events'] if line(e)]
 
 
 bad, low, alow, qlen, alen, seen = [], [], [], [], [], set()
