@@ -188,6 +188,11 @@
  ],
  "dropped": [
   {
+   "t": 3342,
+   "why": "host announces a chat question about obstacles; the text ends before it is read or answered",
+   "by": "scout"
+  },
+  {
    "t": 6612,
    "why": "Possible hall interjection about being late with a good reason, may be his own imagined objection; speaker unclear.",
    "by": "scout"

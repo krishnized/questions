@@ -581,3 +581,80 @@ DtOr26xT0WE 30:55 lead: note: «как передать» inferred from his repl
 note: b21: 8fgybt_0cc0 5235 kept only the asker's second question (pollution); the first (astrologers) had its object inferred from his reply. RNiSJ1r-s4g 5652 null: he declines (not his field, decide yourself) and jokes about bribes.
 note: b21: NTBed78dqdc is a host-led interview (Михаил Мед): the host's short questions kept as rows, as with the other host-led interviews; the scout marked them source 'read'.
 note: b21, after export: NTBed78dqdc is the 2024 interview, a section of cccp.md kept by hand outside .work/cccp/progress.json (26 rows from audio). The first export of batch 21 put it in cccp's progress and md.py replaced those 26 rows with the scout's 19: my error. Restored from cccp.before-L21.md and progress.before-L21.json, the rows file .work/cccp/rows/NTBed78dqdc.json removed, NTBed78dqdc set to 'duplicate' here, batch 21 exported again without it (the section is identical to cccp.before-L20.md). export.py now refuses such a recording, and 'dups' marks it duplicate. Its scouted rows stay in .work/cccpl/rows/NTBed78dqdc.json, unused.
+## batch 22
+_WCN5LQGuN8 53:52 scout: Exchange on the name Gadadhara after the protective prayers; speakers unclear, reads as his own explanation with listeners' interjections
+_WCN5LQGuN8 55:10 scout: 'What is the main choice?' is met with 'не знаю' by an unclear speaker, then his talk on hypocrisy; asker and question too garbled
+_WCN5LQGuN8 1:23:49 scout: Question about memorising verses is not audible; only his answer (a verse sticks after being used in preaching) is heard
+_WCN5LQGuN8 1:25:50 scout: His remarks that Krishna consciousness does not depend on conditions; any prompting question is not audible
+_WCN5LQGuN8 1:01:48 lead: question too garbled to restate: Gadadhara read from «год от кары», the rest broken :: В традиции имя даётся по качествам. Значит ли, что имя Гададхара отражает его внутреннюю энергию и настроение?
+gjJOzbE3-Us 1:49:16 scout: 'How to stop human activity... can a train be stopped by hand?' may be his own objection and reply or a listener's question; cannot tell who speaks
+gjJOzbE3-Us 2:13:30 scout: 'Can we conclude we should discuss with devotees?' may be his own summing-up or a listener's question; speaker unclear
+SbPbqSAMZEo 1:37:53 scout: an asker describes the sankirtana marathon and determination, but no question is audible; he answers that they already know what determination is
+cz3Cp4VfEjA 16:09 scout: asker's words are cut off (only 'услышать что' is audible); he replies about hearing Krishna from anywhere but the question itself cannot be recovered
+cz3Cp4VfEjA 35:04 scout: question is voiced in the third person ('спрашивает ...') and answered from Bhagavatam canto 11; cannot tell whether an audience member asked or he poses it himself
+cz3Cp4VfEjA 56:34 scout: asker speaks of presenting Krishna consciousness attractively but the actual question is garbled and cannot be made out
+cz3Cp4VfEjA 49:27 lead: question reconstructed from garbled words (scout note) :: Вы говорили про привязанности. Как их отпускать на практике?
+M5DdiEVY-do 1:19:58 scout: He tells someone to wait and answers about the Lord's forms and attributes (Akrura's view), but the asker's question is not in the captions.
+7mEauO6H6Mo 1:07:46 lead: whom the forms were shown to («ему») comes only from his answer :: Господь ведь сам всё знает. Зачем же ему были показаны разные формы Господа Чайтаньи?
+NwmOvGG7DRw 47:25 scout: Asker's question after 'нужно до третьей песни читать' is not audible; only a confirming answer about initiation and the first cantos is heard
+NwmOvGG7DRw 51:50 scout: Asker praises the spread of the Gita and asks something beginning 'Почему'; the question itself is not recoverable, his answer is a story about a book distributor
+NwmOvGG7DRw 1:13:12 scout: Question not audible; only fragments precede his long talk on breaking speculative thoughts and the school-taught theories
+NwmOvGG7DRw 53:28 lead: the question breaks off («Как Преда…»); «кризис» and «кармические реакции» come from his reply :: Когда по ситуации приходят кармические реакции и наступает какой-то кризис, как преданному с этим быть?
+H0ZeTDDCNaA 1:04:02 lead: whom the question is about is garbled («они»); cannot be restated without his answer :: Говорят, что мгновение или какой-то момент тянется для них очень долго. Как же они могут считывать время?
+hSl_Z6_Q1Vg 1:49:03 scout: text opens mid-turn on Prahlada's childlike psychology; cannot tell whether it is an asker's remark or his own talk, and no clear question
+SoZ5xkXUpnE 1:23:59 scout: the asker's question about the blessings of Brahma to Hiranyakashipu is not audible; only his reply (that the text gives a short account) is
+hvBpX9ayt7U 2:09:33 scout: 'Почему Санатана Госвами подчёркивает именно Джаганнатху?' and 'почему Господь Чайтанья так привлечён Джаганнатхой?' have no greeting or handover and read as his own rhetorical questions and answers
+QsLM8qOtrH8 48:50 scout: asker's question about seeing faults in others is cut and garbled (what the Lord shows: мои добру ни...); his reply was that seeing faults is no problem, enjoying them and placing oneself above is the anartha
+dGLzcfDsE04 1:00:11 lead: whom Lord Chaitanya was to meet is garbled; the question cannot be restated :: Нужна ли была такая дипломатия, чтобы Господь Чайтанья всё-таки встретился?
+SsyuSFAOAfU 1:32:40 scout: Remark on standing and sitting at arati and the Narasimha prayer, a question he asks and answers himself; no audible asker
+SsyuSFAOAfU 53:49 lead: question rebuilt from two fragments (scout note); the answer is a joke about a tail :: Ум приписывает успехи своим заслугам и распускается. Помогите окончательно от этого избавиться?
+note: SbPbqSAMZEo 4297: the clause about no leader nearby was his restatement, cut from q. SbPbqSAMZEo 3819 null: only the image of a road sign on the way. 4-V853K4zsU 2659 null: the Prahlada-Nrisimha story, not which prayer; last clause garbled. NehTbVrG4DY 5643 and _WCN5LQGuN8 3378: clauses not in the captions cut.
+## batch 23
+o3_0GVZJXUU 53:25 scout: Host thanks co-presenter Vasusheshka for his inspiration and asks him how to submit to imperfect leaders; Vasusheshka answers, not the lecturer
+o3_0GVZJXUU 55:07 scout: Valmiki, joining by link, greets and asks 'Maharaj, is freedom felt?' as a greeting; unclear if meant for the lecturer, no answer in the stretch
+_R8_HaIubos 1:13:09 second look: at or after the old start, left to the first scout :: Говорят, Кришна самый любящий, но может довести до ручки. В чём это противоречие и кого Он может довести до ручки?
+Sx7RseC0ITY 51:34 scout: Asker tells a dream and asks to be accepted as a disciple: a request, no question; he replies briefly (teacher chooses, keep chanting Hare Krishna).
+Sx7RseC0ITY 55:05 second look: at or after the old start, left to the first scout :: Как быть, если у меня есть вкус к маха-мантре, а к гаятри-мантре вот уже 4 года я ничего не чувствую?
+PEDuLNvv4mQ 1:57:50 scout: Unclear whether an asker recalls the Shrivasa and Narasimha story or he opens it himself; no real question is put to him and he goes on to tell the story.
+PEDuLNvv4mQ 1:53:26 lead: the person in the question is garbled; cannot be restated :: Почему Господь Чайтанья, говоря о цели Своего воплощения, открыл её именно этому человеку? Почему Он решил поделиться ею именно в таком разговоре?
+PEDuLNvv4mQ 1:59:48 second look: at or after the old start, left to the first scout :: Откуда стих, где цель в этом воплощении истребить демонов, после чего проповедовать учение о преданном служении? Где Господь Чайтанья истребляет именно демонов и кто произносит этот стих?
+JjnX2vZRU8A 1:07:08 scout: closing question of a co-presenter's own speech (what must we do to help society heal); her turn begins before the text; he only answers it in passing
+qrWT0fr1Zf4 1:42:27 lead: who is huge is garbled; null answer («есть секреты») :: Колесница проехала огромное расстояние до храма за несколько минут. А Господь огромного роста: как Он на ней катался?
+2z2HGZeDfY4 49:58 scout: host asks another senior devotee for his experience of delegating; the answer comes from that devotee, who refers to him in the third person
+2z2HGZeDfY4 59:03 scout: audience question about younger devotees is cut off at the end of the text, no answer in the stretch
+QhGGcJ88Nko 37:53 scout: Asker thanks him and announces a question about establishing oneself on the spiritual path, but the stretch ends before it is stated.
+QhGGcJ88Nko 14:39 lead: no question asked: q read from the asker's view (scout note) :: Как поддерживать решимость, если она бывает и пропадает, стоит что-то отвлечь? Мне кажется, нужна чёткая цель, например вести людей к Богу.
+QhGGcJ88Nko 20:11 lead: question reconstructed from run-on words (scout note) :: Преданные, давно практиковавшие, бросают практику, перестав верить, что дойдут до конца. Если решимость идёт из садханы, почему одни уходят, а другие продолжают?
+QhGGcJ88Nko 33:09 lead: cannot tell whether «если мы общаемся с теми, у кого есть решимость» is the asker answering herself or him :: Передаётся ли решимость как благословение, можно ли её получить?
+QhGGcJ88Nko 36:35 second look: at or after the old start, left to the first scout :: Идеи появляются постоянно, но через несколько недель энтузиазма к ним нет, и я не начинаю ничего. Что посоветуете?
+_fdA92VgPVQ 55:42 scout: host announces a chat question about obstacles; the text ends before it is read or answered
+qQyI03dFlMk 1:19:24 scout: Short exchange about who 'was with a golden stick in the beginning'; cannot tell if the question comes from the audience or is his own recap
+qQyI03dFlMk 1:37:28 scout: Question about japa rounds carried over as a debt begins at the very end of the stretch and is cut off before it is asked or answered
+qQyI03dFlMk 1:36:04 second look: at or after the old start, left to the first scout :: Раньше идея экологии, природных продуктов была у меня гораздо сильнее, а теперь ушла. Как это совместить?
+JQ-J0QJIHTs 29:51 lead: the object of the asker's phrase taken from the next question (scout note) :: В десятой песне сказано, что мальчики-пастушки, совершив множество благочестивых поступков, попали в игры Кришны. Но разве не только Господь Чайтанья даёт Кришну?
+JQ-J0QJIHTs 32:17 lead: whom «they» means is lost in the captions; cannot be restated :: Господь Чайтанья принёс нам Кришну, а вы говорите, что те, о ком речь, уже знают Кришну и поклоняются. Получается, им Господь Чайтанья не нужен?
+tLfmuPNhQjM 20:41 scout: Asker says her husband asked her to put a question about people asked to chant with all their heart, and the stretch ends before the question is made out
+LiOCLrLVhI0 35:55 lead: no question in the captions; «почему» read from his explanation :: В тексте говорилось, что пели женщины, а мужчины не пели и носили воду. Почему так?
+LiOCLrLVhI0 1:02:57 lead: the name is «Чан Пури», read as Рамачандра Пури only from a listener at 4058; null answer; the re-ask at 4058 is already a row :: Почему практика Рамачандры Пури получилась такой печальной, и какой урок можно из этого вынести для себя?
+OLet0exrXUk 56:04 scout: Short follow-up 'what does it mean to succeed' (in the meditation) at the very end; no answer in the stretch
+dkLEGLp_dpk 1:29:28 scout: An asker's question is garbled (something about 'завтра/послезавтра'); his reply mentions 20-30 years in Krishna consciousness but the question cannot be recovered.
+dkLEGLp_dpk 1:37:28 scout: The asker announces 'ещё один вопрос' but the stretch ends before it is put.
+dkLEGLp_dpk 1:36:40 second look: at or after the old start, left to the first scout :: Я прошу Кришну помочь выучить шлоку и обращаюсь к Нему без конца: это нормально и помогает ли? Как запоминать шлоки, чтобы они вспоминались в любой момент?
+pQTdqA48lps 58:33 lead: question garbled: unclear whether the asker is the one criticized or criticizing :: Когда старшие направляют и наставляют, как не уйти в критику и сохранить правильное умонастроение, принимая обратную связь?
+pQTdqA48lps 1:12:45 second look: at or after the old start, left to the first scout :: Вы последнее время часто говорите, что знание должно открыться из сердца. Каков механизм этого процесса?
+pQTdqA48lps 1:14:09 second look: at or after the old start, left to the first scout :: Подскажите, как достичь искренности, чтобы постоянно вставать на мангала-арати?
+IAvWz5o3BAo 55:00 scout: Speaker begins a story about Prabhupada's disciples and says he has a question, but the stretch ends before the question is asked
+A_PtrtRAunw 1:59:47 second look: at or after the old start, left to the first scout :: Вы поднимали тему индивидуализма и индивидуальности. Могли бы вы раскрыть, что такое индивидуальность в служении?
+ArLJ7_Uw3HE 1:10:11 scout: Last asker makes remarks on rain, yajna and a book, and announces a question («у меня какой вопрос») as the stretch ends, before it is stated.
+bB5_QmRRjps 2:08:10 second look: at or after the old start, left to the first scout :: Шестнадцать кругов минимум: это наша епитимья, или как это понимать?
+4HTJKRPakww 1:43:52 scout: he speaks about judging one's own spiritual progress, but the question that prompted it is missing from the captions
+4HTJKRPakww 1:50:08 lead: «это настроение» refers to his story, its name garbled; cannot be restated :: Подскажите, как сохранить это настроение и остаться в нём у себя?
+4HTJKRPakww 1:53:55 second look: at or after the old start, left to the first scout :: Что такое проповедь и как мы можем повлиять на людей?
+mbtTOf07enc 1:40:06 scout: Asker starts a follow-up about preaching the holy name to people who are 'already spiritually more...' and the stretch is cut off before the question is complete
+9u7O1Rbi4Qs 54:23 scout: The last asker begins ('вы сказали, Джаганнатха пошёл в храм Гундичи, Гундича он тоже Кришна ...') but the stretch ends before the question is put or answered.
+yJDwkPNGGUg 1:01:14 lead: the «term» part is a best reading (scout note) :: Материальный мир сравнивают с тюрьмой. Есть ли срок пребывания в ней, или мы, нитья-баддха, обусловлены пожизненно?
+yJDwkPNGGUg 1:14:01 second look: at or after the old start, left to the first scout :: Служить, зная, что так надо, пусть без осознанного желания, или ждать, пока желание появится, и служить осознанно, на другом уровне? Как правильно?
+8fgybt_0cc0 52:38 scout: Caption too garbled to tell question from answer; something about identification, influence and liberation
+8fgybt_0cc0 55:26 second look: at or after the old start, left to the first scout :: Если сон это карма, значит ли, что часть кармы мы отрабатываем во сне, переживая страдания и наслаждения как реальные?
+8fgybt_0cc0 57:25 second look: at or after the old start, left to the first scout :: Почему так сложно избавиться от накопившегося финансового долга перед банками?
+note: Second looks: only rows before the old start are new (apply). JQ-J0QJIHTs 2726: clauses about asking Krishna for money and building temples not in the captions, cut. PEDuLNvv4mQ 6866: the garbled «благословлён… не больше трёх дней» cut from q. dkLEGLp_dpk 5544: the line on Prabhupada's comment may be the asker's, cut.

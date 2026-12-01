@@ -49,6 +49,12 @@
    "a_at": 7430
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "t": 4211,
+   "why": "Last asker makes remarks on rain, yajna and a book, and announces a question («у меня какой вопрос») as the stretch ends, before it is stated.",
+   "by": "scout"
+  }
+ ],
  "format": "A multi-speaker panel (host, co-presenters, hall) with no speaker marks, so who asks and who answers rests on handovers and phrases like «как ты говоришь», and the thanks-only and story-sharing turns (6017, 6172, 6241) were skipped as non-questions."
 }

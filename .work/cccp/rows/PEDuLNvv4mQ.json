@@ -4,6 +4,20 @@
  "date": "11 марта 2026",
  "rows": [
   {
+   "sec": 6866,
+   "label": "1:54:26",
+   "q": "Вы сказали, что Шриваса Тхакур воплощение Нарады. Как же Нарада, странствующий монах, стал семейным человеком?",
+   "name": null,
+   "tags": [
+    "Нарада",
+    "Варны"
+   ],
+   "source": "asker",
+   "ctx": null,
+   "a": "Не отождествлять их с обычными людьми: это экспансия Нарады, и кем бы он ни был, остаётся самим собой. Они не простые грихастхи, а близкие спутники Господа Чайтаньи.",
+   "a_at": 6901
+  },
+  {
    "sec": 7188,
    "label": "1:59:48",
    "q": "Где Господь Чайтанья истребляет демонов, и кто произносит стих о цели воплощения: истребить демонов, а затем проповедовать преданное служение?",
@@ -144,6 +158,12 @@
    "a_at": 8409
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "t": 7070,
+   "why": "Unclear whether an asker recalls the Shrivasa and Narasimha story or he opens it himself; no real question is put to him and he goes on to tell the story.",
+   "by": "scout"
+  }
+ ],
  "format": "A talk-heavy Q&A where he answers with long stories and the askers' follow-ups interleave with his replies, so the main point sometimes sits far from the question."
 }

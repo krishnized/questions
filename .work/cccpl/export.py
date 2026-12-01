@@ -6,7 +6,8 @@ Needs S = the scratch root. Run from the repo root.
   export.py <N> ...   copy the written recordings of lecture batches N: .work/cccpl/rows/<id>.json -> .work/cccp/rows/<id>.json
                       (rows gain 'name': null, the scout's drops kept), and append each recording to .work/cccp/progress.json
                       with status 'written', 'source': 'lecture'. An entry of an earlier export of the same recording is
-                      replaced; any other existing entry is never touched, and a recording already there from Q&A is refused,
+                      replaced (a second look, lec.py again: the rows as apply joined them, the drops of both looks kept,
+                      and `dups` leaves it alone); any other existing entry is never touched, and a recording already there from Q&A is refused,
                       as is one whose section md.py keeps as it is (in cccp.md, not in progress.json: the 2024 interview).
 Then: python3 -I .work/cccp/bin/md.py . and python3 -I $S/cccp/verify/check.py . $S
 
@@ -53,13 +54,13 @@ iso_of = lambda d: (lambda p: f'{int(p[2]):04d}-{MON.index(p[1]) + 1:02d}-{int(p
 if sys.argv[1] == 'dups':
     C, L = load(CP), load(LP); recs = L['recordings']
     keep = sorted(((v, r) for v, r in recs.items() if r['status'] in ('tail', 'scouting', 'written', 'empty')),
-                  key=lambda x: (x[1]['status'] == 'tail', -x[1]['sec']))        # scouted first, then the longer
+                  key=lambda x: (x[1]['status'] == 'tail' and 'again' not in x[1], -x[1]['sec']))   # scouted first (a second look too), then the longer
     seen, H = [], hand(C)
     for v, r in keep:
         o, ov = (v, 1.0) if v in H else twin(v, r['iso'], page(C))
         where = 'cccp.md'
         if not o: (o, ov), where = twin(v, r['iso'], seen), 'this listing'
-        if o and r['status'] == 'tail':
+        if o and r['status'] == 'tail' and 'again' not in r:
             r.update(status='duplicate', dup_of=o); print(v, r['date'], f'duplicates {o} on {where} ({ov:.0%})', '|', r['title'][:60])
         elif o: print(v, 'SCOUTED, yet repeats', o, f'({ov:.0%}): decide by hand')
         else: seen.append((v, r['iso']))
@@ -86,8 +87,9 @@ for vid, rec in sorted(L['recordings'].items(), key=lambda x: x[1]['order']):
     src, chk = load(f'{R}/.work/cccpl/rows/{vid}.json'), load(f'{S}/cccpl/checked/{vid}.json')
     rows = [{'sec': r['sec'], 'label': r['label'], 'q': r['q'], 'name': None, 'tags': r['tags'], 'source': r['source'],
              'ctx': r['ctx'], 'a': r['a'], 'a_at': r['a_at']} for r in src['rows']]
-    save(f'{R}/.work/cccp/rows/{vid}.json', {'id': vid, 'heading': h, 'date': d, 'rows': rows,
-                                            'dropped': [dict(x, by='scout') for x in chk.get('dropped', [])], 'format': src['format']})
+    new, prev = [dict(x, by='scout') for x in chk.get('dropped', [])], f'{R}/.work/cccp/rows/{vid}.json'
+    old = load(prev)['dropped'] if k is not None and os.path.exists(prev) else []   # a second look's check holds only its own drops
+    save(prev, {'id': vid, 'heading': h, 'date': d, 'rows': rows, 'dropped': new + [x for x in old if x not in new], 'format': src['format']})
     e = {'id': vid, 'secs': rec['sec'], 'title': rec['title'], 'heading': h, 'date': d, 'iso': rec['iso'], 'alt': None,
          'caps': f'{vid}.ru-orig.json3', 'status': 'written', 'source': 'lecture', 'batch': f"L{rec['batch']}", 'from': rec['from'],
          'rows': len(rows), 'answers': sum(bool(r['a']) for r in rows), 'dropped': rec.get('drops', 0), 'named': 0,

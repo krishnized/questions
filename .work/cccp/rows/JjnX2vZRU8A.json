@@ -4,6 +4,20 @@
  "date": "4 марта 2026",
  "rows": [
   {
+   "sec": 4053,
+   "label": "1:07:33",
+   "q": "Не пройдена ли точка невозврата: общество так и будет ковылять хромым и слепым, или через конференции и эфиры ситуация всё же может измениться?",
+   "name": null,
+   "tags": [
+    "Общество",
+    "Кали-юга"
+   ],
+   "source": "asker",
+   "ctx": "Организатор конференции",
+   "a": "Век упадка: каждый сам за себя, люди не доверяют друг другу. Чтобы исправить, нужны такие встречи, популяризация священных текстов, хорошие примеры семей и жертва, не жизнь только для себя.",
+   "a_at": 5005
+  },
+  {
    "sec": 5089,
    "label": "1:24:49",
    "q": "Женщину защищают отец, муж, дети. Если с отцом и мужем нет таких отношений и детям не до неё, где ей найти защиту? Может ли сообщество людей вокруг священных писаний давать женщине такое прибежище?",
@@ -18,6 +32,12 @@
    "a_at": 5265
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "t": 4028,
+   "why": "closing question of a co-presenter's own speech (what must we do to help society heal); her turn begins before the text; he only answers it in passing",
+   "by": "scout"
+  }
+ ],
  "format": "A multi-speaker panel where the host and co-speakers do most of the answering, so only one audience question is addressed to him by name and his answer is a brief opening before the others."
 }
