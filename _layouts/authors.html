@@ -212,7 +212,9 @@
       return { label: time.textContent.trim(), href: time.getAttribute('href'), q, who, ans, tags, sec, hay, tagHay: tags.map(norm) };
     };
     const load = async a => {
-      const doc = new DOMParser().parseFromString(await (await fetch(a.href + '.html')).text(), 'text/html');
+      const res = await fetch(a.href + '.html');
+      if (!res.ok) throw Error(res.status);                                                  // a page the server did not give: said below the results
+      const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
       a.rows = []; let sec = '', book = [];
       for (const n of doc.querySelector('.content')?.children ?? []) {
         if (n.tagName === 'H1') book = [`«${n.textContent.trim()}»`];                           // a book's name above its chapters
