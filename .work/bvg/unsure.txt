@@ -337,3 +337,80 @@ note: b12: rows apply leaves out silently because they repeat an old row (at or 
 note: b12: a second look's window ends two minutes after the old start, but where the old scout's text opened inside an answer, that answer runs on past the window: ufG60W9LF28 4294 came back null («Отвечая на ваш вопрос я бы сказал» at the window's end); answer written by the lead from 4476-4558. Five old notes «text opens inside an answer» now have their question: WptAO-PbcdA 3891, HJofcKz0nNo 5443, ufG60W9LF28 4294, a5GIdMI-Tkg 3211, ye-kqcb3qiQ 3298.
 note: b12: ctx «Ведущий подкаста», «Ведущий эфира» nulled by apply (not said in the captions); DJ09f5VTm1g 4402 «Психотерапевт» inferred from «психотерапевтического эффекта», nulled.
 note: b12: kept garble fixes the context makes certain: «Рике Свами / хариш махара» as Харикеша (ufG60W9LF28 250, 591); «частотой речи» as чистотой, which his reply «под чистотой подразумевается» repeats (vBdzca4dgHU 3383); «эти 4 [ ]» as четыре Веды in a broadcast on the Vedas (vBdzca4dgHU 4617); «монак[шикше]» as «Манах-шикша» in his answer (inyrZ0qxZQo 3620).
+## batch 13
+pucdbqgKgQI 1:36:26 scout: question begins before the excerpt; only his answer about applying dharma is in the text
+pucdbqgKgQI 1:59:13 scout: question garbled in the captions (fragments 'вы сказали ... если смысл служить'); his answer is about cooperating across different natures, but the ask itself cannot be made out
+pucdbqgKgQI 1:48:30 lead: what «эту красоту» refers to is lost; the asker's turn is garbled :: Как нам, начинающим, увидеть эту красоту и не ошибиться, если физическую красоту ещё как-то можно различить?
+QYonLYN9mvo 1:35:30 scout: A request to retell a story («конфликтную ситуацию, как она разрешилась, когда слома... появился»); the asker's words are too garbled to state the question.
+Eubjiar5YFk 1:41:12 scout: Short remark about repentance fading and coming back; cannot tell whether an audience remark or his own aside, no greeting or handover.
+Eubjiar5YFk 1:26:39 lead: the source of what the asker asks is garbled; the q cannot be restated without his answer :: Вы упомянули, что мы кармические биороботы. Тело материально, а где источник?
+D_EEJwGD8Cc 1:30:25 scout: Question missing from the captions (gap 5379 to 5425); his answer: all are right, four harinamas are good, five better, book distribution is wonderful, do not set one against the other.
+D_EEJwGD8Cc 1:31:36 scout: Question missing from the captions (gap 5466 to 5496); his answer is about weakness: not to make it a verdict, Arjuna's weakness, the Gita as a tonic.
+D_EEJwGD8Cc 1:34:13 scout: Question missing from the captions (gap 5608 to 5653); his answer is about why a guru is accepted and what service means.
+D_EEJwGD8Cc 1:36:45 scout: Question missing from the captions (gap 5787 to 5805); his answer is about returning to Goloka versus Vrindavan.
+D_EEJwGD8Cc 1:37:57 scout: Last question missing from the captions (gap 5861 to 5877); only his remark that they are in a Hare Krishna temple is audible.
+DBm-ER7YvbM 1:24:50 scout: Asker's question lost in a caption gap after 5050; his answer (the fall of the soul, envy) at 5117 does not restate it.
+DBm-ER7YvbM 1:39:08 scout: Asker's turn is only 'орехи... Почему? Потому что я никак не могу полностью'; the topic (the Tenth Canto) appears only in his answer.
+DBm-ER7YvbM 1:40:50 scout: Asker's question lost in a caption gap before 6069; only 'так или нет' is audible, the four Kumaras appear only in his answer.
+DBm-ER7YvbM 1:43:20 scout: Asker's turn is badly garbled; the subject (why he took sannyasa within the Mayavada tradition) can only be guessed from his answer.
+DBm-ER7YvbM 1:46:32 scout: Asker's turn is only 'написано... служение... каких-то'; the question about who is a neophyte is known only from his answer.
+DBm-ER7YvbM 1:19:16 lead: the scout's note: the asker's turn is mostly lost; q rebuilt from a fragment and his restatement :: Говорят, что Кришна в духовном мире занимается своими делами. Слышит ли Он тогда молитвы того, кто к Нему обращается?
+DBm-ER7YvbM 1:27:45 lead: the scout's note: only fragments audible; «как быть» is a guess at the ask :: Как быть, если ум целиком пронизан сомнениями?
+M8QcmaXtgCw 1:15:39 scout: Line 'ожидание тоже может быть не очень хорошие' may be the asker's third question or his own remark; cannot tell, no handover.
+M8QcmaXtgCw 1:04:45 lead: the scout's note: the end of the question is garbled; «Как с ним быть?» is a loose reading :: Тщеславие одно из самых малозаметных качеств, его очень трудно заметить в себе, особенно на начальном этапе. Как с ним быть?
+KgicGAhkWrU 1:03:22 scout: Asker's question garbled (story of holy rivers, 'как связать то что он говорил'); his answer is about eka-varna, equality in kirtan versus the natural order.
+KgicGAhkWrU 1:09:06 scout: Likely an answer to a missed question about remorse (gap 4108 to 4146), no question audible; could also be his own talk returning to repentance.
+KgicGAhkWrU 1:10:41 scout: Asker's words reduced to 'ле была' and 'в чем является'; his answer: a lesson of the Mahabharata, not to let oneself be exploited, no absurd submissiveness.
+ibNfcJLPUbQ 1:01:27 scout: Asker's question is audible only as 'какое число людей'; its object is lost and his answer does not restate it.
+ibNfcJLPUbQ 1:10:19 lead: the ask is not audible; q reads fragments («преданные хотят, чтобы их ругали») and adds a second sentence the captions do not carry :: Если мы эмоционально зависим от духовного учителя, нужно ли стремиться к тому, чтобы нас ругали? Пока это искусственный уровень, а когда приходит настоящее желание, чтобы поругал учитель?
+U9yI-z02gUg 1:29:08 scout: Only «что мы можем сделать» is audible; the subject of the question is missing from the captions.
+s68nR5-t-xw 1:13:45 lead: the scout's note: only «мы запутались» audible; the subject (Hinduism) is from his restatement :: Мы запутались: относимся ли мы к индуизму или называем себя по-другому?
+tjALQFml81U 1:23:40 scout: asker's question is not in the captions; only his reply about the teacher helping a person find his nature, plus the story of the brahmachari who asked for sannyasa
+tjALQFml81U 1:31:05 scout: question not in the captions; his talk defines svabhava (one's nature), probably a reply to an inaudible question
+tjALQFml81U 1:52:13 scout: question not in the captions; his reply is about people with severe disabilities and their purpose in life
+tjALQFml81U 1:55:48 scout: question not in the captions; his reply separates honesty from pretence and wanting to look better
+tjALQFml81U 1:47:56 lead: the scout's note: question very garbled; his answer may only partly match it :: В чём предназначение таких глубинных различий между людьми и когда их можно изменить?
+xKBbKgm6l3M 1:06:29 scout: Only «какой именно» is audible, apparently a question about which text he cited; his reply names no recognisable source.
+xKBbKgm6l3M 1:07:22 scout: A question apparently about what to study is not audible; only his answer about starting with the Gita and four books remains.
+LxEtZ2rLZl0 1:09:25 scout: A question sits in a caption gap; only his reply about hope and chanting remains.
+LxEtZ2rLZl0 1:04:20 lead: the end of the question is lost; «Как это понять?» is the scout's wording :: Говорили, что у нас много эмоций, но они направлены на себя, и что повторять нужно с любовью, это важнее внимательности. Как это понять?
+OL5PyO-V0DA 1:20:14 scout: Garbled question about nitya and naimittika lilas of Dvaraka and Mathura; his answer (meditate on Krishna in Vraja, other lilas are respected) cannot be tied to a stated question.
+OL5PyO-V0DA 1:18:03 lead: the scout's note: the subject (Баларама) is not in the asker's words, only in the lecture topic and his answer :: Можно спросить про плуг: используется ли он в играх с Кришной?
+3s0RpIl3MpA 1:29:54 scout: Cannot tell whether it is an asker recalling 'today you said' (Bhagavad-gita 15.15, the aim of the Vedas) or his own closing recap; no question audible.
+3s0RpIl3MpA 1:29:07 lead: the scout's note: garbled, «Как это сочетается?» inferred; and he put it off to the next day :: Вчера говорилось, что единственная цена приобретения, это жадность: захотеть обрести. И в то же время вы говорили, что жадность приходит уже тогда, когда... Как это сочетается?
+f_8rsXVdBPA 1:29:04 scout: The captions jump from his invitation to ask to his answer about being given eyes to see the Lord; the asker's words are missing.
+f_8rsXVdBPA 1:31:36 scout: A question about Kubera's sons sits in a caption gap; only his reply remains.
+o6BEYUq1Q_Q 2:10:25 scout: Asker compares the moods of two Lords but both names are lost in the captions; they appear only in his answer.
+o6BEYUq1Q_Q 1:40:09 lead: the scout's note: the asker's words garbled; the Balarama topic comes from his anecdote :: Насколько верно, что в маха-мантре «Рама» означает Балараму?
+U8j89itg27g 1:06:13 scout: a co-presenter (Keshava Maharaj) prompts him with a garbled story about a Bengali who drank water at Gundicha cleaning; it is a request for a story rather than an audience question, though he refers to it and tells the story
+3bpWsx2ufHM 2:02:35 scout: Question about those who do not accept a guru and have no succession is garbled; it cannot be stated without borrowing from his answer. Translated lecture (title says перевод).
+OI9uq56Mxug 1:16:28 scout: Clear question about unbalanced practice and the material nature rebelling, but the recording is a translated lecture and the Russian answer reads as the translation of another speaker's reply; no positive sign that he answers himself, and the captions are badly broken.
+qXIEOQdsBas 1:13:51 scout: Asker offers a tip (chant the first round mentally at the guru's feet) with no audible question; he only confirms that it works too.
+qXIEOQdsBas 54:40 lead: a garbled clarification of a word (Шамбху / Парвати); the one-line reply «Пракрити это Парвати» does not make a point :: Когда вы говорите о Шамбху, это Парвати?
+tuQxohFRuuY 1:54:50 scout: Question audible only as a fragment ('потому что путь, насколько я вижу, путь...'); his answer: surrender lets one pass the thorns easily, trouble comes to everyone.
+uAlGylZUmDI 45:52 scout: Host's question is cut off ('так как сейчас Рождество... там тоже описывается... что вся сила заключена'); his answer on esoteric traditions and the power of God's name follows at 2792.
+uAlGylZUmDI 51:28 scout: Question missing from the captions (gap 3060 to 3088); his answer is about the Saturn and Jupiter conjunction and the coming year.
+hWMgs9GgfJQ 52:34 scout: Question audible only as a fragment ('чтобы он придерживался'); his answer lists recipes: prayers to the holy name, a lamp, books, not hurrying.
+hWMgs9GgfJQ 58:48 scout: Question missing, only 'фотографии' is audible; his answer: a scripture (name garbled) says Kartika vows free a hundred generations of relatives, but this is not pure bhakti.
+6nxtXoy4lKs 2:09:01 scout: Asker's words are only «если у Господа две такие характеристики» after an unrecognised term; he says they are two characteristics of the energy (maya), not of the Lord, but the question itself cannot be stated.
+6nxtXoy4lKs 2:05:44 lead: translated: what «историю» means is unclear and the answer mixes persons; no sure point :: Как избавиться от жадности, которая ведёт к тенденции эксплуатировать этот мир?
+6nxtXoy4lKs 2:08:33 lead: the two terms asked about are not audible :: Не могли бы вы разъяснить разницу между этими двумя терминами?
+og7V2Efp7tc 49:00 scout: Host asks whether he could be invited again for more broadcasts; a request about future events, not answered, and runs into the next question.
+og7V2Efp7tc 52:46 lead: a farewell request for parting words, no question :: Какое слово напутствия вы дадите людям?
+note: b13 (new tails after tail.py's rewrite of 2026-12-01): 60 recordings that were 'none'. Left out by hand (hand.json): PUUT447LDfs, BSRVLmUUUJY (talk to the end), 3lFnQ9a8gNQ, 7tN3bgcImsY (two teachers with Махатма прабху). Set by hand: BGZciqU2H7c from 4800, 7ySvyDGH8iI 240 to 1350 (notes read at the start), og7V2Efp7tc from 0 and 6H-Bm_XuUY0 from 60 (host-led interviews).
+note: b13: f_8rsXVdBPA (2021 upload) is the same session as ufKVGVKKnP0 (2026 upload, «Медитация на Шри Дамодараштаку», 18.11.2021): 5-word shingles shared 34%; set to duplicate of ufKVGVKKnP0 after apply.
+note: b13: kept with the scouts' restorations the context makes certain: «Мадукантой и Снигдойкантой» as Мадхукантха и Снигдхакантха (ufKVGVKKnP0 5338); «чето» as Прачеты with the 10,000 years (9pK-yQOxsIg 3794); the second question of 9pK-yQOxsIg 2956 completed from his restatement (source paraphrase).
+note: b13: rows read by the lead: every flagged row's asker turn (48 «no asker sign», all but those dropped are asker turns), every scout note, the nulls, and the twelve pack samples beside his answer; the other rows of batch 13 were not read beside his answer.
+## batch 14
+4NT--GjNWvY 1:45:58 scout: Question about people who came into contact with a sadhu is garbled to one fragment ('люди которые соприкоснулись'); the rest is only in his answer, which begins 6369.
+4NT--GjNWvY 1:54:42 lead: «наставление» read from the garbled «оставление» and his answer about the guru's order; the asker's turn opens in a caption gap :: Как нам принять наставление так, чтобы это порадовало Господа?
+4NT--GjNWvY 2:01:40 lead: the scout's note: the question ends at «достаточно одного»; «Шримад-Бхагаватам» is taken from his answer :: Нужно ли нам изучать «Веданта-сутру» или достаточно одного «Шримад-Бхагаватам»?
+QiogL-FAExo 1:38:49 scout: Chat question from a named viewer is garbled ('вся энергия Господа во всех проектах'); it cannot be rebuilt without borrowing from his answer about the expansions of Radharani.
+QiogL-FAExo 1:31:46 lead: the scout's note: the asker's last sentence is cut off; the final question is a closest reading :: Попав в материальный мир, живые существа обусловлены гунами, и те искажают их изначальные желания. Влияют ли гуны так и на нас, преданных, которые пытаются служить?
+QiogL-FAExo 1:41:05 lead: the scout's note: the subject is not in the captions; «живое существо» is a reading, and the audible line runs into his answer :: Имеет ли живое существо собственные желания только в материальном мире, а в духовном желание всех джив это желание Кришны?
+izYI7FPF_7A 1:57:58 scout: host's joking follow-up (is there no dopamine or serotonin in the spiritual world), no answer from him in the captions; host moves on to closing
+YvnKcJfmKw4 45:57 scout: Host's request about the situation where he lives is audible only in fragments ('зрителям будет ... ситуацию'); the question itself is not recoverable.
+YvnKcJfmKw4 25:39 lead: the scout's note: the asker's two questions are garbled; the wording is a closest reading :: Какова роль мантр, какие мантры посоветуете повторять в наш век и насколько Харе Кришна подходит всем людям?
+5ubhtAYgnTc 1:22:14 lead: the scout's note: the question is broken in the captions (4972-5013); q is a recovered sense :: Я каждый день практикую смирение, но слыша, какие люди вокруг, что делать: заткнуть уши и молчать или что-то сказать, ведь иногда надо сказать?
+note: b14: the six tails that waited from June 2020 (lec.py plan reset their starts from the new tails.json) and the second look of _Osd3lfTnRY (from 1:36:37 to 1:43:53: his Vyasa-puja talk, no question). 0GRzcetKMzk left out (not his).
+note: b14: «Гуру хога / Гуру Бога / Гуру боги» is his «гуру-бхоги» (a disciple who enjoys the guru's power), not «гуру-бхога»: q of izYI7FPF_7A 6409 corrected.
