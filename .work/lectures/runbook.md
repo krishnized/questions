@@ -9,6 +9,7 @@ First run: Бхактиведанта Садху Свами, `sadhu.md`, 2026-11
 - `.work/lectures/lec.py` holds the pipeline: plan, prep, check, show/win, tok, apply, md, status. Its docstring lists the commands.
 - `.work/lectures/verify.py` checks the finished page independently. It shares no code with lec.py.
 - Per lecturer: `.work/<slug>/lecturer.json` (who, how askers address him, the listing, title prefixes to strip, the front matter lines), `progress.json`, `rows/<id>.json`, `unsure.txt` (every drop and judgement call, by batch), `skipped.txt` (no tail, no captions, no question).
+- `rows/<id>.json` may hold answers filled later by `.work/answers/batch.py` (its gaps pass sets `a` and `a_at` of rows left empty; `.work/answers/gaps.tsv` keeps why the others stay empty). Re-applying an old batch with `lec.py apply` rebuilds the rows from `checked/` and would drop them.
 - Scratch `$S/<slug>/`: `subs/` (from the YouTube worker), `tails.json`, `tx2/`, `scout/`, `out/`, `checked/`, `edits/`.
 
 ## Steps
