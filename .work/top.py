@@ -1,6 +1,7 @@
 """Build top.md: the questions people ask most often, each with every time it was asked and the answer in brief.
+And faq/<id>.md, a page for each question: it holds only the question, the site cuts its rows out of top.md at every build.
 
-    python3 .work/top.py        rewrite top.md from the pages as they are now (Python 3.11+, nothing to install)
+    python3 .work/top.py        rewrite top.md and faq/ from the pages as they are now (Python 3.11+, nothing to install)
     python3 .work/top.py new    list rows of recordings added since the last review that a question's patterns catch, to judge
     python3 .work/top.py seen   record every recording now on the pages as reviewed (.work/faq/seen.txt), after judging
 
@@ -74,6 +75,7 @@ def load():
         except re.error as e: sys.exit(f'questions.toml: {q["id"]}: {e}')
     ids = {q['id'] for q in qs}
     if len(ids) != len(qs): sys.exit('questions.toml: an id is used twice')
+    if taken := [i for i in ids if os.path.exists(os.path.join(ROOT, i + '.md'))]: sys.exit(f'questions.toml: a page has this address: {taken}')
     judged = {}
     for n, line in enumerate(open(os.path.join(FAQ, 'judged.tsv'), encoding='utf-8'), 1):
         if not line.strip() or line.startswith('#'): continue
@@ -117,6 +119,15 @@ def page(qs):
     return '\n'.join(['---', 'title: Частые вопросы', f'description: {DESC}', 'questions:', *front, '---', '', *body]).rstrip('\n') + '\n'
 
 
+def stubs(qs):
+    """faq/<id>.md for every question. A page whose question is gone is removed."""
+    folder = os.path.join(ROOT, 'faq')
+    os.makedirs(folder, exist_ok=True)
+    for f in set(os.listdir(folder)) - {q['id'] + '.md' for q in qs}:
+        if f.endswith('.md'): os.remove(os.path.join(folder, f))
+    for q in qs: open(os.path.join(folder, q['id'] + '.md'), 'w', encoding='utf-8').write(f'---\ntitle: "{q["q"]}"\n---\n')
+
+
 def recording(key):
     """The recording a row belongs to: a YouTube id, or a page's address without its #fragment."""
     return re.split(r'[?#]', key)[0]
@@ -146,6 +157,7 @@ def main(args):
     if args: sys.exit(__doc__)
     qs = build(qs, judged, every)
     open(os.path.join(ROOT, 'top.md'), 'w', encoding='utf-8').write(page(qs))
+    stubs(qs)
     keys = {r['key'] for r in every}
     lost = sum(1 for q, k in judged if k not in keys)
     for q in qs: print(f'{len(q["rows"]):4d} {len({r["who"] for r in q["rows"]})}  {q["id"]:18} {q["q"]}')

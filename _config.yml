@@ -15,6 +15,12 @@ defaults:
       path: ""
     values:
       layout: default
+  # A page for each frequent question, at the root: faq/japa.md is /questions/japa. Written by .work/top.py
+  - scope:
+      path: faq
+    values:
+      layout: question
+      permalink: /:basename
 
 # Drafts and notes, not pages
 exclude:

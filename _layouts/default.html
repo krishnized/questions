@@ -3,6 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- comment -%} A page of one frequent question (layout `question`) lists all of them in the sidebar, each a link to its own page. {%- endcomment -%}
+  {%- if page.layout == "question" -%}
+    {%- assign id = page.name | remove: ".md" -%}
+    {%- assign faq = site.pages | where_exp: "p", "p.questions" | first -%}
+    {%- assign faq_url = faq.url | remove_first: "/" | remove: ".html" -%}
+    {%- assign asked = faq.questions | where: "id", id | first -%}
+  {%- endif -%}
   {%- comment -%} A lecturer's page is named by him, with the civil name people search by; its description counts what is on it. {%- endcomment -%}
   {%- if page.author -%}
     {%- capture who %}{{ page.author }}{% if page.aka %} ({{ page.aka }}){% endif %}{% endcapture -%}
@@ -11,6 +18,9 @@
     {%- if rows >= 1000 %}{% assign rest = rows | modulo: 1000 | prepend: "00" | slice: -3, 3 %}{% capture rows %}{{ rows | divided_by: 1000 }} {{ rest }}{% endcapture %}{% endif -%}
     {%- capture head_title %}{{ who }}: {{ page.title | downcase }}{% endcapture -%}
     {%- capture head_desc %}{{ who }} отвечает на вопросы. Вопросов: {{ rows }}, {{ page.units | default: "видео" }}: {{ units }}. К каждому краткий ответ и ссылка на то место, где он дан.{% endcapture -%}
+  {%- elsif faq -%}
+    {%- capture head_title %}{{ page.title }} Отвечают вайшнавские наставники{% endcapture -%}
+    {%- capture head_desc %}{{ page.title }} {{ asked.n }} слушателей, к каждому краткий ответ наставника и ссылка на то место, где он дан.{% endcapture -%}
   {%- else -%}
     {%- capture head_title %}{{ page.title }}: {{ site.tagline }}{% endcapture -%}
     {%- assign head_desc = page.description | default: site.tagline -%}
@@ -68,7 +78,7 @@
     header > div { flex: 1; min-width: 0; }
     .avatar { width: 7.5rem; height: 7.5rem; border-radius: 50%; object-fit: cover; flex: none; }
     header > a:has(.avatar) { flex: none; display: flex; }
-    h1 { margin: 0; font: 400 3.25rem/.85 var(--serif); text-wrap: balance; }
+    h1 { margin: 0; font: 400 3.25rem/{% if faq %}1.05{% else %}.85{% endif %} var(--serif); text-wrap: balance; }
     .author { margin: .3rem 0 0; font-size: 1.6rem; color: #333; }
     .note { margin: .35rem 0 0; color: var(--mute); font-size: .95rem; text-wrap: pretty; }
     .actions, .links { display: flex; align-items: center; gap: 1.25rem; white-space: nowrap; }
@@ -183,16 +193,17 @@
   </style>
 </head>
 <body>
+  {%- capture home %}{% if faq %}<a href="{{ faq_url }}">← {{ faq.title }}</a>{% else %}<a href="./">← Все авторы</a>{% endif %}{% endcapture %}
   <aside :onscroll.window.passive="track()" :fx="track(lit)">
-    <nav :fx="center(active, this)"><template :each="s in sections"><a class="group" :href="'#' + s.group?.id" :text="s.group?.textContent" :hidden="groups.get(s.group)?.[0].el !== s.el"></a><a :href="'#' + s.id" :title="s.lead ? s.lead + ', ' + s.title : s.date ? s.title + ', ' + s.date : s.title" :hidden="!lit.has(s.el)" :class="{ active: active === s.el }"><time :text="s.lead"></time><span :text="s.title"></span></a></template></nav>
+    <nav :fx="center(active, this)">{% if faq %}{% for f in faq.questions %}<a {% if f.id == id %}class="active" href="#{{ id }}"{% else %}href="{{ f.id }}"{% endif %}><span>{{ f.q }}</span></a>{% endfor %}{% else %}<template :each="s in sections"><a class="group" :href="'#' + s.group?.id" :text="s.group?.textContent" :hidden="groups.get(s.group)?.[0].el !== s.el"></a><a :href="'#' + s.id" :title="s.lead ? s.lead + ', ' + s.title : s.date ? s.title + ', ' + s.date : s.title" :hidden="!lit.has(s.el)" :class="{ active: active === s.el }"><time :text="s.lead"></time><span :text="s.title"></span></a></template>{% endif %}</nav>
   </aside>
-  <nav class="top" hidden :hidden="!away"><a href="./">← Все авторы</a><a href="#" :onclick.prevent="scrollTo({ top: 0, behavior: 'smooth' })">В начало ↑</a></nav>
+  <nav class="top" hidden :hidden="!away">{{ home }}<a href="#" :onclick.prevent="scrollTo({ top: 0, behavior: 'smooth' })">В начало ↑</a></nav>
   <main :onclick="play">
     <header>
       {% comment %} A photo under a licence that asks for credit names its author in `photo` and links its source in `photo_url`. {% endcomment %}
       {% if page.avatar %}{% if page.photo_url %}<a href="{{ page.photo_url }}" title="Фото: {{ page.photo }}">{% endif %}<img class="avatar" src="{{ page.avatar }}" alt="">{% if page.photo_url %}</a>{% endif %}{% endif %}
       <div>
-        <a class="home" href="./">← Все авторы</a>
+        {{ home | replace: "<a ", '<a class="home" ' }}
         <h1>{{ page.title }}</h1>
         {% if page.author %}<p class="author">{{ page.author }}</p>{% endif %}
         {% if page.note %}<p class="note">{{ page.note }}</p>{% endif %}

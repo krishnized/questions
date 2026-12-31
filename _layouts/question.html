@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{%- comment -%}
+  One frequent question on a page of its own. The files in `faq/` hold only the question; its rows are cut out of `top.md` at every
+  build, so the text lives in one place. `top.md` is raw markdown or rendered HTML depending on build order; both forms are read.
+{%- endcomment -%}
+{%- capture nl %}
+{% endcapture -%}
+{%- assign id = page.name | remove: ".md" -%}
+{%- assign top = site.pages | where_exp: "p", "p.questions" | first -%}
+{%- assign h2 = nl | append: "## " -%}
+{%- assign mark = " {#" | append: id | append: "}" -%}
+{%- assign parts = top.content | split: mark -%}
+{%- if parts.size > 1 -%}
+  {%- assign rows = parts[1] | split: h2 | first | markdownify -%}
+{%- else -%}
+  {%- capture mark %}<h2 id="{{ id }}">{% endcapture -%}
+  {%- assign rows = top.content | split: mark | last | split: "<h2" | first | split: "</h2>" | last -%}
+{%- endif -%}
+{%- assign q = top.questions | where: "id", id | first -%}
+<h2 id="{{ id }}">{{ q.n }}</h2>
+{{ rows }}

@@ -175,7 +175,7 @@
     {%- assign src = top.url | remove_first: '/' | remove: '.html' %}
     <ol>
     {%- for q in top.questions limit: 12 %}
-      <li><a class="q" href="{{ src }}#{{ q.id }}"><span class="name">{{ q.q }}</span><span class="count">{{ q.n }}</span></a></li>
+      <li><a class="q" href="{{ q.id }}"><span class="name">{{ q.q }}</span><span class="count">{{ q.n }}</span></a></li>
     {%- endfor %}
     </ol>
     {%- if top.questions.size > 12 %}
